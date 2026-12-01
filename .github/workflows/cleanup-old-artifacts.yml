@@ -1,0 +1,79 @@
+# Weekly housekeeping: delete GitHub Releases (and their git tags + assets)
+# and Actions artifacts older than RETENTION_DAYS.
+#
+# The reel / quote / beat-the-estimate pipelines create one release per post
+# (`gh release create <tag> ...` in scripts/post_to_buffer.py and friends) just
+# to host the MP4/PNG that Buffer fetches. Once posted they are dead weight, and
+# hundreds of tags slow down clones and `git tag` listings.
+name: Cleanup Old Releases, Tags & Artifacts
+
+on:
+  schedule:
+    - cron: "0 3 * * 0" # Sundays 03:00 UTC
+  workflow_dispatch:
+    inputs:
+      retention_days:
+        description: "Delete anything older than this many days"
+        required: false
+        default: "30"
+      dry_run:
+        description: "List what would be deleted without deleting it"
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write # delete releases + tags
+  actions: write # delete workflow artifacts
+
+concurrency:
+  group: cleanup-old-artifacts
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      RETENTION_DAYS: ${{ inputs.retention_days || '30' }}
+      # Scheduled runs always delete; manual runs default to a dry run.
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+
+    steps:
+      - name: Compute cutoff
+        run: |
+          cutoff=$(date -u -d "${RETENTION_DAYS} days ago" +%Y-%m-%dT%H:%M:%SZ)
+          echo "CUTOFF=$cutoff" >> "$GITHUB_ENV"
+          echo "Deleting anything created before $cutoff (dry run: $DRY_RUN)"
+
+      # Deleting a release with --cleanup-tag also removes its git tag, so this
+      # is what clears out the reel-*, quote-*, beat-the-estimate-* ... tags.
+      - name: Delete old releases and their tags
+        run: |
+          gh release list --limit 2000 --json tagName,createdAt \
+            --jq ".[] | select(.createdAt < \"$CUTOFF\") | .tagName" > old_tags.txt
+          echo "$(wc -l < old_tags.txt) release(s) older than cutoff"
+          while read -r tag; do
+            [ -z "$tag" ] && continue
+            if [ "$DRY_RUN" = "true" ]; then
+              echo "[dry-run] would delete release + tag: $tag"
+            else
+              gh release delete "$tag" --yes --cleanup-tag || echo "::warning::could not delete $tag"
+            fi
+          done < old_tags.txt
+
+      - name: Delete old Actions artifacts
+        run: |
+          gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" \
+            --jq ".artifacts[] | select(.created_at < \"$CUTOFF\") | .id" > old_artifacts.txt
+          echo "$(wc -l < old_artifacts.txt) artifact(s) older than cutoff"
+          while read -r id; do
+            [ -z "$id" ] && continue
+            if [ "$DRY_RUN" = "true" ]; then
+              echo "[dry-run] would delete artifact: $id"
+            else
+              gh api -X DELETE "repos/$GH_REPO/actions/artifacts/$id" --silent \
+                || echo "::warning::could not delete artifact $id"
+            fi
+          done < old_artifacts.txt
