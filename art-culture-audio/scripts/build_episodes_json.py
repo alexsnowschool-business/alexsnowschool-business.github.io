@@ -82,26 +82,26 @@ def assemble_episodes(raw_episodes: list[dict]) -> list[dict]:
         title = ep["title"]
         transcript_meta = load_json(transcript_path(title, ".json"))
         transcript_txt_path = transcript_path(title)
-        transcript_text = (
-            transcript_txt_path.read_text(encoding="utf-8")
-            if transcript_txt_path.exists()
-            else None
-        )
+        has_transcript = transcript_txt_path.exists()
 
         episodes.append(
             {
                 "id": ep["id"],
                 "title": title,
+                # Only used by the categorizer; stripped in write_episodes().
                 "description": ep.get("description"),
                 "published": ep.get("published"),
                 "feed": ep.get("feed"),
                 # Stream straight from the BBC RSS enclosure — no local
                 # download required, and it plays from the deployed site
                 # since downloads/*.mp3 is never committed.
-                "source_url": ep.get("audio_url"),
                 "mp3": ep.get("audio_url"),
-                "has_transcript": transcript_text is not None,
-                "transcript": transcript_text,
+                "has_transcript": has_transcript,
+                # The transcript text is NOT embedded (it was ~10 MB of the
+                # index); the frontend fetches this file on demand.
+                "transcript_file": (
+                    f"transcripts/{transcript_txt_path.name}" if has_transcript else None
+                ),
                 "word_count": transcript_meta.get("word_count"),
             }
         )
@@ -128,7 +128,7 @@ def load_existing_raw_episodes() -> list[dict]:
             "description": ep.get("description"),
             "published": ep.get("published"),
             "feed": ep.get("feed"),
-            "audio_url": ep.get("source_url") or ep.get("mp3"),
+            "audio_url": ep.get("mp3") or ep.get("source_url"),
         }
         for ep in episodes
     ]
@@ -143,8 +143,11 @@ def build() -> list[dict]:
 
 def write_episodes(episodes: list[dict]):
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    # The frontend fetches this file on every visit, so keep it lean: no
+    # descriptions (unused by the UI), compact separators, no indentation.
+    slim = [{k: v for k, v in ep.items() if k != "description"} for ep in episodes]
     OUTPUT_FILE.write_text(
-        json.dumps({"episodes": episodes}, indent=2, ensure_ascii=False),
+        json.dumps({"episodes": slim}, separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )
     print(f"Wrote {len(episodes)} episodes to {OUTPUT_FILE}")

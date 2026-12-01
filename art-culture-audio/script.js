@@ -304,6 +304,43 @@ function renderEpisodeNav(episode) {
     });
 }
 
+const transcriptCache = new Map();
+let transcriptRequestId = null;
+
+// Transcripts live in separate files (not in episodes.json) and are fetched
+// only when an episode is opened.
+function loadTranscript(episode) {
+    const transcriptBody = document.getElementById('transcriptBody');
+    transcriptRequestId = episode.id;
+
+    const show = (text, isEmpty) => {
+        if (transcriptRequestId !== episode.id) return; // user navigated away
+        transcriptBody.textContent = text;
+        transcriptBody.classList.toggle('transcript--empty', isEmpty);
+    };
+
+    if (!episode.transcript_file) {
+        show('No transcript has been generated for this episode yet.', true);
+        return;
+    }
+    if (transcriptCache.has(episode.id)) {
+        show(transcriptCache.get(episode.id), false);
+        return;
+    }
+
+    show('Loading transcript…', true);
+    fetch(encodeURI(episode.transcript_file))
+        .then(res => {
+            if (!res.ok) throw new Error(res.status);
+            return res.text();
+        })
+        .then(text => {
+            transcriptCache.set(episode.id, text);
+            show(text, false);
+        })
+        .catch(() => show('Could not load the transcript. Please try again.', true));
+}
+
 function renderEpisode(id) {
     const episode = episodes.find(e => e.id === id);
     if (!episode) {
@@ -318,14 +355,7 @@ function renderEpisode(id) {
 
     audioPlayer.src = episode.mp3;
 
-    const transcriptBody = document.getElementById('transcriptBody');
-    if (episode.transcript) {
-        transcriptBody.textContent = episode.transcript;
-        transcriptBody.classList.remove('transcript--empty');
-    } else {
-        transcriptBody.textContent = 'No transcript has been generated for this episode yet.';
-        transcriptBody.classList.add('transcript--empty');
-    }
+    loadTranscript(episode);
 
     renderEpisodeNav(episode);
 
@@ -517,7 +547,9 @@ function parsePublished(dateStr) {
 }
 
 Promise.all([
-    fetch('data/episodes.json', { cache: 'no-store' }).then(res => res.json()),
+    // Default caching: the host sends an ETag, so repeat visits revalidate (304)
+    // instead of re-downloading the whole index.
+    fetch('data/episodes.json').then(res => res.json()),
     fetch('data/completed.json', { cache: 'no-store' }).then(res => res.ok ? res.json() : {}).catch(() => ({})),
 ])
     .then(([data, completedData]) => {

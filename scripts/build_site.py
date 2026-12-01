@@ -20,12 +20,12 @@ IGNORE_NAMES = shutil.ignore_patterns(
     "pyproject.toml",
     "uv.lock",
     "requirements.txt",
+    "*_transcript.json",  # Whisper metadata; the site only serves the .txt
 )
 
-# The site only fetches data/episodes.json and data/completed.json;
-# transcript text is embedded in episodes.json.
+# The site fetches data/episodes.json, data/completed.json, and
+# transcripts/*.txt on demand when an episode is opened.
 SKIP = {
-    "transcripts",
     "pdfs",
     "src",
     "scripts",
