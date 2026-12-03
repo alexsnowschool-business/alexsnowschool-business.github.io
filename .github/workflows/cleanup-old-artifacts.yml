@@ -15,7 +15,7 @@ on:
       retention_days:
         description: "Delete anything older than this many days"
         required: false
-        default: "30"
+        default: "7"
       dry_run:
         description: "List what would be deleted without deleting it"
         type: boolean
