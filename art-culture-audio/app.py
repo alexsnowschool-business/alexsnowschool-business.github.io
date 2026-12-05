@@ -995,4 +995,4 @@ with gr.Blocks(
 
 if __name__ == "__main__":
     logger.info("Starting BBC Audio Scraper application")
-    app.launch(server_name="0.0.0.0", server_port=7860, share=False, favicon_path="./logo/logo.png")
+    app.launch(server_name="0.0.0.0", server_port=7860, share=False, favicon_path="./logo/figco.ico")
