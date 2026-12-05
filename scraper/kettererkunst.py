@@ -37,7 +37,7 @@ from scraper.art_db import connect, lot_exists, upsert_lot
 
 AUCTION_HOUSE = "Ketterer Kunst"
 BASE_URL      = "https://www.kettererkunst.com"
-RESULTS_URL   = f"{BASE_URL}/result.php"
+RESULTS_URL   = f"{BASE_URL}/records.php"
 DETAIL_URL    = f"{BASE_URL}/details-e.php"
 GEBIET        = "0"  # was "9" (Modern & Contemporary); 9 returns no lots since Oct 2026
 
