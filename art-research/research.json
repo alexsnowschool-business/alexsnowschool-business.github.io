@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_lots": 4233,
+    "total_lots": 4235,
     "total_artists": 1532,
     "median_hammer_usd": 95588,
     "pct_above_estimate": 47.7,
@@ -10,7 +10,7 @@
       "Ketterer Kunst",
       "Sotheby's"
     ],
-    "generated_at": "2026-12-04"
+    "generated_at": "2026-12-05"
   },
   "artists": [
     {
@@ -1031,6 +1031,65 @@
       }
     },
     {
+      "norm_name": "MARC CHAGALL",
+      "display_name": "Marc Chagall",
+      "dates": "1887–1985",
+      "nationality": "Belarusian-French",
+      "movement": "Modernism · Jewish Folk Tradition",
+      "movement_id": "modernism",
+      "bio": "Born Moishe Shagal in Vitebsk, Belarus, to a Hasidic Jewish family, Chagall absorbed Cubism's spatial fragmentation in Paris (1910–14) while keeping the visual culture of his hometown — floating figures, green-faced fiddlers, lovers suspended above rooftops — as his permanent subject matter. He returned to Russia after WWI, directed the Vitebsk Art School, then fled the Bolshevik purges for Berlin and Paris. The Nazi invasion of France sent him to the United States (1941–48), where he designed sets and costumes for Stravinsky's Firebird. His late Provence years produced the biblical works (the 17 paintings now in the Nice Biblical Message Museum), Paris Opera ceiling (1964), and stained glass commissions for the Hadassah Hospital, Jerusalem and the UN building, New York. His late work shows consistent aesthetic decline but unfailing market strength: the iconic vocabulary — green donkeys, flying couples, Vitebsk rooftops — maintains collector demand regardless of quality.",
+      "famous_works": [
+        {
+          "title": "I and the Village",
+          "year": "1911",
+          "notes": "The great synthesis of Cubist structure and Eastern European folk imagery. A goat and a man face each other across a circular composition containing the memory of Vitebsk."
+        },
+        {
+          "title": "The Birthday",
+          "year": "1915",
+          "notes": "Bella Rosenfeld (his future wife) floats above the floor bearing flowers. The levitation of joy — Chagall's most characteristic formal metaphor — rendered with intimate directness."
+        },
+        {
+          "title": "White Crucifixion",
+          "year": "1938",
+          "notes": "Christ on the cross surrounded by scenes of Nazi persecution. The most politically direct of all Chagall's works and one of the few in which the floating figures serve an explicitly critical function."
+        }
+      ],
+      "lesser_known_works": [
+        {
+          "title": "The Cattle Dealer",
+          "year": "1912",
+          "notes": "A more grounded work than the famous levitating canvases — figures and animals depicted with Fauvist flatness against a winter landscape. Less reproduced but structurally important."
+        },
+        {
+          "title": "Solitude",
+          "year": "1933",
+          "notes": "A rabbi and a cow on a dark ground. Made in the year of Hitler's appointment as Chancellor — the mood is premonitory and the imagery stripped back to essentials."
+        },
+        {
+          "title": "The Tribe of Levi (Hadassah Window)",
+          "year": "1962",
+          "notes": "One of the twelve stained glass windows for the Hadassah Hebrew University Medical Center. The medium (stained glass) suits Chagall's colour sensibility better than oil on canvas."
+        }
+      ],
+      "dataset": {
+        "lot_count": 74,
+        "total_usd": 25644969,
+        "avg_usd": 346554,
+        "total_label": "$25.64M",
+        "avg_label": "$347k",
+        "top_lot": {
+          "title": "Bethsabée",
+          "hammer_usd": 4500000,
+          "sale_name": "Modern Evening Auction, NY 2024"
+        },
+        "top_ratio_lot": {
+          "title": "Prière dans la nuit",
+          "ratio": 41.61
+        }
+      }
+    },
+    {
       "norm_name": "FRANK STELLA",
       "display_name": "Frank Stella",
       "dates": "1936–2024",
@@ -1194,65 +1253,6 @@
         "top_ratio_lot": {
           "title": "Untitled (Season's Greetings)",
           "ratio": 3.87
-        }
-      }
-    },
-    {
-      "norm_name": "MARC CHAGALL",
-      "display_name": "Marc Chagall",
-      "dates": "1887–1985",
-      "nationality": "Belarusian-French",
-      "movement": "Modernism · Jewish Folk Tradition",
-      "movement_id": "modernism",
-      "bio": "Born Moishe Shagal in Vitebsk, Belarus, to a Hasidic Jewish family, Chagall absorbed Cubism's spatial fragmentation in Paris (1910–14) while keeping the visual culture of his hometown — floating figures, green-faced fiddlers, lovers suspended above rooftops — as his permanent subject matter. He returned to Russia after WWI, directed the Vitebsk Art School, then fled the Bolshevik purges for Berlin and Paris. The Nazi invasion of France sent him to the United States (1941–48), where he designed sets and costumes for Stravinsky's Firebird. His late Provence years produced the biblical works (the 17 paintings now in the Nice Biblical Message Museum), Paris Opera ceiling (1964), and stained glass commissions for the Hadassah Hospital, Jerusalem and the UN building, New York. His late work shows consistent aesthetic decline but unfailing market strength: the iconic vocabulary — green donkeys, flying couples, Vitebsk rooftops — maintains collector demand regardless of quality.",
-      "famous_works": [
-        {
-          "title": "I and the Village",
-          "year": "1911",
-          "notes": "The great synthesis of Cubist structure and Eastern European folk imagery. A goat and a man face each other across a circular composition containing the memory of Vitebsk."
-        },
-        {
-          "title": "The Birthday",
-          "year": "1915",
-          "notes": "Bella Rosenfeld (his future wife) floats above the floor bearing flowers. The levitation of joy — Chagall's most characteristic formal metaphor — rendered with intimate directness."
-        },
-        {
-          "title": "White Crucifixion",
-          "year": "1938",
-          "notes": "Christ on the cross surrounded by scenes of Nazi persecution. The most politically direct of all Chagall's works and one of the few in which the floating figures serve an explicitly critical function."
-        }
-      ],
-      "lesser_known_works": [
-        {
-          "title": "The Cattle Dealer",
-          "year": "1912",
-          "notes": "A more grounded work than the famous levitating canvases — figures and animals depicted with Fauvist flatness against a winter landscape. Less reproduced but structurally important."
-        },
-        {
-          "title": "Solitude",
-          "year": "1933",
-          "notes": "A rabbi and a cow on a dark ground. Made in the year of Hitler's appointment as Chancellor — the mood is premonitory and the imagery stripped back to essentials."
-        },
-        {
-          "title": "The Tribe of Levi (Hadassah Window)",
-          "year": "1962",
-          "notes": "One of the twelve stained glass windows for the Hadassah Hebrew University Medical Center. The medium (stained glass) suits Chagall's colour sensibility better than oil on canvas."
-        }
-      ],
-      "dataset": {
-        "lot_count": 73,
-        "total_usd": 24344649,
-        "avg_usd": 333488,
-        "total_label": "$24.34M",
-        "avg_label": "$333k",
-        "top_lot": {
-          "title": "Bethsabée",
-          "hammer_usd": 4500000,
-          "sale_name": "Modern Evening Auction, NY 2024"
-        },
-        "top_ratio_lot": {
-          "title": "Prière dans la nuit",
-          "ratio": 41.61
         }
       }
     },
@@ -7474,6 +7474,60 @@
       }
     },
     {
+      "norm_name": "PETER DOIG",
+      "display_name": "Peter Doig",
+      "dates": "b. 1959",
+      "nationality": "British (Scottish)",
+      "movement": "Contemporary · Figurative",
+      "movement_id": "contemporary",
+      "bio": "Peter Doig is the most commercially successful British painter of his generation and one of the defining voices in contemporary figurative painting, a Edinburgh-born artist whose snow-covered Canadian landscapes, tropical Trinidad scenes, and haunted architectural subjects have achieved some of the highest auction prices for any living British artist while sustaining an art world critical reputation for formal quality and psychological depth that commercial success has rarely eroded. Born in Edinburgh, raised in Trinidad and Canada, and trained at the Wimbledon School of Art, St Martin's School of Art, and the Chelsea School of Art, he draws on all three geographies in work of great atmospheric richness.\n\nDoig's paintings occupy the territory between representation and abstraction in a way that owes debts to both Munch's psychological colour and Cézanne's structural organisation of the pictorial field. His snow scenes of the late 1980s and early 1990s — Ski Jacket (1992–1993), Blotter (1993), Concrete Cabin (1991–1992) — achieve a particular atmospheric quality through dense surface working and a chromatic subtlety that gives the cold Canadian landscape a dreamlike, memory-saturated quality. His subsequent Trinidad work — painted after he relocated there in 2002 — introduces tropical colour and Caribbean subjects with no loss of his characteristic psychological weight.\n\nDoig's price records include the £7.1 million achieved by White Canoe (1990–1991) at Sotheby's London in 2007, then a record for a living European artist, and the $11.3 million for Swamped (1990) at Christie's New York in 2015.",
+      "famous_works": [
+        {
+          "title": "Blotter",
+          "year": "1993",
+          "notes": "A figure reflected in water at the foot of a snow-covered slope, among the most formally resolved of his early Canadian landscape works."
+        },
+        {
+          "title": "White Canoe",
+          "year": "1990–1991",
+          "notes": "A snow scene with a canoe at the edge of frozen water, sold for £7.1 million in 2007 — then a record for a living European artist."
+        },
+        {
+          "title": "Swamped",
+          "year": "1990",
+          "notes": "A small red canoe floating in dense water hyacinth, sold for $11.3 million in 2015."
+        }
+      ],
+      "lesser_known_works": [
+        {
+          "title": "Echo Lake",
+          "year": "1998",
+          "notes": "A figure emerging from dark water at night, combining the landscape and figure in an image of eerie psychological presence."
+        },
+        {
+          "title": "Pelican (Stag)",
+          "year": "2003",
+          "notes": "A Caribbean beach scene with the Pelican pub sign, demonstrating his transition from Canadian to Trinidadian subject matter."
+        }
+      ],
+      "dataset": {
+        "lot_count": 6,
+        "total_usd": 2803872,
+        "avg_usd": 467312,
+        "total_label": "$2.80M",
+        "avg_label": "$467k",
+        "top_lot": {
+          "title": "By a River",
+          "hammer_usd": 2167200,
+          "sale_name": "Evening Sale, Munich"
+        },
+        "top_ratio_lot": {
+          "title": "Alpinist (D2-1A)",
+          "ratio": 7.47
+        }
+      }
+    },
+    {
       "norm_name": "CECILY BROWN",
       "display_name": "Cecily Brown",
       "dates": "b. 1969",
@@ -11727,60 +11781,6 @@
         "top_ratio_lot": {
           "title": "mir Hering?!",
           "ratio": 4.3
-        }
-      }
-    },
-    {
-      "norm_name": "PETER DOIG",
-      "display_name": "Peter Doig",
-      "dates": "b. 1959",
-      "nationality": "British (Scottish)",
-      "movement": "Contemporary · Figurative",
-      "movement_id": "contemporary",
-      "bio": "Peter Doig is the most commercially successful British painter of his generation and one of the defining voices in contemporary figurative painting, a Edinburgh-born artist whose snow-covered Canadian landscapes, tropical Trinidad scenes, and haunted architectural subjects have achieved some of the highest auction prices for any living British artist while sustaining an art world critical reputation for formal quality and psychological depth that commercial success has rarely eroded. Born in Edinburgh, raised in Trinidad and Canada, and trained at the Wimbledon School of Art, St Martin's School of Art, and the Chelsea School of Art, he draws on all three geographies in work of great atmospheric richness.\n\nDoig's paintings occupy the territory between representation and abstraction in a way that owes debts to both Munch's psychological colour and Cézanne's structural organisation of the pictorial field. His snow scenes of the late 1980s and early 1990s — Ski Jacket (1992–1993), Blotter (1993), Concrete Cabin (1991–1992) — achieve a particular atmospheric quality through dense surface working and a chromatic subtlety that gives the cold Canadian landscape a dreamlike, memory-saturated quality. His subsequent Trinidad work — painted after he relocated there in 2002 — introduces tropical colour and Caribbean subjects with no loss of his characteristic psychological weight.\n\nDoig's price records include the £7.1 million achieved by White Canoe (1990–1991) at Sotheby's London in 2007, then a record for a living European artist, and the $11.3 million for Swamped (1990) at Christie's New York in 2015.",
-      "famous_works": [
-        {
-          "title": "Blotter",
-          "year": "1993",
-          "notes": "A figure reflected in water at the foot of a snow-covered slope, among the most formally resolved of his early Canadian landscape works."
-        },
-        {
-          "title": "White Canoe",
-          "year": "1990–1991",
-          "notes": "A snow scene with a canoe at the edge of frozen water, sold for £7.1 million in 2007 — then a record for a living European artist."
-        },
-        {
-          "title": "Swamped",
-          "year": "1990",
-          "notes": "A small red canoe floating in dense water hyacinth, sold for $11.3 million in 2015."
-        }
-      ],
-      "lesser_known_works": [
-        {
-          "title": "Echo Lake",
-          "year": "1998",
-          "notes": "A figure emerging from dark water at night, combining the landscape and figure in an image of eerie psychological presence."
-        },
-        {
-          "title": "Pelican (Stag)",
-          "year": "2003",
-          "notes": "A Caribbean beach scene with the Pelican pub sign, demonstrating his transition from Canadian to Trinidadian subject matter."
-        }
-      ],
-      "dataset": {
-        "lot_count": 5,
-        "total_usd": 636672,
-        "avg_usd": 127334,
-        "total_label": "$637k",
-        "avg_label": "$127k",
-        "top_lot": {
-          "title": "Figures in a Wood",
-          "hammer_usd": 355600,
-          "sale_name": "Post-War &amp; Contemporary Art Day Sale"
-        },
-        "top_ratio_lot": {
-          "title": "Alpinist (D2-1A)",
-          "ratio": 7.47
         }
       }
     },
