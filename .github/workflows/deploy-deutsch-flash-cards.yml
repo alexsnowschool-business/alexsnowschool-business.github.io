@@ -33,5 +33,6 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4"
-          workingDirectory: deutsch-flash-cards
-          command: deploy
+          # Explicit config: the repo root has its own wrangler.jsonc (assets: ./dist)
+          # that wrangler would otherwise pick up. Asset paths resolve relative to this file.
+          command: deploy --config deutsch-flash-cards/wrangler.toml
