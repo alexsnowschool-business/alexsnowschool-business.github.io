@@ -1,4 +1,4 @@
-# Deutsch Archive (German flashcards)
+# Deutsch Flashcards
 
 Static site: index.html + 5 data files (.js). No build step, no server code, no external requests.
 

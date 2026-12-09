@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
-<title>Deutsch Archive: German Flashcards (B1 + Leben in Deutschland)</title>
+<title>Deutsch Flashcards: German B1 + Leben in Deutschland</title>
 <meta name="claude:search" content="German flashcards nouns verbs B1 Leben in Deutschland LiD art culture strong verbs separable reflexive dative">
 <style>
 :root{
@@ -63,7 +63,6 @@ select:focus,input:focus{outline:none;border-bottom-color:var(--accent)}
 .card[data-g="der"]{border-top-color:var(--der)}
 .card[data-g="die"]{border-top-color:var(--die)}
 .card[data-g="das"]{border-top-color:var(--das)}
-.emoji{font-size:2.6rem;line-height:1;opacity:.9}
 .big{font-family:var(--serif);font-size:2.4rem;font-weight:500;word-break:break-word;line-height:1.15}
 .hint{color:var(--muted);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
 .en{font-family:var(--serif);font-size:1.6rem;font-style:italic}
@@ -103,7 +102,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <main>
-  <div class="top"><span class="mark">D</span><span class="site">Deutsch Archive</span></div>
+  <div class="top"><span class="mark">D</span><span class="site">Deutsch Flashcards</span></div>
   <p class="crumb">Library · I. Nomen &amp; Verben</p>
   <h1>Words to be <em>read</em> and remembered.</h1>
   <p class="sub">Flashcards for the B1 exam and Leben in Deutschland, with a little culture and art on the side.</p>
@@ -146,8 +145,8 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   <div id="stage"></div>
 
   <div class="btns">
-    <button class="learn" id="bLearn">🔁 Still learning</button>
-    <button class="know" id="bKnow">✅ I know it</button>
+    <button class="learn" id="bLearn">Still learning</button>
+    <button class="know" id="bKnow">I know it</button>
   </div>
   <div class="nav">
     <button id="bPrev">← Back</button>
@@ -155,11 +154,11 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     <button id="bNext">Next →</button>
   </div>
   <div class="tools">
-    <button id="bShuffle">🔀 Shuffle</button>
-    <button id="bOrder">↩ Original order</button>
+    <button id="bShuffle">Shuffle</button>
+    <button id="bOrder">Original order</button>
     <button id="bReset">Reset progress</button>
   </div>
-<footer>Deutsch Archive · B1 and Leben in Deutschland study cards · progress is saved only in your browser.</footer>
+<footer>Deutsch Flashcards · B1 and Leben in Deutschland study cards · progress is saved only in your browser.</footer>
 </main>
 
 <script src="nouns1.js"></script>
@@ -209,7 +208,6 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 
   function frontNoun(c, dir){
     var f=el("div","front");
-    f.appendChild(el("div","emoji",c[7]));
     if(dir==="de"){
       var b=el("div","big"); var a=el("span","art-"+c[0],c[0]+" "); b.appendChild(a); b.appendChild(document.createTextNode(c[1])); f.appendChild(b);
     } else {
@@ -224,13 +222,12 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     else { var t=el("div","big"); t.appendChild(el("span","art-"+c[0],c[0]+" ")); t.appendChild(document.createTextNode(c[1])); b.appendChild(t); }
     var r=el("div","row"); r.appendChild(el("span",null,"Plural: ")); r.appendChild(document.createTextNode(c[2]||"—")); b.appendChild(r);
     var ex=el("div","ex"); ex.appendChild(el("div","de",c[4])); ex.appendChild(el("div","eng",c[5])); b.appendChild(ex);
-    if(c[9]) b.appendChild(el("div","note","💡 "+c[9]));
+    if(c[9]) b.appendChild(el("div","note","Note: "+c[9]));
     var bd=el("div","badges"); bd.appendChild(el("span","badge",c[8])); bd.appendChild(el("span","badge",c[6]+" · "+CTX[c[6]])); b.appendChild(bd);
     return b;
   }
   function frontVerb(c, dir){
     var f=el("div","front");
-    f.appendChild(el("div","emoji",c[9]));
     f.appendChild(el("div","big",dir==="de"?c[0]:c[1]));
     f.appendChild(el("div","hint","Tap to flip"));
     return f;
@@ -242,7 +239,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     [["er/sie/es",c[3]],["Präteritum (simple past)",c[4]],["Perfekt (Partizip II)",c[5]]].forEach(function(p){ dl.appendChild(el("dt",null,p[0])); dl.appendChild(el("dd",null,p[1])); });
     b.appendChild(dl);
     var ex=el("div","ex"); ex.appendChild(el("div","de",c[6])); ex.appendChild(el("div","eng",c[7])); b.appendChild(ex);
-    if(c[10]) b.appendChild(el("div","note","💡 "+c[10]));
+    if(c[10]) b.appendChild(el("div","note","Note: "+c[10]));
     var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[8]+" · "+CTX[c[8]])); b.appendChild(bd);
     return b;
   }
@@ -251,7 +248,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     var stage=$("stage"); stage.innerHTML="";
     var known=0; list.forEach(function(c){ if(progress[key(c)]==="know") known++; });
     $("count").textContent = list.length ? "Card "+(idx+1)+" of "+list.length : "No cards";
-    $("prog").textContent = "✅ "+known+" known of "+list.length;
+    $("prog").textContent = known+" known of "+list.length;
     $("trackFill").style.width = list.length ? Math.round(100*known/list.length)+"%" : "0%";
     if(!list.length){ stage.appendChild(el("div","empty","No cards match these filters.")); return; }
     var c=list[idx], dir=$("fDir").value;
@@ -261,7 +258,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     if(mode==="n"){ card.appendChild(frontNoun(c,dir)); card.appendChild(backNoun(c,dir)); }
     else { card.appendChild(frontVerb(c,dir)); card.appendChild(backVerb(c,dir)); }
     var s=progress[key(c)];
-    if(s){ card.appendChild(el("div","status "+(s==="know"?"k":"l"), s==="know"?"✅ known":"🔁 still learning")); }
+    if(s){ card.appendChild(el("div","status "+(s==="know"?"k":"l"), s==="know"?"known":"still learning")); }
     card.addEventListener("click",flip);
     card.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); flip(); } });
     frame.appendChild(card); stage.appendChild(frame);

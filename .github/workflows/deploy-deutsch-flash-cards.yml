@@ -1,4 +1,4 @@
-# Deploy the Deutsch Archive flashcards to Cloudflare (Workers static assets).
+# Deploy the Deutsch Flashcards site to Cloudflare (Workers static assets).
 # No build step: deutsch-flash-cards/ is plain HTML + JS, configured by its own wrangler.toml.
 name: Deploy Deutsch Flash Cards to Cloudflare
 
