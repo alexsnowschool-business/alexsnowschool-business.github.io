@@ -1,0 +1,37 @@
+# Deploy the Deutsch Archive flashcards to Cloudflare (Workers static assets).
+# No build step: deutsch-flash-cards/ is plain HTML + JS, configured by its own wrangler.toml.
+name: Deploy Deutsch Flash Cards to Cloudflare
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "deutsch-flash-cards/**"
+      - ".github/workflows/deploy-deutsch-flash-cards.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-deploy-deutsch-flash-cards
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          workingDirectory: deutsch-flash-cards
+          command: deploy
