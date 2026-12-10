@@ -1,0 +1,36 @@
+// Noun cards: [article, word, plural, English, German example, English example, context (A=Alltag, L=Leben in Deutschland, K=Kunst & Kultur), unused (empty), group, note]
+window.D = window.D || { n: [], v: [] };
+D.n.push(
+// ---- Medien & Kommunikation ----
+["die","Nachricht","Nachrichten","message; news item","Ich habe dir eine Nachricht geschickt.","I sent you a message.","A","","Medien & Kommunikation","Die Nachrichten (pl.) = the news broadcast."],
+["der","Brief","Briefe","letter","Ich schreibe einen Brief an meine Oma.","I am writing a letter to my grandma.","A","","Medien & Kommunikation",""],
+["die","E-Mail","E-Mails","email","Ich schicke Ihnen eine E-Mail.","I will send you an email.","A","","Medien & Kommunikation",""],
+["das","Internet","nur Singular","internet","Im Internet findet man alles.","You can find everything on the internet.","A","","Medien & Kommunikation",""],
+["die","Webseite","Webseiten","website","Die Webseite ist sehr übersichtlich.","The website is very clear.","A","","Medien & Kommunikation","Also: die Website."],
+["das","Passwort","Passwörter","password","Ich habe mein Passwort vergessen.","I have forgotten my password.","A","","Medien & Kommunikation",""],
+["der","Anruf","Anrufe","(phone) call","Ich erwarte einen wichtigen Anruf.","I am expecting an important call.","A","","Medien & Kommunikation","Verb: anrufen."],
+["die","Telefonnummer","Telefonnummern","phone number","Wie ist Ihre Telefonnummer?","What is your phone number?","A","","Medien & Kommunikation",""],
+["das","Fernsehen","nur Singular","television (medium)","Im Fernsehen läuft ein Krimi.","There is a thriller on TV.","A","","Medien & Kommunikation","The device is der Fernseher."],
+["das","Radio","Radios","radio","Morgens höre ich Radio.","I listen to the radio in the morning.","A","","Medien & Kommunikation",""],
+["die","Sendung","Sendungen","(broadcast) programme","Ich sehe gern Sendungen über Natur.","I like watching programmes about nature.","A","","Medien & Kommunikation",""],
+["der","Artikel","Artikel","article","Ich habe einen interessanten Artikel gelesen.","I read an interesting article.","A","","Medien & Kommunikation",""],
+["die","Zeitschrift","Zeitschriften","magazine","Sie liest jede Woche eine Zeitschrift.","She reads a magazine every week.","A","","Medien & Kommunikation",""],
+["das","Programm","Programme","programme","Was läuft heute im Programm?","What is on today?","A","","Medien & Kommunikation",""],
+["die","Werbung","nur Singular","advertising","Im Briefkasten ist nur Werbung.","There is only advertising in the mailbox.","A","","Medien & Kommunikation",""],
+["das","Foto","Fotos","photo","Ich mache ein Foto vom Schloss.","I am taking a photo of the castle.","A","","Medien & Kommunikation",""],
+["die","Information","Informationen","information","Hier finden Sie alle Informationen.","Here you will find all the information.","A","","Medien & Kommunikation","German often uses the plural."],
+["die","Auskunft","Auskünfte","information (given on request)","Können Sie mir eine Auskunft geben?","Can you give me some information?","A","","Medien & Kommunikation","At an info desk: die Auskunft."],
+["die","Frage","Fragen","question","Haben Sie noch Fragen?","Do you have any more questions?","A","","Medien & Kommunikation","eine Frage stellen = to ask a question."],
+["die","Antwort","Antworten","answer","Die Antwort ist richtig.","The answer is correct.","A","","Medien & Kommunikation",""],
+["das","Gespräch","Gespräche","conversation","Das Gespräch dauerte eine Stunde.","The conversation lasted an hour.","A","","Medien & Kommunikation",""],
+["das","Thema","Themen","topic","Das Thema ist sehr wichtig.","The topic is very important.","A","","Medien & Kommunikation",""],
+["der","Text","Texte","text","Lesen Sie den Text und beantworten Sie die Fragen.","Read the text and answer the questions.","A","","Medien & Kommunikation",""],
+["das","Wörterbuch","Wörterbücher","dictionary","Ich schlage das Wort im Wörterbuch nach.","I look the word up in the dictionary.","A","","Medien & Kommunikation",""],
+["der","Satz","Sätze","sentence","Bilden Sie bitte einen Satz.","Please form a sentence.","A","","Medien & Kommunikation",""],
+["das","Beispiel","Beispiele","example","Ich gebe Ihnen ein Beispiel.","I will give you an example.","A","","Medien & Kommunikation","zum Beispiel (z. B.) = for example."],
+["die","Bedeutung","Bedeutungen","meaning","Was ist die Bedeutung dieses Wortes?","What is the meaning of this word?","A","","Medien & Kommunikation",""],
+["das","Ergebnis","Ergebnisse","result","Das Ergebnis kommt morgen.","The result comes tomorrow.","A","","Medien & Kommunikation",""],
+["der","Fehler","Fehler","mistake","Ich habe einen Fehler gemacht.","I made a mistake.","A","","Medien & Kommunikation","einen Fehler machen."],
+["das","Problem","Probleme","problem","Kein Problem!","No problem!","A","","Medien & Kommunikation",""],
+["die","Lösung","Lösungen","solution","Wir suchen nach einer Lösung.","We are looking for a solution.","A","","Medien & Kommunikation",""]
+);

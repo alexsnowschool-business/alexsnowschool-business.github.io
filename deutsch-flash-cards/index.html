@@ -16,7 +16,6 @@
   --der:#2f4a73; --die:#8a3a33; --das:#6b6a2e;
   --ok:#3d6b4f; --warn:#8a6420;
   --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -34,7 +33,7 @@
 html,body{margin:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 button,select,input,.card{touch-action:manipulation}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);padding:0 max(16px,env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100vh;min-height:100dvh}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);padding:0 max(16px,env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100vh;min-height:100dvh}
 main{max-width:640px;margin:0 auto}
 .top{display:flex;align-items:center;gap:10px;padding:calc(16px + env(safe-area-inset-top)) 0 16px;border-bottom:1px solid var(--line);margin-bottom:28px}
 .mark{width:26px;height:26px;display:block}
@@ -46,7 +45,7 @@ h1 em{color:var(--accent)}
 .legend{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:0 0 22px;font-size:.82rem;color:var(--muted)}
 .legend b{color:var(--ink);font-weight:600}
 .art-der{color:var(--der)} .art-die{color:var(--die)} .art-das{color:var(--das)}
-.sec{font:.72rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.sec{font:.72rem var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
 .tabs{display:flex;gap:22px;margin-bottom:18px;border-bottom:1px solid var(--line)}
 .tab{padding:12px 0;min-height:44px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--muted);font:500 1.05rem var(--serif);cursor:pointer}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
@@ -83,7 +82,7 @@ select:focus,input:focus{outline:none;border-bottom-color:var(--accent)}
 .forms{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;text-align:left;font-size:.92rem;width:100%;margin:0}
 .forms dt{color:var(--muted)} .forms dd{margin:0;font-family:var(--serif);font-size:1.1rem}
 .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.btns button,.tools button,.nav button{min-height:48px;padding:12px 10px;border-radius:0;border:1px solid var(--ink);background:transparent;color:var(--ink);font:500 .85rem var(--sans);letter-spacing:.06em;cursor:pointer}
+.btns button,.tools button,.nav button{min-height:48px;padding:12px 10px;border-radius:0;border:1px solid var(--ink);background:transparent;color:var(--ink);font:500 .95rem var(--serif);letter-spacing:.06em;cursor:pointer}
 @media (hover:hover){.btns button:hover,.nav button:hover,.tools button:hover{background:var(--chip)}.btns .know:hover{background:var(--ink);opacity:.85}}
 .btns button:active,.nav button:active,.tools button:active{background:var(--chip)}
 .btns .know{background:var(--ink);color:var(--bg)}
@@ -91,12 +90,22 @@ select:focus,input:focus{outline:none;border-bottom-color:var(--accent)}
 .nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:10px}
 .nav button,.tools button{border-color:var(--line)}
 .tools{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
-.tools button{flex:1 1 auto;font-size:.8rem;min-height:44px;padding:8px;color:var(--muted)}
+.tools button{flex:1 1 auto;font-size:.9rem;min-height:44px;padding:8px;color:var(--muted)}
 .status{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-top:6px}
 .status.k{color:var(--ok)} .status.l{color:var(--warn)}
 .empty{padding:40px 0;text-align:center;color:var(--muted);font-family:var(--serif);font-style:italic}
+details.panel{margin:0 0 12px;border-bottom:1px solid var(--line)}
+.panel summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.panel summary::-webkit-details-marker{display:none}
+.panel summary::after{content:"+";font-size:1.1rem;line-height:1}
+.panel[open] summary::after{content:"\2212"}
+.panel summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel__body{padding-top:6px}
+.dict{display:inline-block;margin-top:2px;color:var(--muted);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--line)}
+.dict:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (hover:hover){.dict:hover{color:var(--ink);border-bottom-color:var(--ink)}}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:.75rem;color:var(--muted)}
-@media (max-width:480px){.card{min-height:280px;padding:24px 16px}.tools button{flex:1 1 100%}}
+@media (max-width:480px){.card{min-height:280px;padding:24px 16px}.crumb,.sub{display:none}h1{margin-bottom:14px}.top{margin-bottom:18px}.tools button{flex:1 1 100%}}
 @media (max-width:400px){.big{font-size:1.9rem}.en{font-size:1.4rem}.filters{grid-template-columns:1fr}h1{font-size:1.9rem}}
 @media (max-height:500px) and (orientation:landscape){.card{min-height:220px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -105,21 +114,23 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <body>
 <main>
   <div class="top"><img class="mark" src="logo.png" alt="" width="26" height="26"><span class="site">Deutsch Flashcards</span></div>
-  <p class="crumb">Library · I. Nomen &amp; Verben</p>
+  <p class="crumb">Library · I. Verben &amp; Nomen</p>
   <h1>Words to be <em>read</em> and remembered.</h1>
   <p class="sub">Flashcards for the B1 exam and Leben in Deutschland, with a little culture and art on the side.</p>
 
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tabV" aria-selected="true">Verbs</button>
+    <button class="tab" role="tab" id="tabN" aria-selected="false">Nouns</button>
+  </div>
+
+  <details class="panel" id="panel">
+    <summary><span>Filters &amp; direction · <span id="fsum"></span></span></summary>
+    <div class="panel__body">
   <div class="legend">
     <b>der</b> <span class="art-der">■ blue</span> · <b>die</b> <span class="art-die">■ red</span> · <b>das</b> <span class="art-das">■ olive</span><br>
     <b>A</b> = Alltag (everyday life) · <b>L</b> = LiD, Leben in Deutschland (Life in Germany test) · <b>K</b> = Kunst &amp; Kultur (art and culture)<br>
     Tap the card to flip it. Swipe left or right for the next or previous card.
   </div>
-
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tabN" aria-selected="true">Nouns</button>
-    <button class="tab" role="tab" id="tabV" aria-selected="false">Verbs</button>
-  </div>
-
   <div class="filters">
     <select id="fGroup" aria-label="Group"></select>
     <select id="fCtx" aria-label="Context">
@@ -140,6 +151,8 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     </select>
     <input class="full" type="search" id="fSearch" placeholder="Search a word (German or English)" aria-label="Search">
   </div>
+    </div>
+  </details>
 
   <div class="bar"><span id="count"></span><span id="prog"></span></div>
   <div class="track"><i id="trackFill"></i></div>
@@ -163,16 +176,33 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <footer>Deutsch Flashcards · B1 and Leben in Deutschland study cards · progress is saved only in your browser.</footer>
 </main>
 
-<script src="nouns1.js"></script>
-<script src="nouns2.js"></script>
-<script src="verbs1.js"></script>
-<script src="verbs2.js"></script>
-<script src="verbs3.js"></script>
+<script src="nouns/family.js"></script>
+<script src="nouns/home.js"></script>
+<script src="nouns/food.js"></script>
+<script src="nouns/body-health.js"></script>
+<script src="nouns/clothing.js"></script>
+<script src="nouns/work.js"></script>
+<script src="nouns/society.js"></script>
+<script src="nouns/travel.js"></script>
+<script src="nouns/nature-time-animals.js"></script>
+<script src="nouns/school-tech.js"></script>
+<script src="nouns/art-culture.js"></script>
+<script src="nouns/shopping-money.js"></script>
+<script src="nouns/feelings.js"></script>
+<script src="nouns/media.js"></script>
+<script src="nouns/environment.js"></script>
+<script src="verbs/helper-mixed.js"></script>
+<script src="verbs/regular.js"></script>
+<script src="verbs/strong.js"></script>
+<script src="verbs/separable.js"></script>
+<script src="verbs/reflexive.js"></script>
+<script src="verbs/dative.js"></script>
+<script src="verbs/prepositions.js"></script>
 <script>
 (function(){
   var D = window.D || {n:[],v:[]};
   var CTX = {A:"Alltag", L:"LiD", K:"Kunst & Kultur"};
-  var mode = "n", idx = 0, flipped = false, list = [], shuffled = false;
+  var mode = "v", idx = 0, flipped = false, list = [], shuffled = false;
   var progress = {};
   try { progress = JSON.parse(localStorage.getItem("deFlash1") || "{}"); } catch(e){ progress = {}; }
   function save(){ try { localStorage.setItem("deFlash1", JSON.stringify(progress)); } catch(e){} }
@@ -191,7 +221,18 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     data.forEach(function(c){ var g=groupOf(c); if(!seen[g]){ seen[g]=1; var x=el("option",null,g); x.value=g; sel.appendChild(x);} });
   }
 
-  function build(keepOrder){
+  var VIEW_KEY = "deFlash1.view";
+  function saveView(){
+    try { localStorage.setItem(VIEW_KEY, JSON.stringify({
+      mode:mode, group:$("fGroup").value, ctx:$("fCtx").value, status:$("fStatus").value, dir:$("fDir").value,
+      q:$("fSearch").value, shuffled:shuffled, card:list.length ? key(list[idx]) : "", open:$("panel").open
+    })); } catch(e){}
+  }
+  function setSel(id, val){
+    var sel=$(id); if(typeof val!=="string") return;
+    for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value===val){ sel.value=val; return; } }
+  }
+  function build(keepOrder, focusKey){
     var g=$("fGroup").value, cx=$("fCtx").value, st=$("fStatus").value, q=$("fSearch").value.trim().toLowerCase();
     var base = D[mode].filter(function(c){
       if(g && groupOf(c)!==g) return false;
@@ -205,9 +246,19 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
       return true;
     });
     if(shuffled && !keepOrder){ for(var i=base.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=base[i]; base[i]=base[j]; base[j]=t; } }
-    list = base; idx = 0; flipped = false; render();
+    list = base; idx = 0; flipped = false;
+    if(focusKey){ for(var k=0;k<list.length;k++){ if(key(list[k])===focusKey){ idx=k; break; } } }
+    render();
   }
 
+  function dictLink(word){
+    var q=word.replace(/\s*\([^)]*\)/g,"").replace(/^sich\s+(etwas\s+)?/,"").trim();
+    var a=el("a","dict","Hear it on dict.cc");
+    a.href="https://www.dict.cc/?s="+encodeURIComponent(q); a.target="_blank"; a.rel="noopener noreferrer";
+    a.setAttribute("aria-label","Open "+q+" on dict.cc (opens in a new tab)");
+    a.addEventListener("click",function(e){ e.stopPropagation(); });
+    return a;
+  }
   function frontNoun(c, dir){
     var f=el("div","front");
     if(dir==="de"){
@@ -225,6 +276,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     var r=el("div","row"); r.appendChild(el("span",null,"Plural: ")); r.appendChild(document.createTextNode(c[2]||"—")); b.appendChild(r);
     var ex=el("div","ex"); ex.appendChild(el("div","de",c[4])); ex.appendChild(el("div","eng",c[5])); b.appendChild(ex);
     if(c[9]) b.appendChild(el("div","note","Note: "+c[9]));
+    b.appendChild(dictLink(c[1]));
     var bd=el("div","badges"); bd.appendChild(el("span","badge",c[8])); bd.appendChild(el("span","badge",c[6]+" · "+CTX[c[6]])); b.appendChild(bd);
     return b;
   }
@@ -242,6 +294,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     b.appendChild(dl);
     var ex=el("div","ex"); ex.appendChild(el("div","de",c[6])); ex.appendChild(el("div","eng",c[7])); b.appendChild(ex);
     if(c[10]) b.appendChild(el("div","note","Note: "+c[10]));
+    b.appendChild(dictLink(c[0]));
     var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[8]+" · "+CTX[c[8]])); b.appendChild(bd);
     return b;
   }
@@ -252,6 +305,10 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     $("count").textContent = list.length ? "Card "+(idx+1)+" of "+list.length : "No cards";
     $("prog").textContent = known+" known of "+list.length;
     $("trackFill").style.width = list.length ? Math.round(100*known/list.length)+"%" : "0%";
+    var active=0; ["fGroup","fCtx","fStatus"].forEach(function(id){ if($(id).value) active++; });
+    if($("fSearch").value.trim()) active++;
+    $("fsum").textContent = active ? active+" active" : "none active";
+    saveView();
     if(!list.length){ stage.appendChild(el("div","empty","No cards match these filters.")); return; }
     var c=list[idx], dir=$("fDir").value;
     var frame=el("div","frame"); var card=el("div","card"+(flipped?" flipped":""));
@@ -262,7 +319,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     var s=progress[key(c)];
     if(s){ card.appendChild(el("div","status "+(s==="know"?"k":"l"), s==="know"?"known":"still learning")); }
     card.addEventListener("click",flip);
-    card.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); flip(); } });
+    card.addEventListener("keydown",function(e){ if(e.target!==card) return; if(e.key==="Enter"||e.key===" "){ e.preventDefault(); flip(); } });
     frame.appendChild(card); stage.appendChild(frame);
   }
 
@@ -306,7 +363,17 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     else if(e.key==="ArrowLeft") go(-1);
   });
 
-  fillGroups(); build();
+  $("panel").addEventListener("toggle", saveView);
+  var view=null;
+  try { view=JSON.parse(localStorage.getItem(VIEW_KEY) || "null"); } catch(e){ view=null; }
+  if(!view || typeof view!=="object") view=null;
+  if(view && view.mode==="v") mode="v";
+  if(view) shuffled=!!view.shuffled;
+  $("tabN").setAttribute("aria-selected", mode==="n"); $("tabV").setAttribute("aria-selected", mode==="v");
+  fillGroups();
+  if(view){ setSel("fGroup",view.group); setSel("fCtx",view.ctx); setSel("fStatus",view.status); setSel("fDir",view.dir); if(typeof view.q==="string") $("fSearch").value=view.q; }
+  $("panel").open = (view && typeof view.open==="boolean") ? view.open : window.matchMedia("(min-width:640px)").matches;
+  build(false, view && view.card);
 })();
 </script>
 </body>

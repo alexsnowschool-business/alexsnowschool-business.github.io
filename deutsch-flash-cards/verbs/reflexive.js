@@ -1,7 +1,7 @@
-// Verb cards part 3: reflexive verbs and dative verbs
+// Verb cards: [infinitive, English, group, er/sie/es (present), Präteritum (er/sie/es), Partizip II (with helper), German example, English example, context (A/L/K), unused (empty), note]
 window.D = window.D || { n: [], v: [] };
 D.v.push(
-// ---- Reflexive Verben (accusative: mich, dich, sich, uns, euch, sich) ----
+// ---- Reflexive Verben ----
 ["sich fühlen","to feel","Reflexive Verben","fühlt sich","fühlte sich","hat sich gefühlt","Ich fühle mich heute nicht gut.","I don't feel well today.","A","","Ich fühle mich ..., du fühlst dich ..., er fühlt sich ..."],
 ["sich aufregen","to get worked up","Reflexive Verben","regt sich auf","regte sich auf","hat sich aufgeregt","Reg dich nicht auf!","Don't get upset!","A","","Separable AND reflexive. sich aufregen über + accusative."],
 ["sich anmelden","to register, to sign up","Reflexive Verben","meldet sich an","meldete sich an","hat sich angemeldet","Du musst dich in der Stadt anmelden.","You have to register in the city.","L","","Anmeldung at the Bürgeramt (citizens' office) within 2 weeks after moving: a typical LiD topic."],
@@ -32,8 +32,6 @@ D.v.push(
 ["sich treffen","to meet (each other)","Reflexive Verben","trifft sich","traf sich","hat sich getroffen","Wir treffen uns um acht vor dem Museum.","We meet at eight in front of the museum.","A","","Plural reflexive = each other."],
 ["sich kennenlernen","to get to know each other","Reflexive Verben","lernt sich kennen","lernte sich kennen","hat sich kennengelernt","Wir haben uns auf einer Party kennengelernt.","We met at a party.","A","",""],
 ["sich verabschieden","to say goodbye","Reflexive Verben","verabschiedet sich","verabschiedete sich","hat sich verabschiedet","Ich verabschiede mich von meinen Gästen.","I say goodbye to my guests.","A","","sich verabschieden von + dative."],
-
-// ---- Reflexive with DATIVE pronoun (when there is another accusative object) ----
 ["sich die Zähne putzen","to brush one's teeth","Reflexive Verben","putzt sich die Zähne","putzte sich die Zähne","hat sich die Zähne geputzt","Ich putze mir zweimal am Tag die Zähne.","I brush my teeth twice a day.","A","","Dative reflexive: mir, dir, sich, uns, euch, sich. The object (die Zähne) is accusative."],
 ["sich die Hände waschen","to wash one's hands","Reflexive Verben","wäscht sich die Hände","wusch sich die Hände","hat sich die Hände gewaschen","Wasch dir die Hände vor dem Essen!","Wash your hands before eating!","A","",""],
 ["sich die Haare kämmen","to comb one's hair","Reflexive Verben","kämmt sich die Haare","kämmte sich die Haare","hat sich die Haare gekämmt","Er kämmt sich die Haare.","He combs his hair.","A","",""],
@@ -43,20 +41,31 @@ D.v.push(
 ["sich etwas leihen","to borrow something","Reflexive Verben","leiht sich etwas","lieh sich etwas","hat sich etwas geliehen","Ich leihe mir ein Buch aus der Bibliothek.","I borrow a book from the library.","A","","leihen (to lend) vs sich leihen (to borrow)."],
 ["sich etwas wünschen","to wish for something","Reflexive Verben","wünscht sich etwas","wünschte sich etwas","hat sich etwas gewünscht","Was wünschst du dir zu Weihnachten?","What do you wish for at Christmas?","K","","Weihnachten = a big German tradition (Christkindlmarkt, Adventskranz)."],
 ["sich etwas brechen","to break (a body part)","Reflexive Verben","bricht sich etwas","brach sich etwas","hat sich etwas gebrochen","Ich habe mir den Fuß gebrochen.","I broke my foot.","A","","Useful at the doctor (beim Arzt)."],
-
-// ---- Dativverben (the person is in the DATIVE) ----
-["antworten","to answer","Dativverben","antwortet","antwortete","hat geantwortet","Er antwortet dem Lehrer.","He answers the teacher.","A","","Dative: dem, der, dem, den + -n. Stem ends in -t: er antwortet."],
-["danken","to thank","Dativverben","dankt","dankte","hat gedankt","Ich danke dir für das Geschenk.","I thank you for the gift.","A","","Danke schön! Bitte schön!"],
-["folgen","to follow","Dativverben","folgt","folgte","ist gefolgt","Folgen Sie mir bitte.","Please follow me.","A","","Uses sein."],
-["gehören","to belong to","Dativverben","gehört","gehörte","hat gehört","Das Buch gehört mir.","The book belongs to me.","A","","Wem gehört das? = Whose is that?"],
-["gefallen","to please, to like","Dativverben","gefällt","gefiel","hat gefallen","Das Bild gefällt mir sehr.","I like the picture very much.","K","","The thing is the subject: Das Bild gefällt mir. Don't use gefallen for people you love."],
-["glauben","to believe","Dativverben","glaubt","glaubte","hat geglaubt","Ich glaube dir.","I believe you.","A","","With a person: dative. With a thing: accusative (Ich glaube das nicht)."],
-["gratulieren","to congratulate","Dativverben","gratuliert","gratulierte","hat gratuliert","Ich gratuliere dir zum Geburtstag.","I congratulate you on your birthday.","A","","gratulieren zu + dative. Inseparable: no ge- (gratuliert)."],
-["helfen","to help","Dativverben","hilft","half","hat geholfen","Kannst du mir bitte helfen?","Can you please help me?","A","","Strong verb with e → i: du hilfst, er hilft."],
-["passen","to fit, to suit","Dativverben","passt","passte","hat gepasst","Die Jacke passt dir gut.","The jacket suits you well.","A","","Also: Das passt mir nicht = That doesn't suit me (time, plans)."],
-["schmecken","to taste","Dativverben","schmeckt","schmeckte","hat geschmeckt","Der Kuchen schmeckt mir gut.","I like how the cake tastes.","A","","Es schmeckt (mir). Guten Appetit!"],
-["verzeihen","to forgive","Dativverben","verzeiht","verzieh","hat verziehen","Bitte verzeihen Sie mir!","Please forgive me!","A","","Strong verb: verzeihen, verzieh, hat verziehen."],
-["gelingen","to succeed (work out)","Dativverben","gelingt","gelang","ist gelungen","Der Kuchen ist mir gelungen.","The cake turned out well for me.","A","","Uses sein."],
-["fehlen","to be missing; to miss","Dativverben","fehlt","fehlte","hat gefehlt","Du fehlst mir.","I miss you.","A","","Was fehlt Ihnen? = What's wrong (at the doctor)?"],
-["zuhören","to listen to","Dativverben","hört zu","hörte zu","hat zugehört","Hör mir bitte zu!","Please listen to me!","A","","Separable + dative."]
+["sich bewerben","to apply (for a job)","Reflexive Verben","bewirbt sich","bewarb sich","hat sich beworben","Ich bewerbe mich um eine Stelle als Verkäufer.","I am applying for a job as a salesperson.","A","","sich bewerben um + Akk. (job), bei + Dat. (company). Die Bewerbung = application."],
+["sich entscheiden","to decide","Reflexive Verben","entscheidet sich","entschied sich","hat sich entschieden","Ich habe mich für das blaue Kleid entschieden.","I decided on the blue dress.","A","","sich entscheiden für + Akk."],
+["sich unterhalten","to chat, to converse","Reflexive Verben","unterhält sich","unterhielt sich","hat sich unterhalten","Wir unterhalten uns oft über Politik.","We often chat about politics.","A","","sich unterhalten mit + Dat. / über + Akk."],
+["sich verlaufen","to get lost (on foot)","Reflexive Verben","verläuft sich","verlief sich","hat sich verlaufen","Wir haben uns im Wald verlaufen.","We got lost in the forest.","A","","By car: sich verfahren."],
+["sich verlieben","to fall in love","Reflexive Verben","verliebt sich","verliebte sich","hat sich verliebt","Sie hat sich in einen Kollegen verliebt.","She fell in love with a colleague.","A","","sich verlieben in + Akk. Adjective: verliebt."],
+["sich verspäten","to be late","Reflexive Verben","verspätet sich","verspätete sich","hat sich verspätet","Der Zug verspätet sich um zehn Minuten.","The train is ten minutes late.","A","","Die Verspätung = delay."],
+["sich ärgern","to be annoyed","Reflexive Verben","ärgert sich","ärgerte sich","hat sich geärgert","Ich ärgere mich über den Lärm.","I am annoyed about the noise.","A","","sich ärgern über + Akk."],
+["sich beschweren","to complain","Reflexive Verben","beschwert sich","beschwerte sich","hat sich beschwert","Die Gäste beschweren sich über das Essen.","The guests complain about the food.","A","","sich beschweren über + Akk., bei + Dat. Die Beschwerde = complaint."],
+["sich bedanken","to say thank you","Reflexive Verben","bedankt sich","bedankte sich","hat sich bedankt","Ich bedanke mich für die Einladung.","I thank you for the invitation.","A","","sich bedanken für + Akk."],
+["sich kümmern","to take care of","Reflexive Verben","kümmert sich","kümmerte sich","hat sich gekümmert","Wer kümmert sich um den Hund?","Who is taking care of the dog?","A","","sich kümmern um + Akk."],
+["sich konzentrieren","to concentrate","Reflexive Verben","konzentriert sich","konzentrierte sich","hat sich konzentriert","Ich kann mich bei dem Lärm nicht konzentrieren.","I cannot concentrate with this noise.","A","","sich konzentrieren auf + Akk."],
+["sich vorbereiten","to prepare (oneself)","Reflexive Verben","bereitet sich vor","bereitete sich vor","hat sich vorbereitet","Ich bereite mich auf die Prüfung vor.","I am preparing for the exam.","A","","Separable and reflexive. sich vorbereiten auf + Akk."],
+["sich verabreden","to arrange to meet","Reflexive Verben","verabredet sich","verabredete sich","hat sich verabredet","Ich habe mich mit Anna zum Kaffee verabredet.","I arranged to meet Anna for coffee.","A","","sich verabreden mit + Dat. Die Verabredung = date, appointment."],
+["sich verletzen","to hurt oneself","Reflexive Verben","verletzt sich","verletzte sich","hat sich verletzt","Er hat sich beim Fußball am Knie verletzt.","He hurt his knee playing football.","A","","Die Verletzung = injury."],
+["sich langweilen","to be bored","Reflexive Verben","langweilt sich","langweilte sich","hat sich gelangweilt","Im Urlaub langweile ich mich schnell.","I get bored quickly on holiday.","A","","Adjective: langweilig = boring."],
+["sich gewöhnen","to get used to","Reflexive Verben","gewöhnt sich","gewöhnte sich","hat sich gewöhnt","Ich habe mich an das Wetter gewöhnt.","I have got used to the weather.","A","","sich gewöhnen an + Akk. Adjective: gewohnt."],
+["sich irren","to be mistaken","Reflexive Verben","irrt sich","irrte sich","hat sich geirrt","Entschuldigung, ich habe mich geirrt.","Sorry, I made a mistake.","A","",""],
+["sich einigen","to agree, to come to terms","Reflexive Verben","einigt sich","einigte sich","hat sich geeinigt","Wir haben uns auf einen Preis geeinigt.","We agreed on a price.","A","","sich einigen auf + Akk."],
+["sich ernähren","to eat, to live on","Reflexive Verben","ernährt sich","ernährte sich","hat sich ernährt","Sie ernährt sich gesund.","She eats healthily.","A","","Die Ernährung = diet, nutrition."],
+["sich informieren","to find out, to get informed","Reflexive Verben","informiert sich","informierte sich","hat sich informiert","Ich informiere mich über die Kurse.","I am finding out about the courses.","A","","sich informieren über + Akk."],
+["sich beschäftigen","to occupy oneself; to deal with","Reflexive Verben","beschäftigt sich","beschäftigte sich","hat sich beschäftigt","Er beschäftigt sich mit Geschichte.","He is occupied with history.","A","","sich beschäftigen mit + Dat."],
+["sich auskennen","to know one's way around","Reflexive Verben","kennt sich aus","kannte sich aus","hat sich ausgekannt","Kennen Sie sich hier aus?","Do you know your way around here?","A","","Separable, mixed verb (like kennen)."],
+["sich anstrengen","to make an effort","Reflexive Verben","strengt sich an","strengte sich an","hat sich angestrengt","Ich muss mich in der Prüfung anstrengen.","I have to make an effort in the exam.","A","","anstrengend = tiring, demanding."],
+["sich wundern","to be surprised, to wonder","Reflexive Verben","wundert sich","wunderte sich","hat sich gewundert","Ich wundere mich über seine Antwort.","I am surprised at his answer.","A","","sich wundern über + Akk."],
+["sich verhalten","to behave, to act","Reflexive Verben","verhält sich","verhielt sich","hat sich verhalten","Wie soll man sich im Notfall verhalten?","How should one behave in an emergency?","A","","Das Verhalten = behaviour."],
+["sich lohnen","to be worth it","Reflexive Verben","lohnt sich","lohnte sich","hat sich gelohnt","Der Besuch im Museum lohnt sich.","The museum visit is worth it.","A","","Es lohnt sich nicht = it is not worth it."],
+["sich verlassen","to rely, to depend","Reflexive Verben","verlässt sich","verließ sich","hat sich verlassen","Du kannst dich auf mich verlassen.","You can rely on me.","A","","sich verlassen auf + Akk."]
 );
