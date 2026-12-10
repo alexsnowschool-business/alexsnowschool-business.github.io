@@ -8,7 +8,7 @@
 <title>Deutsch Flashcards: German B1 + Leben in Deutschland</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="claude:search" content="German flashcards nouns verbs B1 Leben in Deutschland LiD art culture strong verbs separable reflexive dative">
+<meta name="claude:search" content="German flashcards nouns verbs B1 Leben in Deutschland LiD art culture strong verbs separable reflexive dative adjectives adverbs">
 <style>
 :root{
   --bg:#faf8f4; --surface:#ffffff; --ink:#1c1b19; --muted:#74706a; --line:#e2ded6; --rule:#1c1b19;
@@ -46,8 +46,8 @@ h1 em{color:var(--accent)}
 .legend b{color:var(--ink);font-weight:600}
 .art-der{color:var(--der)} .art-die{color:var(--die)} .art-das{color:var(--das)}
 .sec{font:.72rem var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
-.tabs{display:flex;gap:22px;margin-bottom:18px;border-bottom:1px solid var(--line)}
-.tab{padding:12px 0;min-height:44px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--muted);font:500 1.05rem var(--serif);cursor:pointer}
+.tabs{display:flex;gap:18px;margin-bottom:18px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tab{flex:none;padding:12px 0;min-height:44px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--muted);font:500 1.05rem var(--serif);cursor:pointer}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-bottom:12px}
 .filters .full{grid-column:1/-1}
@@ -94,6 +94,7 @@ select:focus,input:focus{outline:none;border-bottom-color:var(--accent)}
 .status{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-top:6px}
 .status.k{color:var(--ok)} .status.l{color:var(--warn)}
 .empty{padding:40px 0;text-align:center;color:var(--muted);font-family:var(--serif);font-style:italic}
+input.search{margin-bottom:8px}
 details.panel{margin:0 0 12px;border-bottom:1px solid var(--line)}
 .panel summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .panel summary::-webkit-details-marker{display:none}
@@ -118,9 +119,13 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   <h1>Words to be <em>read</em> and remembered.</h1>
   <p class="sub">Flashcards for the B1 exam and Leben in Deutschland, with a little culture and art on the side.</p>
 
+  <input class="search" type="search" id="fSearch" placeholder="Search all words (German or English)" aria-label="Search all categories">
+
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" id="tabV" aria-selected="true">Verbs</button>
     <button class="tab" role="tab" id="tabN" aria-selected="false">Nouns</button>
+    <button class="tab" role="tab" id="tabJ" aria-selected="false">Adjectives</button>
+    <button class="tab" role="tab" id="tabR" aria-selected="false">Adverbs</button>
   </div>
 
   <details class="panel" id="panel">
@@ -149,7 +154,6 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
       <option value="de">German → English</option>
       <option value="en">English → German</option>
     </select>
-    <input class="full" type="search" id="fSearch" placeholder="Search a word (German or English)" aria-label="Search">
   </div>
     </div>
   </details>
@@ -191,6 +195,21 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <script src="nouns/feelings.js"></script>
 <script src="nouns/media.js"></script>
 <script src="nouns/environment.js"></script>
+<script src="nouns/b1x-1-abstract.js"></script>
+<script src="nouns/b1x-1-arts-school.js"></script>
+<script src="nouns/b1x-1-food-body-nature.js"></script>
+<script src="nouns/b1x-1-home-things.js"></script>
+<script src="nouns/b1x-1-misc.js"></script>
+<script src="nouns/b1x-1-people.js"></script>
+<script src="nouns/b1x-1-work-admin.js"></script>
+<script src="nouns/b1x-2-abstract.js"></script>
+<script src="nouns/b1x-2-admin-money.js"></script>
+<script src="nouns/b1x-2-food-body.js"></script>
+<script src="nouns/b1x-2-home-things.js"></script>
+<script src="nouns/b1x-2-people.js"></script>
+<script src="nouns/b1x-2-society-culture.js"></script>
+<script src="nouns/b1x-2-travel-places.js"></script>
+<script src="nouns/b1x-2-work-school-media.js"></script>
 <script src="verbs/helper-mixed.js"></script>
 <script src="verbs/regular.js"></script>
 <script src="verbs/strong.js"></script>
@@ -198,9 +217,48 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <script src="verbs/reflexive.js"></script>
 <script src="verbs/dative.js"></script>
 <script src="verbs/prepositions.js"></script>
+<script src="verbs/b1x-dative.js"></script>
+<script src="verbs/b1x-mixed.js"></script>
+<script src="verbs/b1x-prepositions.js"></script>
+<script src="verbs/b1x-reflexive.js"></script>
+<script src="verbs/b1x-regular.js"></script>
+<script src="verbs/b1x-separable.js"></script>
+<script src="verbs/b1x-strong.js"></script>
+<script src="adjectives/size-appearance.js"></script>
+<script src="adjectives/character.js"></script>
+<script src="adjectives/feelings-state.js"></script>
+<script src="adjectives/everyday.js"></script>
+<script src="adjectives/weather-nature.js"></script>
+<script src="adjectives/colours.js"></script>
+<script src="adjectives/food-taste.js"></script>
+<script src="adjectives/people-society.js"></script>
+<script src="adjectives/work-education.js"></script>
+<script src="adjectives/opinion.js"></script>
+<script src="adjectives/travel-living.js"></script>
+<script src="adjectives/body-health.js"></script>
+<script src="adjectives/culture-leisure.js"></script>
+<script src="adjectives/b1x-body.js"></script>
+<script src="adjectives/b1x-quality.js"></script>
+<script src="adjectives/b1x-society.js"></script>
+<script src="adverbs/time.js"></script>
+<script src="adverbs/time-extra.js"></script>
+<script src="adverbs/place.js"></script>
+<script src="adverbs/place-extra.js"></script>
+<script src="adverbs/manner-degree.js"></script>
+<script src="adverbs/degree-attitude.js"></script>
+<script src="adverbs/connectors.js"></script>
+<script src="adverbs/connectors-extra.js"></script>
+<script src="adverbs/questions.js"></script>
+<script src="adverbs/b1x-connectors.js"></script>
+<script src="adverbs/b1x-degree.js"></script>
+<script src="adverbs/b1x-place.js"></script>
+<script src="adverbs/b1x-time.js"></script>
 <script>
 (function(){
   var D = window.D || {n:[],v:[]};
+  D.adj = D.adj || []; D.adv = D.adv || [];
+  var MODES = {v:"v", n:"n", j:"adj", r:"adv"};
+  var TABS = {v:"tabV", n:"tabN", j:"tabJ", r:"tabR"};
   var CTX = {A:"Alltag", L:"LiD", K:"Kunst & Kultur"};
   var mode = "v", idx = 0, flipped = false, list = [], shuffled = false;
   var progress = {};
@@ -210,14 +268,19 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   function $(id){ return document.getElementById(id); }
   function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
 
-  function key(c){ return mode==="n" ? "n:"+c[0]+" "+c[1] : "v:"+c[0]; }
-  function groupOf(c){ return mode==="n" ? c[8] : c[2]; }
-  function ctxOf(c){ return mode==="n" ? c[6] : c[8]; }
+  var TYPE = {v:"Verb", n:"Noun", j:"Adjective", r:"Adverb"};
+  var cardMode = new WeakMap();
+  Object.keys(MODES).forEach(function(m){ D[MODES[m]].forEach(function(c){ cardMode.set(c, m); }); });
+  function modeOf(c){ return cardMode.get(c) || mode; }
+  function searching(){ return $("fSearch").value.trim() !== ""; }
+  function key(c){ var m=modeOf(c); return m==="n" ? "n:"+c[0]+" "+c[1] : m+":"+c[0]; }
+  function groupOf(c){ return modeOf(c)==="n" ? c[8] : c[2]; }
+  function ctxOf(c){ var m=modeOf(c); return m==="n" ? c[6] : m==="r" ? c[5] : c[8]; }
 
   function fillGroups(){
     var sel=$("fGroup"); sel.innerHTML="";
     var o=el("option",null,"All groups"); o.value=""; sel.appendChild(o);
-    var seen={}, data=D[mode];
+    var seen={}, data=D[MODES[mode]];
     data.forEach(function(c){ var g=groupOf(c); if(!seen[g]){ seen[g]=1; var x=el("option",null,g); x.value=g; sel.appendChild(x);} });
   }
 
@@ -234,13 +297,14 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   }
   function build(keepOrder, focusKey){
     var g=$("fGroup").value, cx=$("fCtx").value, st=$("fStatus").value, q=$("fSearch").value.trim().toLowerCase();
-    var base = D[mode].filter(function(c){
-      if(g && groupOf(c)!==g) return false;
+    var pool = q ? [].concat(D.v, D.n, D.adj, D.adv) : D[MODES[mode]];
+    var base = pool.filter(function(c){
+      if(g && !q && groupOf(c)!==g) return false;
       if(cx && ctxOf(c)!==cx) return false;
       var s = progress[key(c)] || "new";
       if(st && s!==st) return false;
       if(q){
-        var hay = (mode==="n" ? c[1]+" "+c[3] : c[0]+" "+c[1]).toLowerCase();
+        var hay = (modeOf(c)==="n" ? c[1]+" "+c[3] : c[0]+" "+c[1]).toLowerCase();
         if(hay.indexOf(q)<0) return false;
       }
       return true;
@@ -299,23 +363,53 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     return b;
   }
 
+  function frontWord(c, dir){
+    var f=el("div","front");
+    f.appendChild(el("div","big",dir==="de"?c[0]:c[1]));
+    f.appendChild(el("div","hint","Tap to flip"));
+    return f;
+  }
+  function backAdj(c, dir){
+    var b=el("div","back");
+    b.appendChild(el("div",dir==="de"?"en":"big", dir==="de"?c[1]:c[0]));
+    var dl=el("dl","forms");
+    [["Komparativ (comparative)",c[3]],["Superlativ (superlative)",c[4]],["Gegenteil (opposite)",c[5]]].forEach(function(p){ dl.appendChild(el("dt",null,p[0])); dl.appendChild(el("dd",null,p[1]||"—")); });
+    b.appendChild(dl);
+    var ex=el("div","ex"); ex.appendChild(el("div","de",c[6])); ex.appendChild(el("div","eng",c[7])); b.appendChild(ex);
+    if(c[9]) b.appendChild(el("div","note","Note: "+c[9]));
+    b.appendChild(dictLink(c[0]));
+    var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[8]+" · "+CTX[c[8]])); b.appendChild(bd);
+    return b;
+  }
+  function backAdv(c, dir){
+    var b=el("div","back");
+    b.appendChild(el("div",dir==="de"?"en":"big", dir==="de"?c[1]:c[0]));
+    var ex=el("div","ex"); ex.appendChild(el("div","de",c[3])); ex.appendChild(el("div","eng",c[4])); b.appendChild(ex);
+    if(c[6]) b.appendChild(el("div","note","Note: "+c[6]));
+    b.appendChild(dictLink(c[0]));
+    var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[5]+" · "+CTX[c[5]])); b.appendChild(bd);
+    return b;
+  }
+
   function render(){
     var stage=$("stage"); stage.innerHTML="";
     var known=0; list.forEach(function(c){ if(progress[key(c)]==="know") known++; });
-    $("count").textContent = list.length ? "Card "+(idx+1)+" of "+list.length : "No cards";
+    $("count").textContent = list.length ? "Card "+(idx+1)+" of "+list.length+(searching() ? " · all categories" : "") : "No cards";
     $("prog").textContent = known+" known of "+list.length;
     $("trackFill").style.width = list.length ? Math.round(100*known/list.length)+"%" : "0%";
     var active=0; ["fGroup","fCtx","fStatus"].forEach(function(id){ if($(id).value) active++; });
-    if($("fSearch").value.trim()) active++;
     $("fsum").textContent = active ? active+" active" : "none active";
     saveView();
     if(!list.length){ stage.appendChild(el("div","empty","No cards match these filters.")); return; }
-    var c=list[idx], dir=$("fDir").value;
+    var c=list[idx], dir=$("fDir").value, cm=modeOf(c);
     var frame=el("div","frame"); var card=el("div","card"+(flipped?" flipped":""));
     card.tabIndex=0; card.setAttribute("role","button"); card.setAttribute("aria-label","Flashcard. Press Enter to flip.");
-    if(mode==="n") card.setAttribute("data-g",c[0]);
-    if(mode==="n"){ card.appendChild(frontNoun(c,dir)); card.appendChild(backNoun(c,dir)); }
+    if(cm==="n") card.setAttribute("data-g",c[0]);
+    if(cm==="n"){ card.appendChild(frontNoun(c,dir)); card.appendChild(backNoun(c,dir)); }
+    else if(cm==="j"){ card.appendChild(frontWord(c,dir)); card.appendChild(backAdj(c,dir)); }
+    else if(cm==="r"){ card.appendChild(frontWord(c,dir)); card.appendChild(backAdv(c,dir)); }
     else { card.appendChild(frontVerb(c,dir)); card.appendChild(backVerb(c,dir)); }
+    if(searching()){ var h=card.querySelector(".hint"); if(h) h.textContent=TYPE[cm]+" · Tap to flip"; }
     var s=progress[key(c)];
     if(s){ card.appendChild(el("div","status "+(s==="know"?"k":"l"), s==="know"?"known":"still learning")); }
     card.addEventListener("click",flip);
@@ -329,13 +423,16 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     if($("fStatus").value){ var cur=idx; list.splice(cur,1); if(idx>=list.length) idx=0; flipped=false; render(); }
     else { go(1); } }
 
+  function syncTabs(){ Object.keys(TABS).forEach(function(k){ $(TABS[k]).setAttribute("aria-selected", k===mode); }); }
   function setMode(m){
-    mode=m; $("tabN").setAttribute("aria-selected", m==="n"); $("tabV").setAttribute("aria-selected", m==="v");
+    mode=m; syncTabs();
     fillGroups(); build();
   }
 
   $("tabN").onclick=function(){ setMode("n"); };
   $("tabV").onclick=function(){ setMode("v"); };
+  $("tabJ").onclick=function(){ setMode("j"); };
+  $("tabR").onclick=function(){ setMode("r"); };
   ["fGroup","fCtx","fStatus","fDir"].forEach(function(id){ $(id).onchange=function(){ build(true); }; });
   $("fSearch").oninput=function(){ build(true); };
   $("bKnow").onclick=function(){ mark("know"); };
@@ -367,9 +464,9 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   var view=null;
   try { view=JSON.parse(localStorage.getItem(VIEW_KEY) || "null"); } catch(e){ view=null; }
   if(!view || typeof view!=="object") view=null;
-  if(view && view.mode==="v") mode="v";
+  if(view && MODES[view.mode]) mode=view.mode;
   if(view) shuffled=!!view.shuffled;
-  $("tabN").setAttribute("aria-selected", mode==="n"); $("tabV").setAttribute("aria-selected", mode==="v");
+  syncTabs();
   fillGroups();
   if(view){ setSel("fGroup",view.group); setSel("fCtx",view.ctx); setSel("fStatus",view.status); setSel("fDir",view.dir); if(typeof view.q==="string") $("fSearch").value=view.q; }
   $("panel").open = (view && typeof view.open==="boolean") ? view.open : window.matchMedia("(min-width:640px)").matches;

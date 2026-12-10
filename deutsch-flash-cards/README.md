@@ -1,6 +1,6 @@
 # Deutsch Flashcards
 
-Static site: index.html + data files in nouns/ and verbs/ (.js). No build step, no server code, no external requests.
+Static site: index.html + data files in nouns/, verbs/, adjectives/ and adverbs/ (.js). No build step, no server code, no external requests.
 
 ## Option A: Cloudflare Pages, drag and drop (easiest)
 1. Cloudflare dashboard > Workers & Pages > Create > Pages > Upload assets.

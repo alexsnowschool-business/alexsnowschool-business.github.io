@@ -1,0 +1,36 @@
+// Noun cards: [article, word, plural, English, German example, English example, context (A=Alltag, L=Leben in Deutschland, K=Kunst & Kultur), unused (empty), group, note]
+window.D = window.D || { n: [], v: [] };
+D.n.push(
+// ---- Kunst und Schule ----
+["der","Ball","Bälle","ball","Die Kinder spielen mit dem Ball.","The children play with the ball.","A","","Kunst & Kultur","Also: a formal dance."],
+["das","Ballett","Ballette","ballet","Wir sehen uns ein Ballett an.","We are watching a ballet.","K","","Kunst & Kultur",""],
+["der","Basketball","Basketbälle","basketball","Mein Sohn spielt gern Basketball.","My son likes playing basketball.","A","","Kunst & Kultur",""],
+["der","Fußball","Fußbälle","football","Am Samstag spielen wir Fußball.","On Saturday we play football.","A","","Kunst & Kultur","Die Bundesliga is the top German league."],
+["der","Dialekt","Dialekte","dialect","In Bayern spricht man einen anderen Dialekt.","In Bavaria they speak a different dialect.","A","","Schule & Technik",""],
+["der","Dialog","Dialoge","dialogue","Lesen Sie bitte den Dialog.","Please read the dialogue.","A","","Schule & Technik",""],
+["das","Alphabet","Alphabete","alphabet","Das deutsche Alphabet hat 26 Buchstaben.","The German alphabet has 26 letters.","A","","Schule & Technik","Plus ä, ö, ü and ß."],
+["der","Buchstabe","Buchstaben","letter (of the alphabet)","Welcher Buchstabe fehlt?","Which letter is missing?","A","","Schule & Technik","Weak noun: den Buchstaben. Verb: buchstabieren."],
+["das","Bild","Bilder","picture","Das Bild hängt im Wohnzimmer.","The picture hangs in the living room.","A","","Kunst & Kultur",""],
+["die","Biologie","nur Singular","biology","Biologie ist mein Lieblingsfach.","Biology is my favourite subject.","A","","Schule & Technik",""],
+["die","Klasse","Klassen","class, grade","Meine Tochter geht in die dritte Klasse.","My daughter is in third grade.","A","","Schule & Technik","Also: Klasse! = Great!"],
+["die","Klassenarbeit","Klassenarbeiten","class test","Morgen schreiben wir eine Klassenarbeit.","Tomorrow we write a class test.","A","","Schule & Technik",""],
+["das","Klavier","Klaviere","piano","Meine Tochter spielt Klavier.","My daughter plays the piano.","K","","Kunst & Kultur",""],
+["die","Flöte","Flöten","flute, recorder","Er lernt Flöte.","He is learning the flute.","K","","Kunst & Kultur",""],
+["das","Gedicht","Gedichte","poem","Wir lesen ein Gedicht von Goethe.","We are reading a poem by Goethe.","K","","Kunst & Kultur",""],
+["die","Grafik","Grafiken","graphic, chart","Die Grafik zeigt die Zahlen.","The chart shows the figures.","A","","Schule & Technik",""],
+["die","Fotografie","Fotografien","photograph, photography","Die Fotografie ist mein Hobby.","Photography is my hobby.","K","","Kunst & Kultur",""],
+["der","Krimi","Krimis","crime story","Ich lese gern einen Krimi vor dem Schlafen.","I like reading a crime novel before sleeping.","A","","Medien & Kommunikation","Short for Kriminalroman or Kriminalfilm."],
+["das","Kapitel","Kapitel","chapter","Lesen Sie bitte das erste Kapitel.","Please read the first chapter.","A","","Schule & Technik",""],
+["die","Fortsetzung","Fortsetzungen","continuation, sequel","Die Fortsetzung folgt morgen.","The continuation follows tomorrow.","A","","Medien & Kommunikation",""],
+["der","Fasching","nur Singular","carnival","Im Fasching verkleiden sich viele Kinder.","At carnival many children dress up.","K","","Kunst & Kultur","Regional: Karneval (Rhineland), Fastnacht (south-west)."],
+["die","Feier","Feiern","celebration, party","Die Feier beginnt um acht Uhr.","The party starts at eight o'clock.","A","","Familie","Verb: feiern."],
+["das","Forum","Foren","forum","Im Forum diskutieren die Leute über das Thema.","In the forum people discuss the topic.","A","","Medien & Kommunikation","Plural: die Foren."],
+["der","Klick","Klicks","click","Mit einem Klick ist die Datei gelöscht.","With one click the file is deleted.","A","","Medien & Kommunikation","Verb: klicken."],
+["der","Gruß","Grüße","greeting","Viele Grüße aus dem Urlaub!","Many greetings from the holiday!","A","","Medien & Kommunikation","Letter closing: Mit freundlichen Grüßen."],
+["die","Gratulation","Gratulationen","congratulation","Gratulation zur bestandenen Prüfung!","Congratulations on passing the exam!","A","","Medien & Kommunikation","Also: Herzlichen Glückwunsch!"],
+["die","Adresse","Adressen","address","Wie ist Ihre Adresse?","What is your address?","L","","Medien & Kommunikation",""],
+["die","Bitte","Bitten","request","Ich habe eine Bitte an Sie.","I have a request to make of you.","A","","Medien & Kommunikation","Also the polite word bitte."],
+["der","Auftritt","Auftritte","appearance, performance","Der Auftritt der Band war toll.","The band's performance was great.","K","","Kunst & Kultur","Verb: auftreten."],
+["das","Kreuz","Kreuze","cross","Auf dem Berg steht ein großes Kreuz.","On the mountain stands a large cross.","K","","Kunst & Kultur","Also: the back, as in Kreuzschmerzen."],
+["der","Kanal","Kanäle","channel, canal","Welcher Kanal zeigt den Film?","Which channel shows the film?","A","","Medien & Kommunikation","Also: canal."]
+);

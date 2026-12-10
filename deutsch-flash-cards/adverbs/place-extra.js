@@ -1,0 +1,42 @@
+// Adverb cards: [adverb, English, group, German example, English example, context (A/L/K), note]
+window.D = window.D || { n: [], v: [] };
+D.adv = D.adv || [];
+D.adv.push(
+// ---- Ort & Richtung ----
+["daheim","at home","Ort & Richtung","Ich bin heute daheim.","I am at home today.","A","South German; also: zu Hause."],
+["zuhause","at home","Ort & Richtung","Er ist nicht zuhause.","He is not at home.","A","Also: zu Hause."],
+["unterwegs","on the way, out and about","Ort & Richtung","Ich bin gerade unterwegs.","I am on my way right now.","A",""],
+["hierher","to here","Ort & Richtung","Komm bitte hierher.","Please come here.","A",""],
+["dorthin","to there","Ort & Richtung","Wir fahren dorthin.","We are driving there.","A",""],
+["dahin","to there","Ort & Richtung","Gehst du auch dahin?","Are you going there too?","A",""],
+["irgendwohin","(to) somewhere","Ort & Richtung","Wollen wir irgendwohin fahren?","Shall we go somewhere?","A",""],
+["woanders","somewhere else","Ort & Richtung","Wir essen woanders.","We are eating elsewhere.","A",""],
+["nebenan","next door","Ort & Richtung","Die Bäckerei ist gleich nebenan.","The bakery is right next door.","A",""],
+["gegenüber","opposite","Ort & Richtung","Die Post ist gegenüber.","The post office is opposite.","A","Also a preposition + Dativ."],
+["drüben","over there","Ort & Richtung","Drüben ist der Eingang.","The entrance is over there.","A",""],
+["außen","outside, on the outside","Ort & Richtung","Außen ist das Haus gelb.","On the outside the house is yellow.","A",""],
+["innen","inside, on the inside","Ort & Richtung","Innen ist es sehr hell.","Inside it is very bright.","A",""],
+["darin","in it","Ort & Richtung","Ich habe die Tasche gepackt. Darin ist alles.","I packed the bag. Everything is in it.","A",""],
+["darauf","on it, on that","Ort & Richtung","Der Tisch ist neu. Darauf steht eine Lampe.","The table is new. A lamp is on it.","A",""],
+["davor","in front of it","Ort & Richtung","Da ist ein Haus mit einem Garten davor.","There is a house with a garden in front of it.","A",""],
+["dahinter","behind it","Ort & Richtung","Dahinter beginnt der Wald.","The forest begins behind it.","A",""],
+["daneben","next to it","Ort & Richtung","Die Bank ist da, daneben ist die Post.","The bank is there, the post office is next to it.","A",""],
+["darunter","underneath it","Ort & Richtung","Das Bild und darunter ein Sofa.","The picture and underneath a sofa.","A",""],
+["darüber","above it","Ort & Richtung","Darüber hängt ein Spiegel.","A mirror hangs above it.","A",""],
+["dazwischen","in between","Ort & Richtung","Zwischen den Häusern ist ein Garten, dazwischen ein Weg.","There is a garden between the houses.","A",""],
+["hinauf","up (away)","Ort & Richtung","Wir gehen den Berg hinauf.","We walk up the mountain.","A",""],
+["hinunter","down (away)","Ort & Richtung","Er läuft die Treppe hinunter.","He runs down the stairs.","A",""],
+["hinein","in (away)","Ort & Richtung","Gehen Sie bitte hinein.","Please go in.","A",""],
+["hinaus","out (away)","Ort & Richtung","Er geht aus dem Zimmer hinaus.","He goes out of the room.","A",""],
+["herein","in (towards speaker)","Ort & Richtung","Kommen Sie bitte herein!","Please come in!","A","Called out at a door."],
+["heraus","out (towards speaker)","Ort & Richtung","Komm heraus!","Come out!","A",""],
+["herauf","up (towards speaker)","Ort & Richtung","Kommen Sie herauf!","Come up!","A",""],
+["herunter","down (towards speaker)","Ort & Richtung","Komm bitte herunter.","Please come down.","A",""],
+["weg","away, gone","Ort & Richtung","Mein Schlüssel ist weg.","My key is gone.","A",""],
+["weiter","further, on","Ort & Richtung","Gehen Sie weiter geradeaus.","Keep going straight.","A","Also: Wie geht es weiter?"],
+["mitten","in the middle","Ort & Richtung","Mitten in der Stadt ist ein Park.","In the middle of the city is a park.","A","Often mitten in/auf."],
+["bergauf","uphill","Ort & Richtung","Wir gehen bergauf.","We walk uphill.","A",""],
+["bergab","downhill","Ort & Richtung","Es geht bergab.","It goes downhill.","A",""],
+["vorwärts","forwards","Ort & Richtung","Gehen Sie ein Stück vorwärts.","Go forwards a bit.","A",""],
+["rückwärts","backwards","Ort & Richtung","Er fährt rückwärts.","He drives backwards.","A",""]
+);
