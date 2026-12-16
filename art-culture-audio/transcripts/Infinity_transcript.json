@@ -1,0 +1,10 @@
+{
+  "audio_file": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p02q5y37.mp3",
+  "model": "tiny",
+  "language": "en",
+  "transcription_time": 173.443123,
+  "timestamp": "2026-12-16T01:13:20.740360",
+  "word_count": 8028,
+  "file_hash": "495884f19937b1db44ba12a1b876ef89",
+  "created_at": "2026-12-16T01:13:20.741130"
+}
