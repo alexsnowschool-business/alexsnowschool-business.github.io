@@ -34,7 +34,6 @@ on:
           - dlf_kultur_lange_nacht
           - br2_kulturwelt
           - br2_kulturleben
-          - swr2_wissen
       year:
         description: "Year or range, e.g. 2018 or 2013-2025 (modern Reith Lectures) — blank = any"
         required: false

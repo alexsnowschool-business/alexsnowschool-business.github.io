@@ -45,7 +45,6 @@ const PROGRAM_LABELS = {
     dlf_kultur_lange_nacht: 'Deutschlandfunk Kultur',
     br2_kulturwelt: 'BR2 Kultur',
     br2_kulturleben: 'BR2 Kultur',
-    swr2_wissen: 'SWR2 Wissen',
 };
 
 function programLabel(episode) {

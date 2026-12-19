@@ -37,7 +37,7 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
   own, so it is the `art_of_now` entry pointing at the "Seriously..." feed, narrowed by `FEED_TITLE_FILTERS`;
   Great Lives and Free Thinking are `TOPIC_GATED_FEEDS`: kept only if the AI topic is Arts / Art History /
   Literature, or an allowlisted artist is named, with a keyword fallback when the label is "Uncategorized"),
-  `RSScraper.GERMAN_FEEDS` holds Deutschlandfunk Kultur, BR2 (Kulturwelt, Kulturleben only) and SWR2 Wissen.
+  `RSScraper.GERMAN_FEEDS` holds Deutschlandfunk Kultur, and BR2 (Kulturwelt, Kulturleben only).
   German feeds are large and mostly off-topic, so `build_episodes_json.keep_episode()` keeps only episodes whose
   title/description pass `is_art_related()` (German art keywords) or name an allowlisted artist.
 - Language: `RSScraper.FEED_LANGUAGES` maps feed -> Whisper language; `transcribe_daily.py` passes it through so

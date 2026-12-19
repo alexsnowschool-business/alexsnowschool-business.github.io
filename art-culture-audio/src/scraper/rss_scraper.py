@@ -45,7 +45,6 @@ class RSScraper:
         'dlf_kultur_lange_nacht': 'https://www.deutschlandfunkkultur.de/lange-nacht-106.xml',
         'br2_kulturwelt': 'https://feeds.br.de/kulturwelt/feed.xml',
         'br2_kulturleben': 'https://feeds.br.de/nachtstudio/feed.xml',
-        'swr2_wissen': 'https://www.swr.de/~podcast/swr2/programm/podcast-swr2-wissen-100.xml',
     }
 
     # Whisper language code per feed; anything not listed is English.
