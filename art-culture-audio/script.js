@@ -70,7 +70,14 @@ function langTag(episode) {
     return label ? `<span class="tag" style="--tag-color: ${TOPIC_COLORS.Uncategorized}">${label}</span>` : '';
 }
 
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+function toRoman(n) {
+    const table = [[100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+    let result = '';
+    table.forEach(([value, glyph]) => {
+        while (n >= value) { result += glyph; n -= value; }
+    });
+    return result;
+}
 
 function artistSlug(name) {
     return name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -133,7 +140,8 @@ let activeStatusFilter = 'all';
 let activeTopicFilter = 'all';
 let activeProgramFilter = 'Reith Lectures';
 let activeLanguageFilter = 'all';
-let activeGermanFilter = false;
+let activeArtistFilter = 'all'; // 'all' | 'any' (names an artist) | 'german'
+let artistsScope = 'all'; // Artists page: 'all' | 'german'
 let activeMovement = 'all';
 let artistsMeta = {};
 let activeTranscriptFilter = 'all';
@@ -147,8 +155,9 @@ const artistsView = document.getElementById('view-artists');
 const artistIndexEl = document.getElementById('artistIndex');
 const artistsEmptyStateEl = document.getElementById('artistsEmptyState');
 const languageFiltersEl = document.getElementById('languageFilters');
-const germanFiltersEl = document.getElementById('germanFilters');
-const movementFiltersEl = document.getElementById('movementFilters');
+const artistFiltersEl = document.getElementById('artistFilters');
+const movementFilterEl = document.getElementById('movementFilter');
+const artistScopeEl = document.getElementById('artistScope');
 const episodeArtistsEl = document.getElementById('episodeArtists');
 const episodeListEl = document.getElementById('episodeList');
 const emptyStateEl = document.getElementById('emptyState');
@@ -219,35 +228,53 @@ function renderLanguageFilters() {
     });
 }
 
-function renderGermanFilters() {
-    // The toggle's count ignores the toggle itself, like the topic pills do.
-    const wasActive = activeGermanFilter;
-    activeGermanFilter = false;
-    const base = filteredEpisodes({ ignoreMovement: true });
-    activeGermanFilter = wasActive;
-    const germanCount = base.filter(e => (e.artists || []).length > 0).length;
+function isGermanArtist(name) {
+    return !!artistsMeta[name]?.link;
+}
 
-    germanFiltersEl.innerHTML = '';
-    germanFiltersEl.appendChild(
-        makePill(`German-Born Artists (${germanCount})`, 'german', 'toggle', activeGermanFilter)
-    );
+// Artists that count for the active filter: all named artists, or German ones only.
+function artistsForFilter(episode) {
+    const names = episode.artists || [];
+    return activeArtistFilter === 'german' ? names.filter(isGermanArtist) : names;
+}
 
-    movementGroupEl.hidden = !activeGermanFilter;
-    movementFiltersEl.innerHTML = '';
-    if (!activeGermanFilter) return;
+const ARTIST_FILTER_LABEL = { any: 'Naming an artist', german: 'German artists' };
 
-    const german = filteredEpisodes({ ignoreMovement: true });
+function renderArtistFilters() {
+    const base = filteredEpisodes({ ignoreArtist: true });
+    const anyCount = base.filter(e => (e.artists || []).length > 0).length;
+    const germanCount = base.filter(e => (e.artists || []).some(isGermanArtist)).length;
+
+    artistFiltersEl.innerHTML = '';
+    [['all', `All (${base.length})`], ['any', `${ARTIST_FILTER_LABEL.any} (${anyCount})`], ['german', `${ARTIST_FILTER_LABEL.german} (${germanCount})`]]
+        .forEach(([value, label]) => {
+            artistFiltersEl.appendChild(makePill(label, 'artist', value, activeArtistFilter === value));
+        });
+
+    movementGroupEl.hidden = activeArtistFilter === 'all';
+    movementFilterEl.innerHTML = '';
+    if (activeArtistFilter === 'all') return;
+
+    const scoped = filteredEpisodes({ ignoreMovement: true }).filter(e => artistsForFilter(e).length > 0);
     const counts = {};
-    german.forEach(e => {
-        new Set((e.artists || []).map(n => artistsMeta[n]?.movement).filter(Boolean))
+    scoped.forEach(e => {
+        new Set(artistsForFilter(e).map(n => artistsMeta[n]?.movement).filter(Boolean))
             .forEach(m => { counts[m] = (counts[m] || 0) + 1; });
     });
-    // Chronological order = order of first appearance in the artist allowlist.
-    const order = [...new Set(Object.values(artistsMeta).map(a => a.movement))];
-    movementFiltersEl.appendChild(makePill(`All Movements (${german.length})`, 'movement', 'all', activeMovement === 'all'));
-    order.filter(m => counts[m]).forEach(m => {
-        movementFiltersEl.appendChild(makePill(`${m} (${counts[m]})`, 'movement', m, activeMovement === m));
-    });
+    if (activeMovement !== 'all' && !counts[activeMovement]) counts[activeMovement] = 0;
+    // Biggest movements first; the catch-all "Other" last.
+    const movements = Object.keys(counts).sort((a, b) =>
+        (a === 'Other') - (b === 'Other') || counts[b] - counts[a] || a.localeCompare(b));
+
+    [['all', `All Movements (${scoped.length})`]]
+        .concat(movements.map(m => [m, `${m} (${counts[m]})`]))
+        .forEach(([value, text]) => {
+            const option = document.createElement('option');
+            option.value = value;
+            option.textContent = text;
+            option.selected = value === activeMovement;
+            movementFilterEl.appendChild(option);
+        });
 }
 
 const TRANSCRIPT_FILTER_LABEL = { yes: 'Transcribed', no: 'Not yet transcribed' };
@@ -277,8 +304,8 @@ function activeFilterChips() {
             clear: () => { activeLanguageFilter = 'all'; },
         });
     }
-    if (activeGermanFilter) {
-        chips.push({ label: 'German-born artists', clear: () => { activeGermanFilter = false; activeMovement = 'all'; } });
+    if (activeArtistFilter !== 'all') {
+        chips.push({ label: `Artists: ${ARTIST_FILTER_LABEL[activeArtistFilter]}`, clear: () => { activeArtistFilter = 'all'; activeMovement = 'all'; } });
         if (activeMovement !== 'all') {
             chips.push({ label: `Movement: ${activeMovement}`, clear: () => { activeMovement = 'all'; } });
         }
@@ -369,16 +396,13 @@ function activatePill(container, dataAttr, value) {
     });
 }
 
-function episodeHasMovement(episode, movement) {
-    return (episode.artists || []).some(name => artistsMeta[name]?.movement === movement);
-}
 
-function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false, ignoreLanguage = false } = {}) {
+function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false, ignoreLanguage = false, ignoreArtist = false } = {}) {
     return episodes.filter(e => {
         const matchesLanguage = ignoreLanguage || activeLanguageFilter === 'all' || episodeLang(e) === activeLanguageFilter;
-        const matchesGerman = !activeGermanFilter || (e.artists || []).length > 0;
-        const matchesMovement = ignoreMovement || !activeGermanFilter || activeMovement === 'all'
-            || episodeHasMovement(e, activeMovement);
+        const matchesArtist = ignoreArtist || activeArtistFilter === 'all' || artistsForFilter(e).length > 0;
+        const matchesMovement = ignoreMovement || ignoreArtist || activeArtistFilter === 'all' || activeMovement === 'all'
+            || artistsForFilter(e).some(name => artistsMeta[name]?.movement === activeMovement);
         const status = getStatus(history, e.id);
         const matchesStatus = activeStatusFilter === 'all' || status === activeStatusFilter;
         const matchesTopic = ignoreTopic || activeTopicFilter === 'all' || e.topic === activeTopicFilter;
@@ -387,14 +411,14 @@ function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false, ignoreL
             || (activeTranscriptFilter === 'yes' ? !!e.has_transcript : !e.has_transcript);
         const matchesQuery = e.title.toLowerCase().includes(activeQuery.toLowerCase());
         return matchesStatus && matchesTopic && matchesProgram && matchesTranscript && matchesQuery
-            && matchesGerman && matchesMovement && matchesLanguage;
+            && matchesArtist && matchesMovement && matchesLanguage;
     });
 }
 
 function renderList() {
     renderTopicFilters();
     renderLanguageFilters();
-    renderGermanFilters();
+    renderArtistFilters();
     renderActiveFilters();
     const list = filteredEpisodes();
     const pageCount = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
@@ -580,25 +604,56 @@ function renderEpisodeArtists(episode) {
 
 const LINK_LABEL = { born: 'Born in Germany', worked: 'Worked in Germany' };
 
-function renderArtists(targetSlug) {
+// First four-digit year in "1881–1973" / "b. 1937" / "c. 1470–1528"; unknown sorts last.
+function birthYear(meta) {
+    const match = (meta.years || '').match(/\d{4}/);
+    return match ? Number(match[0]) : Infinity;
+}
+
+function renderArtistScope() {
     const names = Object.keys(artistsMeta);
+    const germanCount = names.filter(isGermanArtist).length;
+    artistScopeEl.innerHTML = '';
+    [['all', `All Artists (${names.length})`], ['german', `German Artists (${germanCount})`]].forEach(([value, label]) => {
+        artistScopeEl.appendChild(makePill(label, 'scope', value, artistsScope === value));
+    });
+}
+
+function renderArtists(targetSlug) {
+    renderArtistScope();
+    const names = Object.keys(artistsMeta).filter(n => artistsScope === 'all' || isGermanArtist(n));
     artistIndexEl.innerHTML = '';
     artistsEmptyStateEl.hidden = names.length > 0;
 
-    const movements = [...new Set(names.map(n => artistsMeta[n].movement))];
+    // Movements in the order their earliest-born artist appears; "Other" last.
+    const earliest = {};
+    names.forEach(n => {
+        const m = artistsMeta[n].movement;
+        earliest[m] = Math.min(earliest[m] ?? Infinity, birthYear(artistsMeta[n]));
+    });
+    const movements = Object.keys(earliest).sort((a, b) =>
+        (a === 'Other') - (b === 'Other') || earliest[a] - earliest[b] || a.localeCompare(b));
+
+    const episodeCount = (name) => episodes.filter(e => (e.artists || []).includes(name)).length;
+
     movements.forEach((movement, index) => {
         const group = document.createElement('section');
         group.className = 'artist-group';
 
+        const members = names.filter(n => artistsMeta[n].movement === movement);
         const title = document.createElement('h2');
         title.className = 'artist-group__title';
         const numeral = document.createElement('span');
         numeral.className = 'artist-group__numeral';
-        numeral.textContent = `${ROMAN[index] || index + 1}.`;
-        title.append(numeral, movement);
+        numeral.textContent = `${toRoman(index + 1)}.`;
+        const count = document.createElement('span');
+        count.className = 'artist-group__count';
+        count.textContent = ` (${members.length})`;
+        title.append(numeral, movement, count);
         group.appendChild(title);
 
-        names.filter(n => artistsMeta[n].movement === movement).forEach(name => {
+        // Most-discussed first within a movement.
+        members.sort((a, b) => episodeCount(b) - episodeCount(a) || a.localeCompare(b)).forEach(name => {
             const meta = artistsMeta[name];
             const slug = artistSlug(name);
             const entry = document.createElement('article');
@@ -611,7 +666,7 @@ function renderArtists(targetSlug) {
 
             const metaEl = document.createElement('p');
             metaEl.className = 'artist-entry__meta';
-            metaEl.textContent = `${meta.years} · ${LINK_LABEL[meta.link] || ''}`;
+            metaEl.textContent = [meta.years, LINK_LABEL[meta.link] || meta.country].filter(Boolean).join(' · ');
 
             const list = document.createElement('ul');
             list.className = 'artist-entry__episodes';
@@ -632,7 +687,10 @@ function renderArtists(targetSlug) {
         artistIndexEl.appendChild(group);
     });
 
-    if (targetSlug) document.getElementById(`artist-${targetSlug}`)?.scrollIntoView({ block: 'start' });
+    if (targetSlug) {
+        const target = document.getElementById(`artist-${targetSlug}`);
+        if (target) target.scrollIntoView({ block: 'start' });
+    }
 }
 
 function renderHistoryList() {
@@ -742,7 +800,7 @@ statsEl.addEventListener('click', (e) => {
         activeTranscriptFilter = 'all';
         activeTopicFilter = 'all';
         activeProgramFilter = 'all';
-        activeGermanFilter = false;
+        activeArtistFilter = 'all';
         activeMovement = 'all';
         activeLanguageFilter = 'all';
         activatePill(statusFiltersEl, 'status', 'all');
@@ -808,13 +866,14 @@ languageFiltersEl.addEventListener('click', (e) => {
     renderList();
 });
 
-germanFiltersEl.addEventListener('click', (e) => {
-    if (!e.target.closest('.pill')) return;
-    activeGermanFilter = !activeGermanFilter;
+artistFiltersEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.pill');
+    if (!btn) return;
+    activeArtistFilter = btn.dataset.artist;
     activeMovement = 'all';
-    if (activeGermanFilter) {
-        // German-art episodes are spread across programmes and topics, so
-        // widen both rather than leaving the default programme in place.
+    if (activeArtistFilter !== 'all') {
+        // Artist episodes are spread across programmes and topics, so widen
+        // both rather than leaving the default programme in place.
         activeProgramFilter = 'all';
         activeTopicFilter = 'all';
         renderProgramFilter();
@@ -823,12 +882,17 @@ germanFiltersEl.addEventListener('click', (e) => {
     renderList();
 });
 
-movementFiltersEl.addEventListener('click', (e) => {
-    const btn = e.target.closest('.pill');
-    if (!btn) return;
-    activeMovement = btn.dataset.movement;
+movementFilterEl.addEventListener('change', (e) => {
+    activeMovement = e.target.value;
     currentPage = 1;
     renderList();
+});
+
+artistScopeEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.pill');
+    if (!btn) return;
+    artistsScope = btn.dataset.scope;
+    renderArtists();
 });
 
 programFilterEl.addEventListener('change', (e) => {

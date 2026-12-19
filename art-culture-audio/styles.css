@@ -663,6 +663,12 @@ main {
     margin-right: 10px;
 }
 
+.artist-group__count {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-left: 6px;
+}
+
 .artist-entry {
     padding: 18px 0;
     border-bottom: 1px solid var(--border);

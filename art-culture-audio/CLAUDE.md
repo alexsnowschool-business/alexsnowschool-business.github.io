@@ -6,13 +6,14 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 
 ## Key sections
 - Library (`index.html#/`) — searchable list of episodes. One filter bar (search, Programme, Topic, and a
-  "Filters · N" button opening a panel with Status, Transcript, Language, German-born artists and Movement); filters that
+  "Filters · N" button opening a panel with Status, Transcript, Language, Artists and Movement); filters that
   are active show as removable chips below the bar, with "Clear all". Programme and search are not chips.
 - Episode detail (`index.html#/episode/<id>`) — audio player + full transcript, status tracked in `localStorage`
 - History (`index.html#/history`) — episodes with any progress, newest-activity first
-- Artists (`index.html#/artists`, `#/artists/<slug>`) — German-born / Germany-based artists grouped by movement
-  (Roman-numbered), each listing the episodes that mention them. The Library also has a "German-Born Artists"
-  toggle plus per-movement chips, and episode pages show the artists as chips.
+- Artists (`index.html#/artists`, `#/artists/<slug>`) — artists named by art-related episodes (any nationality),
+  grouped by movement (Roman-numbered, ordered by earliest-born artist), each listing its episodes; a scope switch
+  limits it to German artists. The Library's Filters panel has Artists (All / Naming an artist / German artists)
+  plus a Movement dropdown, and episode pages show the artists as chips.
 
 ## Data flow
 - `scripts/build_episodes_json.py` fetches episode metadata (title, description, published, audio URL)
@@ -45,16 +46,24 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 - Language: `RSScraper.FEED_LANGUAGES` maps feed -> Whisper language; `transcribe_daily.py` passes it through so
   German audio is transcribed as German. `episodes.json` gets `"lang": "de"` on those episodes (omitted for English).
   CI uses `WHISPER_MODEL_SIZE=tiny`, which is weak for German — raise it for better German transcripts.
-- Artists: `src/utils/german_artists.json` is the curated allowlist (name, years, movement, `link`: `born` = born in
+- Artists, two sources. (1) Curated German list: `src/utils/german_artists.json` is the allowlist (name, years, movement, `link`: `born` = born in
   present-day Germany, `worked` = born elsewhere with a significant career in Germany, aliases). Matching is
   deterministic (`src/utils/german_artists.py`, accent-insensitive): any mention in title/description, or 3+
   mentions in the transcript. Do not add bare surnames shared with famous non-artists (Kirchner, Richter, Freud,
   Ernst, Dix, Bierstadt-the-Wiesbaden-district…) — use full names.
+  (2) Artists of any nationality, from art-related episodes only (topic Arts / Art History, German feeds, Art of
+  Now, or a curated-artist hit): `src/utils/artist_extractor.py` asks OpenRouter which visual artists an episode's
+  title/description names (cached in `data/topic_cache/openrouter_artists.json`; a failed batch is not cached), then
+  `src/utils/wikidata_artists.py` keeps a name only if Wikidata has a notable visual artist (>= 20 sitelinks) whose
+  English label/alias matches it EXACTLY — Wikidata's search is fuzzy ("Tony Benn" -> the painter "Tony Bennett"),
+  so never loosen this. Years/country/movement come from Wikidata (cached in `wikidata_artists.json`; transient
+  failures are retried next run; the request User-Agent is generic on purpose). Without `OPENROUTER_API_KEY` only
+  the curated German list applies. Lesser-known artists below the sitelink threshold are intentionally dropped.
 - Output: each episode may carry `"artists": [...]`; `episodes.json` also has a top-level `"artists"` map of
-  profiles for those that appear. An episode gets topic "Art History" (overriding the AI label) when an artist is in
+  profiles (`years`, `movement`, and `link` born/worked for curated German artists or `country` for the rest). An episode gets topic "Art History" (overriding the AI label) when an artist is in
   its title or two or more are in its description; a lone passing mention does not relabel it.
 - `transcribe_daily.py` queues German-feed, Art of Now and artist-titled episodes ahead of the oldest-first backlog.
-- Tests: `python3 test/test_german_artists.py`.
+- Tests: `python3 test/test_german_artists.py`, `python3 test/test_other_artists.py`.
 
 ## Listening status (local vs. synced)
 - "Unheard"/"In Progress" and the `lastAccessed`/`accessCount` tracking are purely local — stored in each

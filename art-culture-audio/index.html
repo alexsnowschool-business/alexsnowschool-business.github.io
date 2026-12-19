@@ -70,12 +70,12 @@
                     <div class="toolbar__filters" id="languageFilters"></div>
                 </div>
                 <div class="filters-panel__group">
-                    <span class="filters-panel__label">German Art</span>
-                    <div class="toolbar__filters" id="germanFilters"></div>
+                    <span class="filters-panel__label">Artists</span>
+                    <div class="toolbar__filters" id="artistFilters"></div>
                 </div>
                 <div class="filters-panel__group" id="movementGroup" hidden>
                     <span class="filters-panel__label">Movement</span>
-                    <div class="toolbar__filters" id="movementFilters"></div>
+                    <select id="movementFilter" class="toolbar__select" aria-label="Filter by art movement"></select>
                 </div>
             </div>
 
@@ -89,11 +89,14 @@
         <!-- ARTISTS VIEW -->
         <section id="view-artists" class="view" hidden>
             <div class="hero">
-                <p class="hero__eyebrow">I. German Art</p>
-                <h1 class="hero__title">Artists Born or<br>Working in Germany</h1>
-                <p class="hero__desc">Named in an episode's title or description, or discussed at length in its
-                    transcript. Grouped by movement, with the episodes that mention each.</p>
+                <p class="hero__eyebrow">I. Artists</p>
+                <h1 class="hero__title">Artists in<br>the Archive</h1>
+                <p class="hero__desc">Named in an art-related episode's title or description, or (German artists) discussed at length in its
+                    transcript. Grouped by movement, with the episodes that mention each. Artists born or working in
+                    Germany are marked.</p>
             </div>
+
+            <div class="toolbar__filters filter-row" id="artistScope"></div>
 
             <div id="artistIndex"></div>
             <p class="empty-state" id="artistsEmptyState" hidden>No artists found in the archive yet.</p>

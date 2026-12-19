@@ -17,12 +17,21 @@ sys.path.insert(0, str(BASE_DIR))
 
 from src.scraper.rss_scraper import RSScraper  # noqa: E402
 from src.utils.file_manager import FileManager  # noqa: E402
-from src.utils.german_artists import GermanArtists, is_art_related  # noqa: E402
+from src.utils.artist_extractor import ArtistExtractor  # noqa: E402
+from src.utils.german_artists import GermanArtists, is_art_related, normalize  # noqa: E402
+from src.utils.wikidata_artists import WikidataArtists  # noqa: E402
 from src.utils.openrouter_categorizer import OpenRouterCategorizer  # noqa: E402
 
 TRANSCRIPTS_DIR = BASE_DIR / "transcripts"
 OUTPUT_FILE = BASE_DIR / "data" / "episodes.json"
 
+
+# Topics whose episodes are scanned for named artists (besides German-feed,
+# Art of Now and curated-artist episodes).
+ART_TOPICS = {"Arts", "Art History"}
+
+# Profiles of non-curated artists found in this run, for write_episodes().
+ARTIST_PROFILES: dict = {}
 
 _german_artists = None
 
@@ -186,7 +195,44 @@ def assemble_episodes(raw_episodes: list[dict]) -> list[dict]:
         if ep.pop("_is_art_history"):
             ep["topic"] = "Art History"
 
+    add_other_artists(episodes)
     return episodes
+
+
+def add_other_artists(episodes: list[dict], extractor=None, resolver=None) -> None:
+    """Artists of any nationality named by the art-related episodes. The AI
+    extractor proposes names from title/description; each is kept only if
+    Wikidata confirms a notable visual artist (exact name match). Curated German
+    artists keep their curated profile. Episodes gain names in `artists`."""
+    ga = german_artists()
+    curated = {normalize(name): name for name in ga.artists}
+    art_episodes = [
+        ep for ep in episodes
+        if ep["topic"] in ART_TOPICS
+        or ep.get("artists")
+        or ep["feed"] in RSScraper.GERMAN_FEEDS
+        or ep["feed"] == "art_of_now"
+    ]
+    proposals = (extractor or ArtistExtractor()).extract(art_episodes)
+    resolver = resolver or WikidataArtists()
+
+    for ep in art_episodes:
+        for proposed in proposals.get(ep["id"], []):
+            name = curated.get(normalize(proposed))
+            if name is None:
+                profile = resolver.resolve(proposed)
+                if not profile:
+                    continue
+                name = curated.get(normalize(profile["name"]), profile["name"])
+                if name not in ga.artists:
+                    movement = profile["movement"]
+                    ARTIST_PROFILES[name] = {
+                        "years": profile["years"],
+                        "movement": (movement[:1].upper() + movement[1:]) if movement else "Other",
+                        "country": profile["country"],
+                    }
+            if name not in ep.setdefault("artists", []):
+                ep["artists"].append(name)
 
 
 def load_existing_raw_episodes() -> list[dict]:
@@ -224,6 +270,7 @@ def write_episodes(episodes: list[dict]):
     ga = german_artists()
     used = {name for ep in slim for name in ep.get("artists", [])}
     artists = {name: ga.profile(name) for name in ga.artists if name in used}
+    artists.update({name: profile for name, profile in ARTIST_PROFILES.items() if name in used})
     OUTPUT_FILE.write_text(
         json.dumps({"episodes": slim, "artists": artists}, separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
