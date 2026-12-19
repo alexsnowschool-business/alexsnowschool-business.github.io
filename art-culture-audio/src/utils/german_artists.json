@@ -1,0 +1,612 @@
+{
+ "_note": "Allowlist for deterministic matching. link=born: born in present-day Germany. link=worked: born elsewhere (incl. territories then German, now Poland/Russia/Denmark/France/Switzerland), significant career in Germany. Keep aliases distinctive: no bare surnames shared with famous non-artists (e.g. Kirchner, Richter, Freud, Ernst, Dix).",
+ "artists": [
+  {
+   "name": "Stefan Lochner",
+   "years": "c. 1410–1451",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Hans Memling",
+   "years": "c. 1430–1494",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Veit Stoss",
+   "years": "c. 1447–1533",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Veit Stoß"
+   ]
+  },
+  {
+   "name": "Tilman Riemenschneider",
+   "years": "c. 1460–1531",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Matthias Grünewald",
+   "years": "c. 1470–1528",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Grunewald"
+   ]
+  },
+  {
+   "name": "Albrecht Dürer",
+   "years": "1471–1528",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Durer"
+   ]
+  },
+  {
+   "name": "Lucas Cranach the Elder",
+   "years": "1472–1553",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Cranach"
+   ]
+  },
+  {
+   "name": "Albrecht Altdorfer",
+   "years": "c. 1480–1538",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Hans Baldung Grien",
+   "years": "c. 1484–1545",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Baldung"
+   ]
+  },
+  {
+   "name": "Hans Holbein the Younger",
+   "years": "1497–1543",
+   "movement": "Late Gothic & Renaissance",
+   "link": "born",
+   "aliases": [
+    "Holbein"
+   ]
+  },
+  {
+   "name": "Adam Elsheimer",
+   "years": "1578–1610",
+   "movement": "Baroque",
+   "link": "born",
+   "aliases": [
+    "Elsheimer"
+   ]
+  },
+  {
+   "name": "Caspar David Friedrich",
+   "years": "1774–1840",
+   "movement": "Romanticism",
+   "link": "born",
+   "aliases": [
+    "Caspar David"
+   ]
+  },
+  {
+   "name": "Philipp Otto Runge",
+   "years": "1777–1810",
+   "movement": "Romanticism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Karl Friedrich Schinkel",
+   "years": "1781–1841",
+   "movement": "Romanticism",
+   "link": "born",
+   "aliases": [
+    "Schinkel"
+   ]
+  },
+  {
+   "name": "Carl Spitzweg",
+   "years": "1808–1885",
+   "movement": "Romanticism",
+   "link": "born",
+   "aliases": [
+    "Spitzweg"
+   ]
+  },
+  {
+   "name": "Anselm Feuerbach",
+   "years": "1829–1880",
+   "movement": "Realism & Academic",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Wilhelm Leibl",
+   "years": "1844–1900",
+   "movement": "Realism & Academic",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Adolph Menzel",
+   "years": "1815–1905",
+   "movement": "Realism & Academic",
+   "link": "worked",
+   "aliases": [
+    "Adolf Menzel"
+   ]
+  },
+  {
+   "name": "Albert Bierstadt",
+   "years": "1830–1902",
+   "movement": "Realism & Academic",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Franz von Stuck",
+   "years": "1863–1928",
+   "movement": "Secession & Impressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Max Liebermann",
+   "years": "1847–1935",
+   "movement": "Secession & Impressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Lovis Corinth",
+   "years": "1858–1925",
+   "movement": "Secession & Impressionism",
+   "link": "worked",
+   "aliases": []
+  },
+  {
+   "name": "Käthe Kollwitz",
+   "years": "1867–1945",
+   "movement": "Secession & Impressionism",
+   "link": "worked",
+   "aliases": [
+    "Kollwitz"
+   ]
+  },
+  {
+   "name": "Paula Modersohn-Becker",
+   "years": "1876–1907",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Emil Nolde",
+   "years": "1867–1956",
+   "movement": "Expressionism",
+   "link": "worked",
+   "aliases": [
+    "Nolde"
+   ]
+  },
+  {
+   "name": "Ernst Ludwig Kirchner",
+   "years": "1880–1938",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Erich Heckel",
+   "years": "1883–1970",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Karl Schmidt-Rottluff",
+   "years": "1884–1976",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Max Pechstein",
+   "years": "1881–1955",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": [
+    "Pechstein"
+   ]
+  },
+  {
+   "name": "Otto Mueller",
+   "years": "1874–1930",
+   "movement": "Expressionism",
+   "link": "worked",
+   "aliases": []
+  },
+  {
+   "name": "Franz Marc",
+   "years": "1880–1916",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "August Macke",
+   "years": "1887–1914",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Gabriele Münter",
+   "years": "1877–1962",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Ernst Barlach",
+   "years": "1870–1938",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": [
+    "Barlach"
+   ]
+  },
+  {
+   "name": "Wilhelm Lehmbruck",
+   "years": "1881–1919",
+   "movement": "Expressionism",
+   "link": "born",
+   "aliases": [
+    "Lehmbruck"
+   ]
+  },
+  {
+   "name": "Wassily Kandinsky",
+   "years": "1866–1944",
+   "movement": "Expressionism",
+   "link": "worked",
+   "aliases": [
+    "Kandinsky"
+   ]
+  },
+  {
+   "name": "Alexej von Jawlensky",
+   "years": "1864–1941",
+   "movement": "Expressionism",
+   "link": "worked",
+   "aliases": [
+    "Jawlensky"
+   ]
+  },
+  {
+   "name": "Paul Klee",
+   "years": "1879–1940",
+   "movement": "Bauhaus",
+   "link": "worked",
+   "aliases": [
+    "Klee"
+   ]
+  },
+  {
+   "name": "Lyonel Feininger",
+   "years": "1871–1956",
+   "movement": "Bauhaus",
+   "link": "worked",
+   "aliases": [
+    "Feininger"
+   ]
+  },
+  {
+   "name": "Johannes Itten",
+   "years": "1888–1967",
+   "movement": "Bauhaus",
+   "link": "worked",
+   "aliases": [
+    "Itten"
+   ]
+  },
+  {
+   "name": "Walter Gropius",
+   "years": "1883–1969",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": [
+    "Gropius"
+   ]
+  },
+  {
+   "name": "Ludwig Mies van der Rohe",
+   "years": "1886–1969",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": [
+    "Mies van der Rohe"
+   ]
+  },
+  {
+   "name": "Oskar Schlemmer",
+   "years": "1888–1943",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "László Moholy-Nagy",
+   "years": "1895–1946",
+   "movement": "Bauhaus",
+   "link": "worked",
+   "aliases": [
+    "Moholy-Nagy",
+    "Moholy Nagy"
+   ]
+  },
+  {
+   "name": "Josef Albers",
+   "years": "1888–1976",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Anni Albers",
+   "years": "1899–1994",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Marianne Brandt",
+   "years": "1893–1983",
+   "movement": "Bauhaus",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Kurt Schwitters",
+   "years": "1887–1948",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": [
+    "Schwitters"
+   ]
+  },
+  {
+   "name": "Hannah Höch",
+   "years": "1889–1978",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": [
+    "Hannah Hoch"
+   ]
+  },
+  {
+   "name": "John Heartfield",
+   "years": "1891–1968",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": [
+    "Heartfield"
+   ]
+  },
+  {
+   "name": "George Grosz",
+   "years": "1893–1959",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": [
+    "Grosz"
+   ]
+  },
+  {
+   "name": "Max Ernst",
+   "years": "1891–1976",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Otto Dix",
+   "years": "1891–1969",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Max Beckmann",
+   "years": "1884–1950",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Christian Schad",
+   "years": "1894–1982",
+   "movement": "Dada & Neue Sachlichkeit",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Joseph Beuys",
+   "years": "1921–1986",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Beuys"
+   ]
+  },
+  {
+   "name": "Lucian Freud",
+   "years": "1922–2011",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Hans Hartung",
+   "years": "1904–1989",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Gerhard Richter",
+   "years": "b. 1932",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Georg Baselitz",
+   "years": "b. 1938",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Baselitz"
+   ]
+  },
+  {
+   "name": "Sigmar Polke",
+   "years": "1941–2010",
+   "movement": "Postwar & Contemporary",
+   "link": "worked",
+   "aliases": [
+    "Polke"
+   ]
+  },
+  {
+   "name": "Markus Lüpertz",
+   "years": "b. 1941",
+   "movement": "Postwar & Contemporary",
+   "link": "worked",
+   "aliases": [
+    "Markus Lupertz"
+   ]
+  },
+  {
+   "name": "Hans Haacke",
+   "years": "b. 1936",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Haacke"
+   ]
+  },
+  {
+   "name": "Anselm Kiefer",
+   "years": "b. 1945",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Isa Genzken",
+   "years": "b. 1948",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Genzken"
+   ]
+  },
+  {
+   "name": "Rosemarie Trockel",
+   "years": "b. 1952",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Trockel"
+   ]
+  },
+  {
+   "name": "Martin Kippenberger",
+   "years": "1953–1997",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Kippenberger"
+   ]
+  },
+  {
+   "name": "Andreas Gursky",
+   "years": "b. 1955",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Gursky"
+   ]
+  },
+  {
+   "name": "Thomas Struth",
+   "years": "b. 1954",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Bernd and Hilla Becher",
+   "years": "1931–2007 / 1934–2015",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Bernd Becher",
+    "Hilla Becher"
+   ]
+  },
+  {
+   "name": "Katharina Fritsch",
+   "years": "b. 1956",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Neo Rauch",
+   "years": "b. 1960",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  },
+  {
+   "name": "Hito Steyerl",
+   "years": "b. 1966",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Steyerl"
+   ]
+  },
+  {
+   "name": "Wolfgang Tillmans",
+   "years": "b. 1968",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": [
+    "Tillmans"
+   ]
+  },
+  {
+   "name": "Anne Imhof",
+   "years": "b. 1978",
+   "movement": "Postwar & Contemporary",
+   "link": "born",
+   "aliases": []
+  }
+ ]
+}

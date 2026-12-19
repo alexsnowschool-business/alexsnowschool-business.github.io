@@ -20,7 +20,7 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 PREDEFINED_TOPICS = [
     'History', 'Philosophy', 'Culture', 'Sociology',
-    'Economics', 'Arts', 'Literature', 'Uncategorized'
+    'Economics', 'Arts', 'Art History', 'Literature', 'Uncategorized'
 ]
 
 
@@ -66,6 +66,7 @@ class OpenRouterCategorizer:
 
         prompt = f"""Analyze these audio programme titles and descriptions, then categorize each into ONE of these topics: {topics_list}.
 
+Use "Art History" for programmes about visual artists, painting, sculpture, architecture or design history; "Arts" for other arts coverage. Titles and descriptions may be in English or German.
 If a programme doesn't clearly fit any category, assign it to "Uncategorized".
 
 Programmes:

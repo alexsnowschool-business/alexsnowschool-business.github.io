@@ -26,6 +26,14 @@ on:
           - analysis
           - thinking_allowed
           - more_or_less
+          - great_lives
+          - free_thinking
+          - art_of_now
+          - dlf_kultur_fazit
+          - dlf_kultur_im_gespraech
+          - dlf_kultur_lange_nacht
+          - br2_kulturwelt
+          - br2_kulturleben
       year:
         description: "Year or range, e.g. 2018 or 2013-2025 (modern Reith Lectures) — blank = any"
         required: false

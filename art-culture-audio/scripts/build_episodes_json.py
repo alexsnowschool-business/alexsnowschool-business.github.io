@@ -8,6 +8,7 @@ Run: uv run python scripts/build_episodes_json.py
 
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,10 +17,55 @@ sys.path.insert(0, str(BASE_DIR))
 
 from src.scraper.rss_scraper import RSScraper  # noqa: E402
 from src.utils.file_manager import FileManager  # noqa: E402
+from src.utils.german_artists import GermanArtists, is_art_related  # noqa: E402
 from src.utils.openrouter_categorizer import OpenRouterCategorizer  # noqa: E402
 
 TRANSCRIPTS_DIR = BASE_DIR / "transcripts"
 OUTPUT_FILE = BASE_DIR / "data" / "episodes.json"
+
+
+_german_artists = None
+
+
+def german_artists() -> GermanArtists:
+    global _german_artists
+    if _german_artists is None:
+        _german_artists = GermanArtists()
+    return _german_artists
+
+
+# Fallback only: used for topic-gated feeds when the AI label is "Uncategorized"
+# (no API key, a failed call, or no clear fit). Deliberately narrow.
+ART_LIT_PATTERN = re.compile(
+    r"\b(painter|painting|sculpt\w*|artists?|artwork|gallery|architect\w*|poets?|poem|poetry|"
+    r"novel|novels|novelist|literature|literary|playwright|shakespeare|renaissance|surrealis\w*|"
+    r"expressionis\w*|impressionis\w*)\b",
+    re.IGNORECASE,
+)
+
+
+def passes_topic_gate(ep: dict, topic: str) -> bool:
+    """Keep a topic-gated-feed episode if an allowlisted artist is in its
+    title/description, or the AI labelled it Arts / Art History / Literature.
+    An "Uncategorized" label falls back to ART_LIT_PATTERN."""
+    text = f"{ep.get('title', '')} {ep.get('description') or ''}"
+    if german_artists().in_metadata(text):
+        return True
+    if topic in RSScraper.GATED_TOPICS:
+        return True
+    return topic == "Uncategorized" and ART_LIT_PATTERN.search(text) is not None
+
+
+def keep_episode(feed_name: str, ep: dict) -> bool:
+    """Feeds that only partly cover our subject are narrowed: German feeds keep
+    art-related episodes only; FEED_TITLE_FILTERS feeds keep pattern matches."""
+    text = f"{ep.get('title', '')} {ep.get('description') or ''}"
+    pattern = RSScraper.FEED_TITLE_FILTERS.get(feed_name)
+    if pattern:
+        return re.search(pattern, text, re.IGNORECASE) is not None
+    if feed_name in RSScraper.GERMAN_FEEDS:
+        return is_art_related(text) or german_artists().in_metadata(text)
+    return True
 
 
 def slugify(title: str) -> str:
@@ -42,9 +88,10 @@ def load_json(path: Path) -> dict:
         return {}
 
 
-def fetch_episodes_from_rss(scraper: RSScraper = None) -> list[dict]:
+def fetch_episodes_from_rss(scraper: RSScraper = None, categorizer: OpenRouterCategorizer = None) -> list[dict]:
     """Fetch every episode (title/description/published/feed/audio_url) from
-    all BBC_FEEDS, deduped by id. Callers that already need the raw RSS data
+    all feeds (BBC + German), deduped by id and narrowed per feed (see keep_episode
+    and passes_topic_gate). Callers that already need the raw RSS data
     (e.g. transcribe_daily.py, to find untranscribed episodes) can reuse this
     instead of hitting every feed again via assemble_episodes()."""
     scraper = scraper or RSScraper()
@@ -54,6 +101,8 @@ def fetch_episodes_from_rss(scraper: RSScraper = None) -> list[dict]:
     for feed_name, feed_url in scraper.list_available_feeds().items():
         for ep in scraper.get_episodes(feed_url):
             title = ep["title"]
+            if not keep_episode(feed_name, ep):
+                continue
             episode_id = slugify(title)
             if episode_id in seen_ids:
                 continue
@@ -68,6 +117,15 @@ def fetch_episodes_from_rss(scraper: RSScraper = None) -> list[dict]:
                     "audio_url": ep.get("audio_url"),
                 }
             )
+
+    # Topic-gated feeds: categorize now (results are cached by episode id, so
+    # assemble_episodes() reuses them for free) and drop off-topic episodes
+    # before anything downstream, e.g. the transcription queue, sees them.
+    gated = [ep for ep in episodes if ep["feed"] in RSScraper.TOPIC_GATED_FEEDS]
+    if gated:
+        topics = (categorizer or OpenRouterCategorizer()).categorize(gated)
+        dropped = {ep["id"] for ep in gated if not passes_topic_gate(ep, topics[ep["id"]])}
+        episodes = [ep for ep in episodes if ep["id"] not in dropped]
 
     return episodes
 
@@ -84,33 +142,49 @@ def assemble_episodes(raw_episodes: list[dict]) -> list[dict]:
         transcript_txt_path = transcript_path(title)
         has_transcript = transcript_txt_path.exists()
 
-        episodes.append(
-            {
-                "id": ep["id"],
-                "title": title,
-                # Only used by the categorizer; stripped in write_episodes().
-                "description": ep.get("description"),
-                "published": ep.get("published"),
-                "feed": ep.get("feed"),
-                # Stream straight from the BBC RSS enclosure — no local
-                # download required, and it plays from the deployed site
-                # since downloads/*.mp3 is never committed.
-                "mp3": ep.get("audio_url"),
-                "has_transcript": has_transcript,
-                # The transcript text is NOT embedded (it was ~10 MB of the
-                # index); the frontend fetches this file on demand.
-                "transcript_file": (
-                    f"transcripts/{transcript_txt_path.name}" if has_transcript else None
-                ),
-                "word_count": transcript_meta.get("word_count"),
-            }
+        text = f"{title} {ep.get('description') or ''}"
+        transcript_text = transcript_txt_path.read_text(encoding="utf-8") if has_transcript else None
+        entry = {
+            "id": ep["id"],
+            "title": title,
+            # Only used by the categorizer; stripped in write_episodes().
+            "description": ep.get("description"),
+            "published": ep.get("published"),
+            "feed": ep.get("feed"),
+            # Stream straight from the BBC RSS enclosure — no local
+            # download required, and it plays from the deployed site
+            # since downloads/*.mp3 is never committed.
+            "mp3": ep.get("audio_url"),
+            "has_transcript": has_transcript,
+            # The transcript text is NOT embedded (it was ~10 MB of the
+            # index); the frontend fetches this file on demand.
+            "transcript_file": (
+                f"transcripts/{transcript_txt_path.name}" if has_transcript else None
+            ),
+            "word_count": transcript_meta.get("word_count"),
+        }
+        # Only added when non-default, to keep the frontend index lean.
+        lang = RSScraper.FEED_LANGUAGES.get(ep.get("feed"), "en")
+        if lang != "en":
+            entry["lang"] = lang
+        artists = german_artists().find(text, transcript_text)
+        if artists:
+            entry["artists"] = artists
+        # Transient: is this episode *about* art history? An artist in the title,
+        # or two or more in the description, is a deliberate signal; a lone
+        # passing mention (or transcript mentions) is not enough to relabel it.
+        entry["_is_art_history"] = (
+            german_artists().in_metadata(title) or len(german_artists().find(text)) >= 2
         )
+        episodes.append(entry)
 
     episodes.sort(key=lambda e: e["title"])
 
     topics = OpenRouterCategorizer().categorize(episodes)
     for ep in episodes:
         ep["topic"] = topics.get(ep["id"], "Uncategorized")
+        if ep.pop("_is_art_history"):
+            ep["topic"] = "Art History"
 
     return episodes
 
@@ -146,8 +220,12 @@ def write_episodes(episodes: list[dict]):
     # The frontend fetches this file on every visit, so keep it lean: no
     # descriptions (unused by the UI), compact separators, no indentation.
     slim = [{k: v for k, v in ep.items() if k != "description"} for ep in episodes]
+    # Profiles only for artists that actually appear, for the frontend's Artists index.
+    ga = german_artists()
+    used = {name for ep in slim for name in ep.get("artists", [])}
+    artists = {name: ga.profile(name) for name in ga.artists if name in used}
     OUTPUT_FILE.write_text(
-        json.dumps({"episodes": slim}, separators=(",", ":"), ensure_ascii=False),
+        json.dumps({"episodes": slim, "artists": artists}, separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )
     print(f"Wrote {len(episodes)} episodes to {OUTPUT_FILE}")

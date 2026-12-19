@@ -8,6 +8,9 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 - Library (`index.html#/`) — searchable list of episodes, filterable by listening status
 - Episode detail (`index.html#/episode/<id>`) — audio player + full transcript, status tracked in `localStorage`
 - History (`index.html#/history`) — episodes with any progress, newest-activity first
+- Artists (`index.html#/artists`, `#/artists/<slug>`) — German-born / Germany-based artists grouped by movement
+  (Roman-numbered), each listing the episodes that mention them. The Library also has a "German-Born Artists"
+  toggle plus per-movement chips, and episode pages show the artists as chips.
 
 ## Data flow
 - `scripts/build_episodes_json.py` fetches episode metadata (title, description, published, audio URL)
@@ -28,6 +31,28 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
   RSS fetch) so the new transcripts and AI topic categorization land in `data/episodes.json` together.
   `transcripts/*.txt`/`*.json` are committed (not gitignored) so this backlog persists across daily runs
   instead of re-transcribing the same episodes.
+
+## German art history
+- Sources: besides the BBC feeds (now incl. Great Lives, Free Thinking, and Art of Now — which has no feed of its
+  own, so it is the `art_of_now` entry pointing at the "Seriously..." feed, narrowed by `FEED_TITLE_FILTERS`;
+  Great Lives and Free Thinking are `TOPIC_GATED_FEEDS`: kept only if the AI topic is Arts / Art History /
+  Literature, or an allowlisted artist is named, with a keyword fallback when the label is "Uncategorized"),
+  `RSScraper.GERMAN_FEEDS` holds Deutschlandfunk Kultur, and BR2 (Kulturwelt, Kulturleben only).
+  German feeds are large and mostly off-topic, so `build_episodes_json.keep_episode()` keeps only episodes whose
+  title/description pass `is_art_related()` (German art keywords) or name an allowlisted artist.
+- Language: `RSScraper.FEED_LANGUAGES` maps feed -> Whisper language; `transcribe_daily.py` passes it through so
+  German audio is transcribed as German. `episodes.json` gets `"lang": "de"` on those episodes (omitted for English).
+  CI uses `WHISPER_MODEL_SIZE=tiny`, which is weak for German — raise it for better German transcripts.
+- Artists: `src/utils/german_artists.json` is the curated allowlist (name, years, movement, `link`: `born` = born in
+  present-day Germany, `worked` = born elsewhere with a significant career in Germany, aliases). Matching is
+  deterministic (`src/utils/german_artists.py`, accent-insensitive): any mention in title/description, or 3+
+  mentions in the transcript. Do not add bare surnames shared with famous non-artists (Kirchner, Richter, Freud,
+  Ernst, Dix, Bierstadt-the-Wiesbaden-district…) — use full names.
+- Output: each episode may carry `"artists": [...]`; `episodes.json` also has a top-level `"artists"` map of
+  profiles for those that appear. An episode gets topic "Art History" (overriding the AI label) when an artist is in
+  its title or two or more are in its description; a lone passing mention does not relabel it.
+- `transcribe_daily.py` queues German-feed, Art of Now and artist-titled episodes ahead of the oldest-first backlog.
+- Tests: `python3 test/test_german_artists.py`.
 
 ## Listening status (local vs. synced)
 - "Unheard"/"In Progress" and the `lastAccessed`/`accessCount` tracking are purely local — stored in each

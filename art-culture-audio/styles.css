@@ -541,6 +541,98 @@ main {
     color: var(--muted);
 }
 
+/* ── GERMAN ART: ARTISTS ── */
+.artist-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.artist-list__label {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.artist-chip {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--slate);
+    text-decoration: none;
+    padding: 4px 12px;
+    border: 1px solid var(--border);
+    transition: border-color 0.15s ease;
+}
+
+.artist-chip:hover {
+    border-color: var(--gold);
+}
+
+.artist-group {
+    margin-bottom: 44px;
+}
+
+.artist-group__title {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.5rem;
+    font-weight: 400;
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.artist-group__numeral {
+    color: var(--gold);
+    margin-right: 10px;
+}
+
+.artist-entry {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 110px;
+}
+
+.artist-entry--target {
+    background: rgba(201, 168, 76, 0.1);
+    padding-left: 14px;
+}
+
+.artist-entry__name {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.artist-entry__meta {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 4px 0 10px;
+}
+
+.artist-entry__episodes {
+    list-style: none;
+}
+
+.artist-entry__link {
+    display: inline-block;
+    padding: 3px 0;
+    font-size: 0.95rem;
+    color: var(--slate);
+    text-decoration: none;
+}
+
+.artist-entry__link:hover {
+    color: var(--gold);
+}
+
 @media (max-width: 640px) {
     .header {
         padding: 16px 20px;
