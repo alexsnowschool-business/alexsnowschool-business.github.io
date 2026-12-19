@@ -1,0 +1,1431 @@
+{
+ "abhishek singh": null,
+ "ad minoliti": null,
+ "ai weiwei": null,
+ "akira kurosawa": {
+  "country": "Empire of Japan",
+  "movement": "",
+  "name": "Akira Kurosawa",
+  "qid": "Q8006",
+  "years": "1910–1998"
+ },
+ "akram khan": null,
+ "alberta whittle": null,
+ "alex bellos": null,
+ "alexander brodsky": null,
+ "alexander goehr": null,
+ "alexander mcqueen": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Alexander McQueen",
+  "qid": "Q207939",
+  "years": "1969–2010"
+ },
+ "alexandre farto": null,
+ "alexey seliverstov": null,
+ "alf lechner": null,
+ "alfred hitchcock": null,
+ "ali cherri": null,
+ "alice channer": null,
+ "alice guy-blache": null,
+ "alison bechdel": {
+  "country": "United States",
+  "movement": "",
+  "name": "Alison Bechdel",
+  "qid": "Q435032",
+  "years": "b. 1960"
+ },
+ "alison jackson": null,
+ "alla horska": {
+  "country": "Soviet Union",
+  "movement": "",
+  "name": "Alla Horska",
+  "qid": "Q2041207",
+  "years": "1929–1970"
+ },
+ "amin gulgee": null,
+ "amoako boafo": null,
+ "anchi lin": null,
+ "andre breton": {
+  "country": "France",
+  "movement": "surrealism",
+  "name": "André Breton",
+  "qid": "Q161955",
+  "years": "1896–1966"
+ },
+ "andrea hernandez": null,
+ "andrea kidd": null,
+ "andrzej zulawski": null,
+ "andy warhol": {
+  "country": "United States",
+  "movement": "pop art",
+  "name": "Andy Warhol",
+  "qid": "Q5603",
+  "years": "1928–1987"
+ },
+ "angelika simmet": null,
+ "angus farquhar": null,
+ "anna scholss": null,
+ "anna-karin karlsson": null,
+ "annekatrin hendel": null,
+ "annemirl bauer": null,
+ "anthony caro": {
+  "country": "United Kingdom",
+  "movement": "abstract art",
+  "name": "Anthony Caro",
+  "qid": "Q529591",
+  "years": "1924–2013"
+ },
+ "anton hoffmann": null,
+ "antoni gaudi": {
+  "country": "Spain",
+  "movement": "Catalan modernism",
+  "name": "Antoni Gaudí",
+  "qid": "Q25328",
+  "years": "1852–1926"
+ },
+ "antonio roberts": null,
+ "aristophanes": null,
+ "artemesia gentileschi": null,
+ "artemisia gentileschi": {
+  "country": "Papal States",
+  "movement": "Caravaggisti",
+  "name": "Artemisia Gentileschi",
+  "qid": "Q212657",
+  "years": "1593–1653"
+ },
+ "asta nielsen": null,
+ "astrid lindgren": null,
+ "athina rachel tsangari": null,
+ "aubrey beardsley": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Aestheticism",
+  "name": "Aubrey Beardsley",
+  "qid": "Q272566",
+  "years": "1872–1898"
+ },
+ "aubrey williams": null,
+ "axel hoedt": null,
+ "balkrishna doshi": {
+  "country": "British Raj",
+  "movement": "",
+  "name": "Balkrishna Doshi",
+  "qid": "Q380449",
+  "years": "1927–2023"
+ },
+ "banksy": {
+  "country": "United Kingdom",
+  "movement": "contemporary art",
+  "name": "Banksy",
+  "qid": "Q133600",
+  "years": "b. 1973"
+ },
+ "barbara kruger": {
+  "country": "United States",
+  "movement": "feminist art",
+  "name": "Barbara Kruger",
+  "qid": "Q262284",
+  "years": "b. 1945"
+ },
+ "barbara sanchez-kane": null,
+ "basquiat": {
+  "country": "United States",
+  "movement": "neo-expressionism",
+  "name": "Jean-Michel Basquiat",
+  "qid": "Q155407",
+  "years": "1960–1988"
+ },
+ "beatriz guido": null,
+ "bedwyr williams": null,
+ "ben lovett": null,
+ "bernhard maaz": null,
+ "berthe morisot": {
+  "country": "France",
+  "movement": "Impressionism",
+  "name": "Berthe Morisot",
+  "qid": "Q105320",
+  "years": "1841–1895"
+ },
+ "bette davis": null,
+ "betty woodman": null,
+ "bhupen khakhar": null,
+ "bianca raffaella": null,
+ "bill viola": {
+  "country": "United States",
+  "movement": "new media art",
+  "name": "Bill Viola",
+  "qid": "Q437616",
+  "years": "1951–2024"
+ },
+ "billy wilder": null,
+ "bishwajit goswami": null,
+ "bjarke ingels": {
+  "country": "Kingdom of Denmark",
+  "movement": "",
+  "name": "Bjarke Ingels",
+  "qid": "Q429817",
+  "years": "b. 1974"
+ },
+ "blake": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Romanticism",
+  "name": "William Blake",
+  "qid": "Q41513",
+  "years": "1757–1827"
+ },
+ "bob ross": {
+  "country": "United States",
+  "movement": "",
+  "name": "Bob Ross",
+  "qid": "Q455511",
+  "years": "1942–1995"
+ },
+ "bob thaves": null,
+ "botticelli": {
+  "country": "Italy",
+  "movement": "Early Renaissance",
+  "name": "Sandro Botticelli",
+  "qid": "Q5669",
+  "years": "1445–1510"
+ },
+ "boy george": null,
+ "bruce gilden": null,
+ "bruce mclean": null,
+ "bryan adams": null,
+ "buster keaton": null,
+ "captain beefheart": {
+  "country": "United States",
+  "movement": "abstract expressionism",
+  "name": "Captain Beefheart",
+  "qid": "Q312264",
+  "years": "1941–2010"
+ },
+ "caravaggio": {
+  "country": "Duchy of Milan",
+  "movement": "Baroque",
+  "name": "Caravaggio",
+  "qid": "Q42207",
+  "years": "1571–1610"
+ },
+ "carl rabus": null,
+ "carrie mae weems": null,
+ "carsten holler": null,
+ "cat kramer": null,
+ "catherine deneuve": null,
+ "cecil beaton": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Cecil Beaton",
+  "qid": "Q697096",
+  "years": "1904–1980"
+ },
+ "cedric morris": null,
+ "cezanne": null,
+ "chantal joffe": null,
+ "charles bennett": null,
+ "charles correa": {
+  "country": "India",
+  "movement": "",
+  "name": "Charles Correa",
+  "qid": "Q699145",
+  "years": "1930–2015"
+ },
+ "charles i": null,
+ "charles ii": null,
+ "charles jencks": {
+  "country": "United States",
+  "movement": "",
+  "name": "Charles Jencks",
+  "qid": "Q354634",
+  "years": "1939–2019"
+ },
+ "charles m. schulz": {
+  "country": "United States",
+  "movement": "",
+  "name": "Charles M. Schulz",
+  "qid": "Q298920",
+  "years": "1922–2000"
+ },
+ "charles rennie mackintosh": null,
+ "charles sargeant jagger": null,
+ "charlie chaplin": null,
+ "chris ofili": {
+  "country": "United Kingdom",
+  "movement": "Black Atlantic",
+  "name": "Chris Ofili",
+  "qid": "Q1077608",
+  "years": "b. 1968"
+ },
+ "christiane hutter": null,
+ "christina rossetti": null,
+ "christoph roder": null,
+ "christopher kane": null,
+ "cindy sherman": {
+  "country": "United States",
+  "movement": "feminist art",
+  "name": "Cindy Sherman",
+  "qid": "Q229455",
+  "years": "b. 1954"
+ },
+ "claude monet": {
+  "country": "France",
+  "movement": "Impressionism",
+  "name": "Claude Monet",
+  "qid": "Q296",
+  "years": "1840–1926"
+ },
+ "cornelia parker": null,
+ "cornelia sollfrank": null,
+ "cory arcangel": null,
+ "cuyp": {
+  "country": "Kingdom of the Netherlands",
+  "movement": "Dutch Golden Age painting",
+  "name": "Aelbert Cuyp",
+  "qid": "Q313194",
+  "years": "1620–1691"
+ },
+ "cyprien gaillard": null,
+ "da vinci": null,
+ "dale harding": null,
+ "dame elizabeth frink": null,
+ "dan flavin": {
+  "country": "United States",
+  "movement": "Minimalism",
+  "name": "Dan Flavin",
+  "qid": "Q504395",
+  "years": "1933–1996"
+ },
+ "dan meis": null,
+ "dan perri": null,
+ "daniel clowes": {
+  "country": "United States",
+  "movement": "",
+  "name": "Daniel Clowes",
+  "qid": "Q712675",
+  "years": "b. 1961"
+ },
+ "daniel libeskind": {
+  "country": "United States",
+  "movement": "postmodern architecture",
+  "name": "Daniel Libeskind",
+  "qid": "Q154538",
+  "years": "b. 1946"
+ },
+ "daniel richter": null,
+ "danielle dove": null,
+ "danny boyle": null,
+ "dante gabriel rosetti": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Pre-Raphaelite Brotherhood",
+  "name": "Dante Gabriel Rossetti",
+  "qid": "Q186748",
+  "years": "1828–1882"
+ },
+ "dante gabriel rossetti": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Pre-Raphaelite Brotherhood",
+  "name": "Dante Gabriel Rossetti",
+  "qid": "Q186748",
+  "years": "1828–1882"
+ },
+ "dave mckean": null,
+ "david bailey": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "David Bailey",
+  "qid": "Q902568",
+  "years": "b. 1938"
+ },
+ "david bowie": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "David Bowie",
+  "qid": "Q5383",
+  "years": "1947–2016"
+ },
+ "david chipperfield": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "David Chipperfield",
+  "qid": "Q707020",
+  "years": "b. 1953"
+ },
+ "david cronenberg": null,
+ "david hockney": {
+  "country": "United Kingdom",
+  "movement": "hyperrealism",
+  "name": "David Hockney",
+  "qid": "Q159907",
+  "years": "1937–2026"
+ },
+ "david soin tappeser": null,
+ "deanna petherbridge": null,
+ "debbie wiseman": null,
+ "degas": null,
+ "delschad numan khorschid": null,
+ "derek jarman": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Derek Jarman",
+  "qid": "Q282787",
+  "years": "1942–1994"
+ },
+ "diego rivera": {
+  "country": "Mexico",
+  "movement": "social realism",
+  "name": "Diego Rivera",
+  "qid": "Q171128",
+  "years": "1886–1957"
+ },
+ "djibril diop mambety": null,
+ "don mccullin": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Don McCullin",
+  "qid": "Q1239329",
+  "years": "b. 1935"
+ },
+ "donatello": {
+  "country": "Republic of Florence",
+  "movement": "Early Renaissance",
+  "name": "Donatello",
+  "qid": "Q37562",
+  "years": "1386–1466"
+ },
+ "dorothy bohm": null,
+ "dr nikolaus pevsner": null,
+ "durer": null,
+ "dziga vertov": null,
+ "eddie chambers": null,
+ "edgar wind": null,
+ "edmund de waal": null,
+ "eduardo paolozzi": {
+  "country": "United Kingdom",
+  "movement": "pop art",
+  "name": "Eduardo Paolozzi",
+  "qid": "Q165397",
+  "years": "1924–2005"
+ },
+ "edvard munch": {
+  "country": "Norway",
+  "movement": "Symbolism",
+  "name": "Edvard Munch",
+  "qid": "Q41406",
+  "years": "1863–1944"
+ },
+ "edward bawden": null,
+ "edward burra": null,
+ "edward burtynsky": null,
+ "edward lutyens": null,
+ "edward seago": null,
+ "edward william godwin": null,
+ "edwin lutyens": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Edwin Lutyens",
+  "qid": "Q378157",
+  "years": "1869–1944"
+ },
+ "egon schiele": {
+  "country": "Cisleithania",
+  "movement": "Expressionism",
+  "name": "Egon Schiele",
+  "qid": "Q44032",
+  "years": "1890–1918"
+ },
+ "eileen agar": null,
+ "eimer ni mhaoldomhnaigh": null,
+ "el lissitzky": {
+  "country": "Russian Empire",
+  "movement": "Constructivism",
+  "name": "El Lissitzky",
+  "qid": "Q152233",
+  "years": "1890–1941"
+ },
+ "eleanor rosamund barraclough": null,
+ "elisabeth vigee le brun": null,
+ "eliza flower": null,
+ "elizabeth price": null,
+ "emeric pressburger": null,
+ "emilia wickstead": null,
+ "emmy hennings": null,
+ "enid marx": null,
+ "erdem moralıoglu": null,
+ "erna rabus": null,
+ "es devlin": null,
+ "eugene delacroix": {
+  "country": "France",
+  "movement": "Romanticism",
+  "name": "Eugène Delacroix",
+  "qid": "Q33477",
+  "years": "1798–1863"
+ },
+ "eva roemer": null,
+ "eve willems": null,
+ "exter": null,
+ "ferdinand schmalz": null,
+ "filippo tommaso marinetti": {
+  "country": "Kingdom of Italy",
+  "movement": "Futurism",
+  "name": "Filippo Tommaso Marinetti",
+  "qid": "Q216582",
+  "years": "1876–1944"
+ },
+ "fiona rae": null,
+ "fiona tan": null,
+ "fra angelico": {
+  "country": "Italy",
+  "movement": "Italian Renaissance",
+  "name": "Fra Angelico",
+  "qid": "Q5664",
+  "years": "1400–1455"
+ },
+ "francesca woodman": {
+  "country": "United States",
+  "movement": "feminist art",
+  "name": "Francesca Woodman",
+  "qid": "Q242308",
+  "years": "1958–1981"
+ },
+ "francisco de goya": {
+  "country": "Spain",
+  "movement": "Romanticism",
+  "name": "Francisco Goya",
+  "qid": "Q5432",
+  "years": "1746–1828"
+ },
+ "francois truffaut": null,
+ "frank gehry": {
+  "country": "United States",
+  "movement": "postmodern architecture",
+  "name": "Frank Gehry",
+  "qid": "Q180374",
+  "years": "1929–2025"
+ },
+ "frank walter": null,
+ "franz wanner": null,
+ "fre calmes": null,
+ "freddie mercury": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Freddie Mercury",
+  "qid": "Q15869",
+  "years": "1946–1991"
+ },
+ "frederick ashton": null,
+ "frida kahlo": {
+  "country": "Mexico",
+  "movement": "surrealism",
+  "name": "Frida Kahlo",
+  "qid": "Q5588",
+  "years": "1907–1954"
+ },
+ "fritz lang": {
+  "country": "Germany",
+  "movement": "Expressionism",
+  "name": "Fritz Lang",
+  "qid": "Q19504",
+  "years": "1890–1976"
+ },
+ "fumio obata": null,
+ "gabriel dante rossetti": null,
+ "garry fabian-miller": null,
+ "gaudi": {
+  "country": "Spain",
+  "movement": "Catalan modernism",
+  "name": "Antoni Gaudí",
+  "qid": "Q25328",
+  "years": "1852–1926"
+ },
+ "gavin jantjes": null,
+ "gaylene gould": null,
+ "georg soanca-pollak": null,
+ "george frederic watts": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "academic art",
+  "name": "George Frederic Watts",
+  "qid": "Q183245",
+  "years": "1817–1904"
+ },
+ "georges brassens": null,
+ "georgia o'keeffe": null,
+ "gerard hoffnung": null,
+ "gertrude jekyll": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Gertrude Jekyll",
+  "qid": "Q452354",
+  "years": "1843–1932"
+ },
+ "gijs van hensbergen": null,
+ "gillian ayres": null,
+ "giorgio vasari": {
+  "country": "Republic of Florence",
+  "movement": "Renaissance",
+  "name": "Giorgio Vasari",
+  "qid": "Q128027",
+  "years": "1511–1574"
+ },
+ "giotto": {
+  "country": "Italy",
+  "movement": "Proto-Renaissance",
+  "name": "Giotto",
+  "qid": "Q7814",
+  "years": "1267–1337"
+ },
+ "giovanni battista piranesi": {
+  "country": "Republic of Venice",
+  "movement": "Neoclassicism",
+  "name": "Giovanni Battista Piranesi",
+  "qid": "Q316307",
+  "years": "1720–1778"
+ },
+ "giuseppe verdi": null,
+ "gloria sogl": null,
+ "goncharova": null,
+ "gormley": null,
+ "gottfried leibniz": null,
+ "grace wales bonner": null,
+ "graham rigby": null,
+ "grant wood": {
+  "country": "United States",
+  "movement": "Regionalism",
+  "name": "Grant Wood",
+  "qid": "Q217434",
+  "years": "1891–1942"
+ },
+ "grayson perry": {
+  "country": "United Kingdom",
+  "movement": "contemporary art",
+  "name": "Grayson Perry",
+  "qid": "Q1269096",
+  "years": "b. 1960"
+ },
+ "gregor schneider": null,
+ "gregory doran": null,
+ "grinling gibbons": null,
+ "gunter uecker": null,
+ "gustav klimt": null,
+ "gustav metzger": null,
+ "hans holbein": null,
+ "hans ticha": null,
+ "harold offeh": null,
+ "haroon mirza": null,
+ "hayao miyazaki": null,
+ "heinz braun": null,
+ "helaine blumenfeld": null,
+ "helen chadwick": null,
+ "helmut deutsch": null,
+ "henri matisse": {
+  "country": "France",
+  "movement": "Impressionism",
+  "name": "Henri Matisse",
+  "qid": "Q5589",
+  "years": "1869–1954"
+ },
+ "henrike naumann": null,
+ "hepworth": null,
+ "hew locke": null,
+ "hieronymus bosch": {
+  "country": "Northern Low Countries",
+  "movement": "Early Netherlandish painting",
+  "name": "Hieronymus Bosch",
+  "qid": "Q130531",
+  "years": "1450–1516"
+ },
+ "hilma af klint": {
+  "country": "Sweden",
+  "movement": "abstract art",
+  "name": "Hilma af Klint",
+  "qid": "Q436267",
+  "years": "1862–1944"
+ },
+ "himali singh soin": null,
+ "horace ove": null,
+ "hugo ball": null,
+ "hugo helbing": null,
+ "humphrey jennings": null,
+ "hurvin anderson": null,
+ "ilana lewitan": null,
+ "ileana cotrubas": null,
+ "inci eviner": null,
+ "ingmar bergman": null,
+ "irena bradley": null,
+ "iris nitzl": null,
+ "isaac julien": null,
+ "isaac oliver": {
+  "country": "France",
+  "movement": "",
+  "name": "Isaac Oliver",
+  "qid": "Q1049934",
+  "years": "1556–1617"
+ },
+ "isabella rosner": null,
+ "isabelle adjani": null,
+ "ismail gulgee": null,
+ "ivo van hove": null,
+ "jack jelfs": null,
+ "jack symonds": null,
+ "jackson mac low": null,
+ "jackson pollack": null,
+ "jackson pollock": {
+  "country": "United States",
+  "movement": "abstract expressionism",
+  "name": "Jackson Pollock",
+  "qid": "Q37571",
+  "years": "1912–1956"
+ },
+ "jacob epstein": {
+  "country": "United States",
+  "movement": "",
+  "name": "Jacob Epstein",
+  "qid": "Q354779",
+  "years": "1880–1959"
+ },
+ "jacques brel": null,
+ "jacques tati": null,
+ "jade halbert": null,
+ "jade montserrat": null,
+ "james franco": null,
+ "james mcneill whistler": {
+  "country": "United States",
+  "movement": "Symbolism",
+  "name": "James McNeill Whistler",
+  "qid": "Q203643",
+  "years": "1834–1903"
+ },
+ "james turrell": {
+  "country": "United States",
+  "movement": "Light and Space",
+  "name": "James Turrell",
+  "qid": "Q740966",
+  "years": "b. 1943"
+ },
+ "james whistler": {
+  "country": "United States",
+  "movement": "Symbolism",
+  "name": "James McNeill Whistler",
+  "qid": "Q203643",
+  "years": "1834–1903"
+ },
+ "jane dieulafoy": {
+  "country": "France",
+  "movement": "",
+  "name": "Jane Dieulafoy",
+  "qid": "Q460196",
+  "years": "1851–1916"
+ },
+ "jane morris": null,
+ "jasper goodall": null,
+ "jean cocteau": {
+  "country": "France",
+  "movement": "theatre of the absurd",
+  "name": "Jean Cocteau",
+  "qid": "Q83158",
+  "years": "1889–1963"
+ },
+ "jean dubuffet": {
+  "country": "France",
+  "movement": "art brut",
+  "name": "Jean Dubuffet",
+  "qid": "Q170076",
+  "years": "1901–1985"
+ },
+ "jean shrimpton": null,
+ "jean-michel basquiat": {
+  "country": "United States",
+  "movement": "neo-expressionism",
+  "name": "Jean-Michel Basquiat",
+  "qid": "Q155407",
+  "years": "1960–1988"
+ },
+ "jenn lee": null,
+ "jennifer walshe": null,
+ "jeremy millar": null,
+ "jeremy queyras": null,
+ "jeroen van eggermond": null,
+ "jesper kuipers": null,
+ "jim avignon": null,
+ "jim henson": null,
+ "jmw turner": {
+  "country": "Kingdom of Great Britain",
+  "movement": "Romanticism",
+  "name": "J. M. W. Turner",
+  "qid": "Q159758",
+  "years": "1775–1851"
+ },
+ "joachim trier": null,
+ "joan eardley": null,
+ "joan la barbara": null,
+ "joana vasconcelos": null,
+ "jody elff": null,
+ "joe swift": null,
+ "johann konig": null,
+ "johannes grutzke": null,
+ "john akomfrah": null,
+ "john bratby": null,
+ "john craxton": null,
+ "john ford": null,
+ "john keane": null,
+ "john latham": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "",
+  "name": "John Latham",
+  "qid": "Q334364",
+  "years": "1740–1837"
+ },
+ "john ruskin": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Pre-Raphaelite Brotherhood",
+  "name": "John Ruskin",
+  "qid": "Q179126",
+  "years": "1819–1900"
+ },
+ "john singer sargent": null,
+ "john tyndall": null,
+ "johny pitts": null,
+ "jon foreman": null,
+ "jonas kaufmann": null,
+ "josef selmair": null,
+ "josef von sternberg": null,
+ "joseph cornell": {
+  "country": "United States",
+  "movement": "",
+  "name": "Joseph Cornell",
+  "qid": "Q694774",
+  "years": "1903–1972"
+ },
+ "joseph crawhall": null,
+ "joseph mallord william turner": {
+  "country": "Kingdom of Great Britain",
+  "movement": "Romanticism",
+  "name": "J. M. W. Turner",
+  "qid": "Q159758",
+  "years": "1775–1851"
+ },
+ "josephine baker": null,
+ "judith marquez": null,
+ "julian schnabel": {
+  "country": "United States",
+  "movement": "neo-expressionism",
+  "name": "Julian Schnabel",
+  "qid": "Q345379",
+  "years": "b. 1951"
+ },
+ "juno calypso": null,
+ "kai syng tan": null,
+ "kandinsky": {
+  "country": "Russian Empire",
+  "movement": "Expressionism",
+  "name": "Wassily Kandinsky",
+  "qid": "Q61064",
+  "years": "1866–1944"
+ },
+ "karel reisz": null,
+ "kat menschik": null,
+ "katharina pethke": null,
+ "katie paterson": null,
+ "katsushika hokusai": {
+  "country": "Japan",
+  "movement": "Japonisme",
+  "name": "Katsushika Hokusai",
+  "qid": "Q5586",
+  "years": "1760–1849"
+ },
+ "kawanabe kyosai": null,
+ "kelly latimore": null,
+ "ken loach": null,
+ "kengo kuma": {
+  "country": "Japan",
+  "movement": "",
+  "name": "Kengo Kuma",
+  "qid": "Q725462",
+  "years": "b. 1954"
+ },
+ "kenro izue": null,
+ "kiefer": null,
+ "kieran stanley": null,
+ "kip williams": null,
+ "koloman wagner": null,
+ "krzysztof wodiczko": null,
+ "kubra khademi": null,
+ "kwaku bediako": null,
+ "kwan pun leung": null,
+ "lara dizeyee": null,
+ "laure prouvost": null,
+ "laurie anderson": null,
+ "lawrence abu hamdan": null,
+ "le corbusier": {
+  "country": "Switzerland",
+  "movement": "modern architecture",
+  "name": "Le Corbusier",
+  "qid": "Q4724",
+  "years": "1887–1965"
+ },
+ "lee miller": {
+  "country": "United States",
+  "movement": "surrealism",
+  "name": "Lee Miller",
+  "qid": "Q265131",
+  "years": "1907–1977"
+ },
+ "leonard bernstein": null,
+ "leonard maguire": null,
+ "leonardo da vinci": {
+  "country": "Republic of Florence",
+  "movement": "High Renaissance",
+  "name": "Leonardo da Vinci",
+  "qid": "Q762",
+  "years": "1452–1519"
+ },
+ "leonardo of pisa": null,
+ "leopoldo torre nilsson": null,
+ "lesia khomenko": null,
+ "lesser ury": null,
+ "lichtenstein": null,
+ "lindsay anderson": null,
+ "lindy lee": null,
+ "lionel bart": null,
+ "liss": null,
+ "lois hechenblaikner": null,
+ "lord norman foster": null,
+ "lorenza mazzetti": null,
+ "louis daguerre": {
+  "country": "France",
+  "movement": "",
+  "name": "Louis Daguerre",
+  "qid": "Q131405",
+  "years": "1787–1851"
+ },
+ "louis wain": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Louis Wain",
+  "qid": "Q714709",
+  "years": "1860–1939"
+ },
+ "louise bourgeois": {
+  "country": "France",
+  "movement": "abstract expressionism",
+  "name": "Louise Bourgeois",
+  "qid": "Q159409",
+  "years": "1911–2010"
+ },
+ "lubaima himid": null,
+ "lubaina himid": null,
+ "lucy mckenzie": null,
+ "lucy sparrow": null,
+ "lucy wood": null,
+ "luke jerram": null,
+ "machiko weston": null,
+ "maggi hambling": null,
+ "malcolm mclaren": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Malcolm McLaren",
+  "qid": "Q325377",
+  "years": "1946–2010"
+ },
+ "manal aldowayan": null,
+ "marc haselbach": null,
+ "marcel duchamp": {
+  "country": "France",
+  "movement": "Dada",
+  "name": "Marcel Duchamp",
+  "qid": "Q5912",
+  "years": "1887–1968"
+ },
+ "marcin dudek": null,
+ "margot fonteyn": null,
+ "maria djurkovic": null,
+ "maria grachvogel": null,
+ "maria sibylla merian": {
+  "country": "Dutch Republic",
+  "movement": "",
+  "name": "Maria Sibylla Merian",
+  "qid": "Q62530",
+  "years": "1647–1717"
+ },
+ "mariam issoufou": null,
+ "marina abramovic": {
+  "country": "Federal People's Republic of Yugoslavia",
+  "movement": "conceptual art",
+  "name": "Marina Abramović",
+  "qid": "Q47496",
+  "years": "b. 1946"
+ },
+ "marina tabassum": null,
+ "mark dion": null,
+ "mark ravenhill": null,
+ "marlene dietrich": null,
+ "martin creed": null,
+ "martin jennings": null,
+ "martin o'brien": null,
+ "martin parr": {
+  "country": "United Kingdom",
+  "movement": "photograph",
+  "name": "Martin Parr",
+  "qid": "Q962442",
+  "years": "1952–2025"
+ },
+ "marvin gaye chetwynd": null,
+ "marwa al-sabouni": null,
+ "maryam mirzakhani": null,
+ "mat collishaw": null,
+ "matisse": {
+  "country": "France",
+  "movement": "Impressionism",
+  "name": "Henri Matisse",
+  "qid": "Q5589",
+  "years": "1869–1954"
+ },
+ "matt collings": null,
+ "matthew winterbottom": null,
+ "matthew xia": null,
+ "maurits cornelis escher": null,
+ "małgorzata mirga-tas": null,
+ "mc escher": null,
+ "melanie manchot": null,
+ "menander": null,
+ "mia lehrer": null,
+ "michael grigsby": null,
+ "michael hopkins": null,
+ "michael powell": null,
+ "michael rakowitz": null,
+ "michael triegel": null,
+ "michael visocchi": null,
+ "michael volle": null,
+ "michelangelo": {
+  "country": "Republic of Florence",
+  "movement": "High Renaissance",
+  "name": "Michelangelo",
+  "qid": "Q5592",
+  "years": "1475–1564"
+ },
+ "michelangelo caravaggio": null,
+ "miguel chevalier": null,
+ "mika obanda": null,
+ "mikhail tsvet": null,
+ "mohammad barrangi": null,
+ "moore": {
+  "country": "Habsburg Netherlands",
+  "movement": "High Renaissance",
+  "name": "Antonis Mor",
+  "qid": "Q176694",
+  "years": "1519–1575"
+ },
+ "moritz gotze": null,
+ "mozart": null,
+ "mrinalini mukherjee": null,
+ "mykola lukin": null,
+ "naji al-ali": {
+  "country": "Palestine",
+  "movement": "",
+  "name": "Naji al-Ali",
+  "qid": "Q3335321",
+  "years": "1937–1987"
+ },
+ "nam june paik": {
+  "country": "United States",
+  "movement": "Fluxus",
+  "name": "Nam June Paik",
+  "qid": "Q158056",
+  "years": "1932–2006"
+ },
+ "nastio mosquito": null,
+ "nazanin moradi": null,
+ "neil libbert": null,
+ "nicephore niepce": null,
+ "nicholas grimshaw": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Nicholas Grimshaw",
+  "qid": "Q1348044",
+  "years": "1939–2025"
+ },
+ "nicholas hilliard": {
+  "country": "Kingdom of England",
+  "movement": "",
+  "name": "Nicholas Hilliard",
+  "qid": "Q318114",
+  "years": "1547–1619"
+ },
+ "nicholas penny": null,
+ "nikolaus pevsner": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Nikolaus Pevsner",
+  "qid": "Q61682",
+  "years": "1902–1983"
+ },
+ "norman foster": {
+  "country": "United Kingdom",
+  "movement": "high-tech architecture",
+  "name": "Norman Foster",
+  "qid": "Q104898",
+  "years": "b. 1935"
+ },
+ "okwui enwezor": null,
+ "olafur eliasson": {
+  "country": "Kingdom of Denmark",
+  "movement": "contemporary art",
+  "name": "Ólafur Elíasson",
+  "qid": "Q365691",
+  "years": "b. 1967"
+ },
+ "olga meerson": null,
+ "orson welles": null,
+ "oscar niemeyer": {
+  "country": "Brazil",
+  "movement": "",
+  "name": "Oscar Niemeyer",
+  "qid": "Q134165",
+  "years": "1907–2012"
+ },
+ "oscar wilde": null,
+ "ottmar horl": null,
+ "otto preminger": null,
+ "pablo picasso": {
+  "country": "Spain",
+  "movement": "cubism",
+  "name": "Pablo Picasso",
+  "qid": "Q5593",
+  "years": "1881–1973"
+ },
+ "patrick eley": null,
+ "patty hopkins": null,
+ "paul dirac": null,
+ "paul nash": {
+  "country": "United Kingdom",
+  "movement": "surrealism",
+  "name": "Paul Nash",
+  "qid": "Q727643",
+  "years": "1889–1946"
+ },
+ "pauline boty": null,
+ "penny woolcock": null,
+ "peter beatty": null,
+ "peter brathwaite": null,
+ "peter doig": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Peter Doig",
+  "qid": "Q1281272",
+  "years": "b. 1959"
+ },
+ "peter firmin": null,
+ "peter greenaway": {
+  "country": "United Kingdom",
+  "movement": "",
+  "name": "Peter Greenaway",
+  "qid": "Q55282",
+  "years": "b. 1942"
+ },
+ "peter paul rubens": {
+  "country": "Spanish Netherlands",
+  "movement": "Flemish Baroque painting",
+  "name": "Peter Paul Rubens",
+  "qid": "Q5599",
+  "years": "1577–1640"
+ },
+ "philip hoare": null,
+ "picasso": null,
+ "pier paolo pasolini": null,
+ "pierre bonnard": {
+  "country": "France",
+  "movement": "Les Nabis",
+  "name": "Pierre Bonnard",
+  "qid": "Q26408",
+  "years": "1867–1947"
+ },
+ "piet mondrian": {
+  "country": "Kingdom of the Netherlands",
+  "movement": "Post-impressionism",
+  "name": "Piet Mondrian",
+  "qid": "Q151803",
+  "years": "1872–1944"
+ },
+ "pieter bruegel the elder": {
+  "country": "Duchy of Brabant",
+  "movement": "Dutch and Flemish Renaissance painting",
+  "name": "Pieter Bruegel the Elder",
+  "qid": "Q43270",
+  "years": "1525–1569"
+ },
+ "pinar yolacan": null,
+ "pipilotti rist": {
+  "country": "Switzerland",
+  "movement": "feminism",
+  "name": "Pipilotti Rist",
+  "qid": "Q116054",
+  "years": "b. 1962"
+ },
+ "polke": null,
+ "popova": null,
+ "posy simmonds": null,
+ "pure evil": null,
+ "rachel whiteread": {
+  "country": "United Kingdom",
+  "movement": "contemporary art",
+  "name": "Rachel Whiteread",
+  "qid": "Q454041",
+  "years": "b. 1963"
+ },
+ "raffael": null,
+ "raphael": {
+  "country": "Holy Roman Empire",
+  "movement": "Italian Renaissance",
+  "name": "Raphael",
+  "qid": "Q5597",
+  "years": "1483–1520"
+ },
+ "ravilious": null,
+ "refik anadol": null,
+ "rembrandt": {
+  "country": "Dutch Republic",
+  "movement": "Dutch Golden Age painting",
+  "name": "Rembrandt",
+  "qid": "Q5598",
+  "years": "1606–1669"
+ },
+ "renoir": {
+  "country": "France",
+  "movement": "Impressionism",
+  "name": "Pierre-Auguste Renoir",
+  "qid": "Q39931",
+  "years": "1841–1919"
+ },
+ "renzo piano": {
+  "country": "Italy",
+  "movement": "",
+  "name": "Renzo Piano",
+  "qid": "Q190148",
+  "years": "b. 1937"
+ },
+ "rianna norbert-david": null,
+ "richard mosse": null,
+ "richard redgrave": null,
+ "richard rogers": {
+  "country": "United Kingdom",
+  "movement": "modern architecture",
+  "name": "Richard Rogers",
+  "qid": "Q237412",
+  "years": "1933–2021"
+ },
+ "robert altman": null,
+ "robert janitz": null,
+ "robert lepage": null,
+ "robert mapplethorpe": {
+  "country": "United States",
+  "movement": "",
+  "name": "Robert Mapplethorpe",
+  "qid": "Q312786",
+  "years": "1946–1989"
+ },
+ "robert paul": null,
+ "robyn weintraub": null,
+ "rodney graham": null,
+ "roger hiorns": null,
+ "roger smith": null,
+ "romy schneider": null,
+ "roosegaarde": null,
+ "rosa menkman": null,
+ "rotimi fani-kayode": null,
+ "rubens": null,
+ "rudolf klaffenbock": null,
+ "rudy loewe": null,
+ "ruth sutoye": null,
+ "ryunosuke akutagawa": null,
+ "sabine oelze": null,
+ "sabine straub": null,
+ "sally beamish": null,
+ "salvador": null,
+ "salvador dali": {
+  "country": "Spain",
+  "movement": "surrealism",
+  "name": "Salvador Dalí",
+  "qid": "Q5577",
+  "years": "1904–1989"
+ },
+ "samuel palmer": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Romanticism",
+  "name": "Samuel Palmer",
+  "qid": "Q982251",
+  "years": "1805–1881"
+ },
+ "sarah flower adams": null,
+ "satyajit ray": {
+  "country": "British Raj",
+  "movement": "",
+  "name": "Satyajit Ray",
+  "qid": "Q8873",
+  "years": "1921–1992"
+ },
+ "sean scully": null,
+ "semjon skrepezki": null,
+ "shezad dawood": null,
+ "shirin bruckner": null,
+ "sidney nolan": {
+  "country": "Australia",
+  "movement": "Angry Penguins",
+  "name": "Sidney Nolan",
+  "qid": "Q381031",
+  "years": "1917–1992"
+ },
+ "simeon barclay": null,
+ "sir arthur evans": null,
+ "sir john soane": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Classicism",
+  "name": "John Soane",
+  "qid": "Q549786",
+  "years": "1753–1837"
+ },
+ "sir john vanbrugh": {
+  "country": "Kingdom of Great Britain",
+  "movement": "English Baroque",
+  "name": "John Vanbrugh",
+  "qid": "Q333398",
+  "years": "1664–1726"
+ },
+ "sir joshua rey": null,
+ "sirkka liisa konttinen": null,
+ "slavko oblak": null,
+ "sofie boons": null,
+ "sonia boyce": null,
+ "sophie marcea": null,
+ "spike lee": null,
+ "stan laurel": null,
+ "stanley kubrick": null,
+ "stefan kastner": null,
+ "stephen jones": null,
+ "steve reich": null,
+ "sunil gupta": null,
+ "suzie davies": null,
+ "tacita dean": null,
+ "tai shani": null,
+ "tammy kane": null,
+ "tania kovats": null,
+ "tarsila do": null,
+ "tarsila do amaral": {
+  "country": "Brazil",
+  "movement": "",
+  "name": "Tarsila do Amaral",
+  "qid": "Q466627",
+  "years": "1886–1973"
+ },
+ "taryn simon": null,
+ "tatiana frolova": null,
+ "terry farrell": null,
+ "thomas faed": null,
+ "thomas wedgwood": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "",
+  "name": "Thomas Wedgwood",
+  "qid": "Q933545",
+  "years": "1771–1805"
+ },
+ "timm ulrichs": null,
+ "tina barney": null,
+ "tom bailey": null,
+ "tom phillips": null,
+ "tomas saraceno": null,
+ "tony richardson": null,
+ "trisha kanellopoulos": null,
+ "tuan andrew nguyen": null,
+ "turner": null,
+ "ulli lust": null,
+ "velazquez": null,
+ "victoria beckham": null,
+ "vik muniz": null,
+ "viktor andreyev": null,
+ "vincent van gogh": {
+  "country": "Kingdom of the Netherlands",
+  "movement": "Post-impressionism",
+  "name": "Vincent van Gogh",
+  "qid": "Q5582",
+  "years": "1853–1890"
+ },
+ "violeta parra": {
+  "country": "Chile",
+  "movement": "",
+  "name": "Violeta Parra",
+  "qid": "Q230499",
+  "years": "1917–1967"
+ },
+ "virginia woolf": null,
+ "vitruvius": {
+  "country": "Ancient Rome",
+  "movement": "",
+  "name": "Vitruvius",
+  "qid": "Q47163",
+  "years": "80–15"
+ },
+ "vivienne koorland": null,
+ "vivienne westwood": {
+  "country": "United Kingdom",
+  "movement": "punk subculture",
+  "name": "Vivienne Westwood",
+  "qid": "Q158067",
+  "years": "1941–2022"
+ },
+ "walter benjamin": null,
+ "walter scott": null,
+ "wangari mathenge": null,
+ "warhol": null,
+ "wendy sharpe": null,
+ "whistler": null,
+ "wilhelm koch": null,
+ "willard wigan": null,
+ "william fox": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "",
+  "name": "William Fox",
+  "qid": "Q1356502",
+  "years": "1812–1893"
+ },
+ "william henry fox talbot": {
+  "country": "Kingdom of Great Britain",
+  "movement": "",
+  "name": "William Henry Fox Talbot",
+  "qid": "Q299565",
+  "years": "1800–1877"
+ },
+ "william kentridge": {
+  "country": "South Africa",
+  "movement": "",
+  "name": "William Kentridge",
+  "qid": "Q666092",
+  "years": "b. 1955"
+ },
+ "william morris": {
+  "country": "United Kingdom of Great Britain and Ireland",
+  "movement": "Arts and Crafts movement",
+  "name": "William Morris",
+  "qid": "Q182589",
+  "years": "1834–1896"
+ },
+ "wise two": null,
+ "wolfgang suschitzky": null,
+ "wolfgang tilmans": null,
+ "wright of derby": {
+  "country": "Kingdom of Great Britain",
+  "movement": "",
+  "name": "Joseph Wright of Derby",
+  "qid": "Q214062",
+  "years": "1734–1797"
+ },
+ "yasujiro ozu": null,
+ "yayoi kusama": {
+  "country": "Japan",
+  "movement": "abstract art",
+  "name": "Yayoi Kusama",
+  "qid": "Q231121",
+  "years": "1929–2026"
+ },
+ "yoko nishina": null,
+ "zack denfeld": null,
+ "zoe barrett": null,
+ "zoran music": null
+}
