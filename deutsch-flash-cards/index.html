@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
-<title>Deutsch Flashcards: German B1 + Leben in Deutschland</title>
+<title>Deutsch Flashcards: German B1 (telc) + Leben in Deutschland</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="claude:search" content="German flashcards nouns verbs B1 Leben in Deutschland LiD art culture strong verbs separable reflexive dative adjectives adverbs">
+<meta name="claude:search" content="German flashcards nouns verbs B1 Leben in Deutschland LiD art culture strong verbs separable reflexive dative adjectives adverbs telc B1 exam practice Sprachbausteine Schreiben Sprechen grammar B1 Grammatik passive Konjunktiv cases prepositions subordinate clauses">
 <style>
 :root{
   --bg:#faf8f4; --surface:#ffffff; --ink:#1c1b19; --muted:#74706a; --line:#e2ded6; --rule:#1c1b19;
@@ -72,6 +72,10 @@ select:focus,input:focus{outline:none;border-bottom-color:var(--accent)}
 .ex{border-top:1px solid var(--line);padding:10px 0 0;width:100%;text-align:left;margin-top:6px}
 .ex .de{font-family:var(--serif);font-size:1.15rem}
 .ex .eng{color:var(--muted);font-size:.88rem}
+.rule{font-size:.95rem;text-align:left;width:100%;white-space:pre-line}
+.prompt{font-size:1.1rem;text-align:left;width:100%;white-space:pre-line}
+.label{color:var(--muted);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
+.ex .de{white-space:pre-line}
 .note{font-size:.84rem;color:var(--muted);text-align:left;width:100%}
 .badges{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:6px}
 .badge{color:var(--muted);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);padding:1px 8px}
@@ -115,9 +119,9 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <body>
 <main>
   <div class="top"><img class="mark" src="logo.png" alt="" width="26" height="26"><span class="site">Deutsch Flashcards</span></div>
-  <p class="crumb">Library · I. Verben &amp; Nomen</p>
+  <p class="crumb">Library · I. Verben, Nomen &amp; Grammatik</p>
   <h1>Words to be <em>read</em> and remembered.</h1>
-  <p class="sub">Flashcards for the B1 exam and Leben in Deutschland, with a little culture and art on the side.</p>
+  <p class="sub">Flashcards for the telc B1 exam and Leben in Deutschland: vocabulary, B1 grammar, exam practice, and a little culture and art on the side.</p>
 
   <input class="search" type="search" id="fSearch" placeholder="Search all words (German or English)" aria-label="Search all categories">
 
@@ -126,6 +130,8 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     <button class="tab" role="tab" id="tabN" aria-selected="false">Nouns</button>
     <button class="tab" role="tab" id="tabJ" aria-selected="false">Adjectives</button>
     <button class="tab" role="tab" id="tabR" aria-selected="false">Adverbs</button>
+    <button class="tab" role="tab" id="tabG" aria-selected="false">Grammar</button>
+    <button class="tab" role="tab" id="tabE" aria-selected="false">telc B1 Exam</button>
   </div>
 
   <details class="panel" id="panel">
@@ -253,12 +259,17 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <script src="adverbs/b1x-degree.js"></script>
 <script src="adverbs/b1x-place.js"></script>
 <script src="adverbs/b1x-time.js"></script>
+<script src="grammar/b1-verbs.js"></script>
+<script src="grammar/b1-cases.js"></script>
+<script src="grammar/b1-sentences.js"></script>
+<script src="exam/telc-b1-reading.js"></script>
+<script src="exam/telc-b1-productive.js"></script>
 <script>
 (function(){
   var D = window.D || {n:[],v:[]};
-  D.adj = D.adj || []; D.adv = D.adv || [];
-  var MODES = {v:"v", n:"n", j:"adj", r:"adv"};
-  var TABS = {v:"tabV", n:"tabN", j:"tabJ", r:"tabR"};
+  D.adj = D.adj || []; D.adv = D.adv || []; D.g = D.g || []; D.e = D.e || [];
+  var MODES = {v:"v", n:"n", j:"adj", r:"adv", g:"g", e:"e"};
+  var TABS = {v:"tabV", n:"tabN", j:"tabJ", r:"tabR", g:"tabG", e:"tabE"};
   var CTX = {A:"Alltag", L:"LiD", K:"Kunst & Kultur"};
   var mode = "v", idx = 0, flipped = false, list = [], shuffled = false;
   var progress = {};
@@ -268,14 +279,14 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   function $(id){ return document.getElementById(id); }
   function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
 
-  var TYPE = {v:"Verb", n:"Noun", j:"Adjective", r:"Adverb"};
+  var TYPE = {v:"Verb", n:"Noun", j:"Adjective", r:"Adverb", g:"Grammar", e:"Exam"};
   var cardMode = new WeakMap();
   Object.keys(MODES).forEach(function(m){ D[MODES[m]].forEach(function(c){ cardMode.set(c, m); }); });
   function modeOf(c){ return cardMode.get(c) || mode; }
   function searching(){ return $("fSearch").value.trim() !== ""; }
   function key(c){ var m=modeOf(c); return m==="n" ? "n:"+c[0]+" "+c[1] : m+":"+c[0]; }
   function groupOf(c){ return modeOf(c)==="n" ? c[8] : c[2]; }
-  function ctxOf(c){ var m=modeOf(c); return m==="n" ? c[6] : m==="r" ? c[5] : c[8]; }
+  function ctxOf(c){ var m=modeOf(c); return m==="n" ? c[6] : m==="r" ? c[5] : (m==="g" || m==="e") ? c[7] : c[8]; }
 
   function fillGroups(){
     var sel=$("fGroup"); sel.innerHTML="";
@@ -297,7 +308,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   }
   function build(keepOrder, focusKey){
     var g=$("fGroup").value, cx=$("fCtx").value, st=$("fStatus").value, q=$("fSearch").value.trim().toLowerCase();
-    var pool = q ? [].concat(D.v, D.n, D.adj, D.adv) : D[MODES[mode]];
+    var pool = q ? [].concat(D.v, D.n, D.adj, D.adv, D.g, D.e) : D[MODES[mode]];
     var base = pool.filter(function(c){
       if(g && !q && groupOf(c)!==g) return false;
       if(cx && ctxOf(c)!==cx) return false;
@@ -391,6 +402,40 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     return b;
   }
 
+  function backGrammar(c, dir){
+    var b=el("div","back");
+    b.appendChild(el("div",dir==="de"?"en":"big", dir==="de"?c[1]:c[0]));
+    b.appendChild(el("div","rule",c[3]));
+    var dl=el("dl","forms");
+    c[4].forEach(function(p){ dl.appendChild(el("dt",null,p[0])); dl.appendChild(el("dd",null,p[1]||"—")); });
+    b.appendChild(dl);
+    var ex=el("div","ex"); ex.appendChild(el("div","de",c[5])); ex.appendChild(el("div","eng",c[6])); b.appendChild(ex);
+    if(c[8]) b.appendChild(el("div","note","Note: "+c[8]));
+    var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[7]+" · "+CTX[c[7]])); b.appendChild(bd);
+    return b;
+  }
+
+  function frontExam(c){
+    var f=el("div","front");
+    f.appendChild(el("div","label",c[0]));
+    f.appendChild(el("div","prompt",c[1]));
+    f.appendChild(el("div","hint","Tap to flip"));
+    return f;
+  }
+  function backExam(c){
+    var b=el("div","back");
+    b.appendChild(el("div",c[3].length<48?"en":"rule",c[3]));
+    if(c[4] && c[4].length){
+      var dl=el("dl","forms");
+      c[4].forEach(function(p){ dl.appendChild(el("dt",null,p[0])); dl.appendChild(el("dd",null,p[1]||"—")); });
+      b.appendChild(dl);
+    }
+    if(c[5]){ var ex=el("div","ex"); ex.appendChild(el("div","de",c[5])); if(c[6]) ex.appendChild(el("div","eng",c[6])); b.appendChild(ex); }
+    if(c[8]) b.appendChild(el("div","note","Note: "+c[8]));
+    var bd=el("div","badges"); bd.appendChild(el("span","badge",c[2])); bd.appendChild(el("span","badge",c[7]+" · "+CTX[c[7]])); b.appendChild(bd);
+    return b;
+  }
+
   function render(){
     var stage=$("stage"); stage.innerHTML="";
     var known=0; list.forEach(function(c){ if(progress[key(c)]==="know") known++; });
@@ -408,6 +453,8 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     if(cm==="n"){ card.appendChild(frontNoun(c,dir)); card.appendChild(backNoun(c,dir)); }
     else if(cm==="j"){ card.appendChild(frontWord(c,dir)); card.appendChild(backAdj(c,dir)); }
     else if(cm==="r"){ card.appendChild(frontWord(c,dir)); card.appendChild(backAdv(c,dir)); }
+    else if(cm==="g"){ card.appendChild(frontWord(c,dir)); card.appendChild(backGrammar(c,dir)); }
+    else if(cm==="e"){ card.appendChild(frontExam(c)); card.appendChild(backExam(c)); }
     else { card.appendChild(frontVerb(c,dir)); card.appendChild(backVerb(c,dir)); }
     if(searching()){ var h=card.querySelector(".hint"); if(h) h.textContent=TYPE[cm]+" · Tap to flip"; }
     var s=progress[key(c)];
@@ -433,6 +480,8 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   $("tabV").onclick=function(){ setMode("v"); };
   $("tabJ").onclick=function(){ setMode("j"); };
   $("tabR").onclick=function(){ setMode("r"); };
+  $("tabG").onclick=function(){ setMode("g"); };
+  $("tabE").onclick=function(){ setMode("e"); };
   ["fGroup","fCtx","fStatus","fDir"].forEach(function(id){ $(id).onchange=function(){ build(true); }; });
   $("fSearch").oninput=function(){ build(true); };
   $("bKnow").onclick=function(){ mark("know"); };
