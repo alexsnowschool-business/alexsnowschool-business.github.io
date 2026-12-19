@@ -101,6 +101,12 @@ main {
     padding: 56px 32px 96px;
 }
 
+.filters-panel[hidden],
+.filters-panel__group[hidden],
+.active-filters[hidden] {
+    display: none;
+}
+
 .view[hidden] {
     display: none;
 }
@@ -248,6 +254,72 @@ main {
     border-color: var(--gold);
     color: var(--slate);
     background: rgba(201, 168, 76, 0.1);
+}
+
+/* ── FILTERS PANEL ── */
+.toolbar__toggle {
+    padding: 10px 16px;
+}
+
+.filters-panel {
+    display: grid;
+    gap: 18px;
+    padding: 20px 22px;
+    margin: -16px 0 20px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.filters-panel__group {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.filters-panel__label {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: -16px 0 24px;
+}
+
+.active-filters__chip {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    background: rgba(201, 168, 76, 0.1);
+    border: 1px solid var(--gold);
+    color: var(--slate);
+    cursor: pointer;
+}
+
+.active-filters__clear {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: none;
+    border: none;
+    color: var(--muted);
+    cursor: pointer;
+    text-decoration: underline;
+    margin-left: auto;
+}
+
+.active-filters__clear:hover,
+.active-filters__chip:hover {
+    color: var(--gold);
 }
 
 /* ── EPISODE LIST ── */
@@ -674,6 +746,11 @@ main {
     .toolbar {
         flex-direction: column;
         align-items: stretch;
+    }
+
+    .filters-panel__group {
+        grid-template-columns: 1fr;
+        gap: 8px;
     }
 
     .episode-card {

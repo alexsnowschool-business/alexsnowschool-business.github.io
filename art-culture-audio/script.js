@@ -151,7 +151,11 @@ const statsEl = document.getElementById('stats');
 const searchEl = document.getElementById('search');
 const statusFiltersEl = document.getElementById('statusFilters');
 const transcriptFiltersEl = document.getElementById('transcriptFilters');
-const topicFiltersEl = document.getElementById('topicFilters');
+const topicFilterEl = document.getElementById('topicFilter');
+const filtersToggleEl = document.getElementById('filtersToggle');
+const filtersPanelEl = document.getElementById('filtersPanel');
+const movementGroupEl = document.getElementById('movementGroup');
+const activeFiltersEl = document.getElementById('activeFilters');
 const programFilterEl = document.getElementById('programFilter');
 const paginationEl = document.getElementById('pagination');
 const backLink = document.getElementById('backToLibrary');
@@ -169,23 +173,16 @@ function renderTopicFilters() {
     if (activeTopicFilter !== 'all' && !counts[activeTopicFilter]) counts[activeTopicFilter] = 0;
     const topics = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
 
-    topicFiltersEl.innerHTML = '';
-
-    const allBtn = document.createElement('button');
-    allBtn.type = 'button';
-    allBtn.className = `pill ${activeTopicFilter === 'all' ? 'pill--active' : ''}`;
-    allBtn.dataset.topic = 'all';
-    allBtn.textContent = `All Topics (${matching.length})`;
-    topicFiltersEl.appendChild(allBtn);
-
-    topics.forEach((topic) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `pill ${activeTopicFilter === topic ? 'pill--active' : ''}`;
-        btn.dataset.topic = topic;
-        btn.textContent = `${topic} (${counts[topic]})`;
-        topicFiltersEl.appendChild(btn);
-    });
+    topicFilterEl.innerHTML = '';
+    [['all', `All Topics (${matching.length})`]]
+        .concat(topics.map((topic) => [topic, `${topic} (${counts[topic]})`]))
+        .forEach(([value, text]) => {
+            const option = document.createElement('option');
+            option.value = value;
+            option.textContent = text;
+            option.selected = value === activeTopicFilter;
+            topicFilterEl.appendChild(option);
+        });
 }
 
 function makePill(label, dataAttr, value, active) {
@@ -210,7 +207,7 @@ function renderGermanFilters() {
         makePill(`German-Born Artists (${germanCount})`, 'german', 'toggle', activeGermanFilter)
     );
 
-    movementFiltersEl.hidden = !activeGermanFilter;
+    movementGroupEl.hidden = !activeGermanFilter;
     movementFiltersEl.innerHTML = '';
     if (!activeGermanFilter) return;
 
@@ -226,6 +223,75 @@ function renderGermanFilters() {
     order.filter(m => counts[m]).forEach(m => {
         movementFiltersEl.appendChild(makePill(`${m} (${counts[m]})`, 'movement', m, activeMovement === m));
     });
+}
+
+const TRANSCRIPT_FILTER_LABEL = { yes: 'Transcribed', no: 'Not yet transcribed' };
+
+// Chips (and the Filters button's count) cover the filters that live in the
+// panel plus Topic; Programme and search are always visible in the bar itself.
+function activeFilterChips() {
+    const chips = [];
+    if (activeTopicFilter !== 'all') {
+        chips.push({ label: `Topic: ${activeTopicFilter}`, clear: () => { activeTopicFilter = 'all'; } });
+    }
+    if (activeStatusFilter !== 'all') {
+        chips.push({
+            label: `Status: ${STATUS_LABEL[activeStatusFilter]}`,
+            clear: () => { activeStatusFilter = 'all'; activatePill(statusFiltersEl, 'status', 'all'); },
+        });
+    }
+    if (activeTranscriptFilter !== 'all') {
+        chips.push({
+            label: `Transcript: ${TRANSCRIPT_FILTER_LABEL[activeTranscriptFilter]}`,
+            clear: () => { activeTranscriptFilter = 'all'; activatePill(transcriptFiltersEl, 'transcript', 'all'); },
+        });
+    }
+    if (activeGermanFilter) {
+        chips.push({ label: 'German-born artists', clear: () => { activeGermanFilter = false; activeMovement = 'all'; } });
+        if (activeMovement !== 'all') {
+            chips.push({ label: `Movement: ${activeMovement}`, clear: () => { activeMovement = 'all'; } });
+        }
+    }
+    return chips;
+}
+
+function renderActiveFilters() {
+    const chips = activeFilterChips();
+    activeFiltersEl.hidden = chips.length === 0;
+    activeFiltersEl.innerHTML = '';
+
+    chips.forEach((chip) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'active-filters__chip';
+        btn.textContent = `${chip.label} ×`;
+        btn.setAttribute('aria-label', `Remove filter ${chip.label}`);
+        btn.addEventListener('click', () => {
+            chip.clear();
+            currentPage = 1;
+            renderStats();
+            renderList();
+        });
+        activeFiltersEl.appendChild(btn);
+    });
+
+    if (chips.length > 1) {
+        const clearAll = document.createElement('button');
+        clearAll.type = 'button';
+        clearAll.className = 'active-filters__clear';
+        clearAll.textContent = 'Clear all';
+        clearAll.addEventListener('click', () => {
+            chips.forEach(chip => chip.clear());
+            currentPage = 1;
+            renderStats();
+            renderList();
+        });
+        activeFiltersEl.appendChild(clearAll);
+    }
+
+    // Count only what is tucked away in the panel (Topic is already visible in the bar).
+    const hidden = chips.filter(chip => !chip.label.startsWith('Topic:')).length;
+    filtersToggleEl.textContent = hidden ? `Filters · ${hidden}` : 'Filters';
 }
 
 function renderProgramFilter() {
@@ -296,6 +362,7 @@ function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false } = {}) 
 function renderList() {
     renderTopicFilters();
     renderGermanFilters();
+    renderActiveFilters();
     const list = filteredEpisodes();
     const pageCount = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
     currentPage = Math.min(Math.max(1, currentPage), pageCount);
@@ -682,14 +749,15 @@ transcriptFiltersEl.addEventListener('click', (e) => {
     renderList();
 });
 
-topicFiltersEl.addEventListener('click', (e) => {
-    const btn = e.target.closest('.pill');
-    if (!btn) return;
-    activeTopicFilter = btn.dataset.topic;
-    [...topicFiltersEl.children].forEach(c => c.classList.remove('pill--active'));
-    btn.classList.add('pill--active');
+topicFilterEl.addEventListener('change', (e) => {
+    activeTopicFilter = e.target.value;
     currentPage = 1;
     renderList();
+});
+
+filtersToggleEl.addEventListener('click', () => {
+    filtersPanelEl.hidden = !filtersPanelEl.hidden;
+    filtersToggleEl.setAttribute('aria-expanded', String(!filtersPanelEl.hidden));
 });
 
 germanFiltersEl.addEventListener('click', (e) => {

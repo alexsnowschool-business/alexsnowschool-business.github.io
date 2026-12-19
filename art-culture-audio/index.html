@@ -42,25 +42,40 @@
 
             <div class="toolbar">
                 <input type="search" id="search" class="toolbar__search" placeholder="Search by title…" />
-                <select id="programFilter" class="toolbar__select" aria-label="Filter by BBC programme"></select>
-                <div class="toolbar__filters" id="statusFilters">
-                    <button type="button" class="pill pill--active" data-status="all">All</button>
-                    <button type="button" class="pill" data-status="not_started">Unheard</button>
-                    <button type="button" class="pill" data-status="in_progress">In Progress</button>
-                    <button type="button" class="pill" data-status="completed">Completed</button>
+                <select id="programFilter" class="toolbar__select" aria-label="Filter by programme"></select>
+                <select id="topicFilter" class="toolbar__select" aria-label="Filter by topic"></select>
+                <button type="button" id="filtersToggle" class="pill toolbar__toggle" aria-expanded="false" aria-controls="filtersPanel">Filters</button>
+            </div>
+
+            <div class="filters-panel" id="filtersPanel" hidden>
+                <div class="filters-panel__group">
+                    <span class="filters-panel__label">Status</span>
+                    <div class="toolbar__filters" id="statusFilters">
+                        <button type="button" class="pill pill--active" data-status="all">All</button>
+                        <button type="button" class="pill" data-status="not_started">Unheard</button>
+                        <button type="button" class="pill" data-status="in_progress">In Progress</button>
+                        <button type="button" class="pill" data-status="completed">Completed</button>
+                    </div>
+                </div>
+                <div class="filters-panel__group">
+                    <span class="filters-panel__label">Transcript</span>
+                    <div class="toolbar__filters" id="transcriptFilters">
+                        <button type="button" class="pill pill--active" data-transcript="all">All</button>
+                        <button type="button" class="pill" data-transcript="yes">Transcribed</button>
+                        <button type="button" class="pill" data-transcript="no">Not Yet</button>
+                    </div>
+                </div>
+                <div class="filters-panel__group">
+                    <span class="filters-panel__label">German Art</span>
+                    <div class="toolbar__filters" id="germanFilters"></div>
+                </div>
+                <div class="filters-panel__group" id="movementGroup" hidden>
+                    <span class="filters-panel__label">Movement</span>
+                    <div class="toolbar__filters" id="movementFilters"></div>
                 </div>
             </div>
 
-            <div class="toolbar__filters filter-row" id="transcriptFilters">
-                <button type="button" class="pill pill--active" data-transcript="all">All</button>
-                <button type="button" class="pill" data-transcript="yes">Transcribed</button>
-                <button type="button" class="pill" data-transcript="no">Not Yet</button>
-            </div>
-
-            <div class="toolbar__filters filter-row" id="topicFilters"></div>
-
-            <div class="toolbar__filters filter-row" id="germanFilters"></div>
-            <div class="toolbar__filters filter-row" id="movementFilters" hidden></div>
+            <div class="active-filters" id="activeFilters" hidden></div>
 
             <div class="episode-list" id="episodeList"></div>
             <p class="empty-state" id="emptyState" hidden>No episodes match your search.</p>

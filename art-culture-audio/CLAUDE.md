@@ -5,7 +5,9 @@ Audience: Researchers, students, and lifelong learners wanting to read along wit
 Brand tone: Editorial listening room — quiet, unhurried, text-forward
 
 ## Key sections
-- Library (`index.html#/`) — searchable list of episodes, filterable by listening status
+- Library (`index.html#/`) — searchable list of episodes. One filter bar (search, Programme, Topic, and a
+  "Filters · N" button opening a panel with Status, Transcript, German-born artists and Movement); filters that
+  are active show as removable chips below the bar, with "Clear all". Programme and search are not chips.
 - Episode detail (`index.html#/episode/<id>`) — audio player + full transcript, status tracked in `localStorage`
 - History (`index.html#/history`) — episodes with any progress, newest-activity first
 - Artists (`index.html#/artists`, `#/artists/<slug>`) — German-born / Germany-based artists grouped by movement
