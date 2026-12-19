@@ -29,6 +29,11 @@ class Config:
 
     # Whisper Settings (local transcription)
     WHISPER_MODEL_SIZE = os.getenv('WHISPER_MODEL_SIZE', 'base')  # tiny, base, small, medium, large
+    # Per-language override: German audio is transcribed with 'base' even when the
+    # default (e.g. 'tiny' in CI) is too small to be usable for German.
+    WHISPER_MODEL_SIZE_BY_LANGUAGE = {
+        'de': os.getenv('WHISPER_MODEL_SIZE_DE', 'base'),
+    }
 
     # Logging
     LOG_LEVEL = os.getenv('LOG_LEVEL', 'INFO')

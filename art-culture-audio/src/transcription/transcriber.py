@@ -32,17 +32,32 @@ class WhisperTranscriber:
         Args:
             model_size: Whisper model size (tiny, base, small, medium, large)
         """
+        # An explicitly requested size is always honoured; otherwise the size
+        # depends on the language being transcribed (see model_size_for).
+        self._size_is_explicit = model_size is not None
         self.model_size = model_size or Config.WHISPER_MODEL_SIZE
         self.model = None
+        self._models = {}  # model size -> loaded model, so each size loads once
         self.file_manager = FileManager()
         logger.info(f"Initialized WhisperTranscriber with model: {self.model_size}")
-    
-    def load_model(self):
-        """Load Whisper model (lazy loading)"""
-        if self.model is None:
-            logger.info(f"Loading Whisper model '{self.model_size}'... (this may take a moment)")
-            self.model = whisper.load_model(self.model_size)
+
+    def model_size_for(self, language: str) -> str:
+        """Whisper model size for a language: the per-language override from
+        Config.WHISPER_MODEL_SIZE_BY_LANGUAGE (German -> 'base') unless a size was
+        passed explicitly, else the default model size."""
+        if self._size_is_explicit:
+            return self.model_size
+        return Config.WHISPER_MODEL_SIZE_BY_LANGUAGE.get(language, self.model_size)
+
+    def load_model(self, model_size: str = None):
+        """Load a Whisper model (lazy, cached per size) and return it."""
+        size = model_size or self.model_size
+        if size not in self._models:
+            logger.info(f"Loading Whisper model '{size}'... (this may take a moment)")
+            self._models[size] = whisper.load_model(size)
             logger.info("Model loaded successfully")
+        self.model = self._models[size]
+        return self.model
     
     def transcribe_audio(self, audio_path: Path, language: str = 'en') -> Dict:
         """
@@ -61,15 +76,16 @@ class WhisperTranscriber:
             logger.error(f"Audio file not found: {audio_path}")
             return None
         
-        # Load model if not already loaded
-        self.load_model()
+        # Pick the model for this language (e.g. German -> 'base'), loading it if needed
+        model_size = self.model_size_for(language)
+        model = self.load_model(model_size)
         
-        logger.info(f"Transcribing: {audio_path.name}")
+        logger.info(f"Transcribing: {audio_path.name} (language={language}, model={model_size})")
         start_time = datetime.now()
         
         try:
             # Transcribe with Whisper
-            result = self.model.transcribe(
+            result = model.transcribe(
                 str(audio_path),
                 language=language,
                 verbose=False
@@ -95,7 +111,7 @@ class WhisperTranscriber:
                 'segments': result.get('segments', []),
                 'audio_file': audio_file_ref,
                 'title': audio_path.stem,
-                'model': self.model_size,
+                'model': model_size,
                 'transcription_time': duration,
                 'timestamp': datetime.now().isoformat(),
             }

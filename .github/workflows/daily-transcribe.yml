@@ -77,6 +77,8 @@ jobs:
           PYTHONUNBUFFERED: "1"
           # tiny keeps a 5-episode daily batch well within CI time limits;
           # bump to "base"/"small" if runtime allows (and daily_limit grows).
+          # German (language "de") episodes automatically use "base" instead
+          # (override with WHISPER_MODEL_SIZE_DE), since tiny is poor at German.
           WHISPER_MODEL_SIZE: "tiny"
           TRANSCRIBE_DAILY_LIMIT: ${{ inputs.daily_limit || '5' }}
           TRANSCRIBE_PROGRAMME: ${{ inputs.programme || 'all' }}

@@ -45,7 +45,9 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
   title/description pass `is_art_related()` (German art keywords) or name an allowlisted artist.
 - Language: `RSScraper.FEED_LANGUAGES` maps feed -> Whisper language; `transcribe_daily.py` passes it through so
   German audio is transcribed as German. `episodes.json` gets `"lang": "de"` on those episodes (omitted for English).
-  CI uses `WHISPER_MODEL_SIZE=tiny`, which is weak for German — raise it for better German transcripts.
+  CI uses `WHISPER_MODEL_SIZE=tiny` for English, but German (`de`) is transcribed with `base` automatically
+  (`Config.WHISPER_MODEL_SIZE_BY_LANGUAGE`, env `WHISPER_MODEL_SIZE_DE`); an explicit size passed to
+  `WhisperTranscriber(model_size=...)` is never overridden. Each model size is loaded once per process.
 - Artists, two sources. (1) Curated German list: `src/utils/german_artists.json` is the allowlist (name, years, movement, `link`: `born` = born in
   present-day Germany, `worked` = born elsewhere with a significant career in Germany, aliases). Matching is
   deterministic (`src/utils/german_artists.py`, accent-insensitive): any mention in title/description, or 3+
