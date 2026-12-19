@@ -5,7 +5,7 @@ on:
     # Morning slot — 4:00 UTC = 06:00 CET / 06:00 CEST
     - cron: "0 4 * * *"
     # Evening slot — 16:00 UTC = 18:00 CET / 18:00 CEST
-    - cron: "0 16 * * *"
+    # - cron: "0 16 * * *"
   
    
   workflow_dispatch:
