@@ -16,6 +16,7 @@ import requests
 from config import Config
 from src.utils.logger import setup_logger
 from src.utils.openrouter_categorizer import OPENROUTER_URL
+from src.utils.progress import ProgressLogger
 
 logger = setup_logger(__name__)
 
@@ -100,14 +101,25 @@ Example: {{"1": ["Pablo Picasso", "Frida Kahlo"], "2": []}}"""
         """Episode id -> proposed artist names, for the given (art-related) episodes."""
         todo = [ep for ep in episodes if ep["id"] not in self.names]
         if todo and Config.OPENROUTER_API_KEY:
-            logger.info(f"Extracting artists for {len(todo)} new art-related episode(s)")
+            batches = (len(todo) + batch_size - 1) // batch_size
+            logger.info(f"Extracting artists for {len(todo)} new art-related episode(s) in {batches} batch(es)")
+            progress = ProgressLogger(logger, "Artist extraction", len(todo), every=1, every_seconds=30)
+            failed_batches = 0
             for i in range(0, len(todo), batch_size):
                 batch = todo[i:i + batch_size]
                 result = self._call(batch)
                 if result is None:
-                    continue
-                for ep, names in zip(batch, result):
-                    self.names[ep["id"]] = names
-                self._save()
-                time.sleep(1)
+                    failed_batches += 1  # not cached: retried next run
+                else:
+                    for ep, names in zip(batch, result):
+                        self.names[ep["id"]] = names
+                    self._save()
+                progress.advance(
+                    len(batch),
+                    f"batch {i // batch_size + 1}/{batches}, {failed_batches} failed, "
+                    f"{sum(1 for e in todo if self.names.get(e['id']))} episodes with names so far",
+                )
+                if i + batch_size < len(todo):
+                    time.sleep(1)
+            progress.finish()
         return {ep["id"]: self.names.get(ep["id"], []) for ep in episodes}

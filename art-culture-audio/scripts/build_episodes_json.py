@@ -235,14 +235,20 @@ def add_other_artists(episodes: list[dict], extractor=None, resolver=None) -> No
         or ep["feed"] in RSScraper.GERMAN_FEEDS
         or ep["feed"] == "art_of_now"
     ]
+    print(f"Artists: scanning {len(art_episodes)} art-related episode(s)", flush=True)
     proposals = (extractor or ArtistExtractor()).extract(art_episodes)
     resolver = resolver or WikidataArtists()
+    to_resolve = [
+        proposed for names in proposals.values() for proposed in names
+        if normalize(proposed) not in curated
+    ]
+    profiles = resolver.resolve_many(to_resolve) if to_resolve else {}
 
     for ep in art_episodes:
         for proposed in proposals.get(ep["id"], []):
             name = curated.get(normalize(proposed))
             if name is None:
-                profile = resolver.resolve(proposed)
+                profile = profiles.get(proposed)
                 if not profile:
                     continue
                 name = curated.get(normalize(profile["name"]), profile["name"])

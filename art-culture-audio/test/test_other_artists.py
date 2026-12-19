@@ -81,6 +81,9 @@ class FakeResolver:
     def resolve(self, name):
         return self.PROFILES.get(name)
 
+    def resolve_many(self, names):
+        return {n: self.resolve(n) for n in names}
+
 
 def ep(id_, topic, feed="the_documentary", artists=None):
     entry = {"id": id_, "title": id_, "topic": topic, "feed": feed}
@@ -111,8 +114,8 @@ def test_missing_movement_becomes_other():
     build.ARTIST_PROFILES.clear()
 
     class R:
-        def resolve(self, name):
-            return {"name": name, "years": "b. 1950", "country": "Brazil", "movement": ""}
+        def resolve_many(self, names):
+            return {n: {"name": n, "years": "b. 1950", "country": "Brazil", "movement": ""} for n in names}
 
     build.add_other_artists([ep("x", "Arts")], extractor=FakeExtractor({"x": ["Some Painter"]}), resolver=R())
     assert build.ARTIST_PROFILES["Some Painter"]["movement"] == "Other"

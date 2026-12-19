@@ -19,6 +19,7 @@ import requests
 from config import Config
 from src.utils.german_artists import normalize
 from src.utils.logger import setup_logger
+from src.utils.progress import ProgressLogger
 
 logger = setup_logger(__name__)
 
@@ -142,7 +143,7 @@ class WikidataArtists:
             "movement": labels.get(movement_ids[0], "") if movement_ids else "",
         }
 
-    def resolve(self, name: str) -> Optional[Dict]:
+    def resolve(self, name: str, save: bool = True) -> Optional[Dict]:
         """Profile {name, qid, years, country, movement} or None if `name` is not a
         notable visual artist. Network failures return None without caching."""
         key = normalize(name).strip()
@@ -154,5 +155,34 @@ class WikidataArtists:
             logger.warning(f"Wikidata lookup failed for {name!r}: {e}")
             return None
         self.cache[key] = profile
-        self._save()
+        if save:
+            self._save()
         return profile
+
+    def resolve_many(self, names: List[str], save_every: int = 25) -> Dict[str, Optional[Dict]]:
+        """Resolve many names with progress logging. Only uncached names hit the
+        network; the cache is written every `save_every` lookups and at the end
+        (also if interrupted). Returns {name: profile or None}."""
+        unique = list(dict.fromkeys(names))
+        todo = [n for n in unique if normalize(n).strip() not in self.cache]
+        logger.info(f"Wikidata: {len(unique)} distinct name(s), {len(unique) - len(todo)} cached, {len(todo)} to look up")
+        progress = ProgressLogger(logger, "Wikidata lookups", len(todo), every=save_every, every_seconds=60)
+        accepted = rejected = failed = 0
+        try:
+            for i, name in enumerate(todo, 1):
+                profile = self.resolve(name, save=False)
+                if normalize(name).strip() not in self.cache:
+                    failed += 1
+                elif profile:
+                    accepted += 1
+                else:
+                    rejected += 1
+                if i % save_every == 0:
+                    self._save()
+                progress.advance(1, f"{accepted} artists, {rejected} not artists, {failed} failed")
+        finally:
+            if todo:
+                self._save()
+        if todo:
+            progress.finish()
+        return {n: self.cache.get(normalize(n).strip()) for n in unique}
