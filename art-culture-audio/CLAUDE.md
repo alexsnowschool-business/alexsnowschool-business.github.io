@@ -12,7 +12,7 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 - History (`index.html#/history`) — episodes with any progress, newest-activity first
 - Artists (`index.html#/artists`, `#/artists/<slug>`) — artists named by art-related episodes (any nationality),
   grouped by movement (Roman-numbered, ordered by earliest-born artist), each listing its episodes; a scope switch
-  limits it to German artists. The Library's Filters panel has Artists (All / Naming an artist / German artists)
+  limits it to German artists. The Library's Filters panel has Artists (All / Mentions an artist / German artists)
   plus a Movement dropdown, and episode pages show the artists as chips.
 
 ## Data flow

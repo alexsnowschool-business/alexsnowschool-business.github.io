@@ -238,7 +238,7 @@ function artistsForFilter(episode) {
     return activeArtistFilter === 'german' ? names.filter(isGermanArtist) : names;
 }
 
-const ARTIST_FILTER_LABEL = { any: 'Naming an artist', german: 'German artists' };
+const ARTIST_FILTER_LABEL = { any: 'Mentions an artist', german: 'German artists' };
 
 function renderArtistFilters() {
     const base = filteredEpisodes({ ignoreArtist: true });
@@ -305,7 +305,7 @@ function activeFilterChips() {
         });
     }
     if (activeArtistFilter !== 'all') {
-        chips.push({ label: `Artists: ${ARTIST_FILTER_LABEL[activeArtistFilter]}`, clear: () => { activeArtistFilter = 'all'; activeMovement = 'all'; } });
+        chips.push({ label: ARTIST_FILTER_LABEL[activeArtistFilter], clear: () => { activeArtistFilter = 'all'; activeMovement = 'all'; } });
         if (activeMovement !== 'all') {
             chips.push({ label: `Movement: ${activeMovement}`, clear: () => { activeMovement = 'all'; } });
         }
