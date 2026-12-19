@@ -37,7 +37,9 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 
 ## German art history
 - Sources: besides the BBC feeds (now incl. Great Lives, Free Thinking, and Art of Now — which has no feed of its
-  own, so it is the `art_of_now` entry pointing at the "Seriously..." feed, narrowed by `FEED_TITLE_FILTERS`;
+  own, so it is the `art_of_now` entry pointing at the "Seriously..." feed, narrowed by `FEED_TITLE_FILTERS` or an
+  exact title from `src/utils/art_of_now_episodes.json` (BBC's full 74-episode list; only 8 were ever published as
+  podcast audio, the rest are BBC Sounds streams with no downloadable file, so they cannot be played or transcribed here);
   Great Lives and Free Thinking are `TOPIC_GATED_FEEDS`: kept only if the AI topic is Arts / Art History /
   Literature, or an allowlisted artist is named, with a keyword fallback when the label is "Uncategorized"),
   `RSScraper.GERMAN_FEEDS` holds Deutschlandfunk Kultur, and BR2 (Kulturwelt, Kulturleben only).

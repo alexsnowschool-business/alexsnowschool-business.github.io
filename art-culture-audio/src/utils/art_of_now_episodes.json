@@ -1,0 +1,375 @@
+{
+ "_note": "Complete episode list of BBC Radio 4's Art of Now (series b09w07c4), snapshot of https://www.bbc.co.uk/programmes/b09w07c4/episodes/guide taken 2026-12-19. The series ended in 2021. Only some episodes were also published as podcast audio (inside the 'Seriously...' feed); build_episodes_json.keep_episode matches that feed against these titles.",
+ "episodes": [
+  {
+   "pid": "m001008b",
+   "title": "Hong Kong Artists",
+   "published": "2021-09-28"
+  },
+  {
+   "pid": "m000t6r7",
+   "title": "Dreaming of Damascus",
+   "published": "2021-03-09"
+  },
+  {
+   "pid": "m000nv36",
+   "title": "Playing with the Dead",
+   "published": "2020-10-27"
+  },
+  {
+   "pid": "m000mcgy",
+   "title": "A Life in Song",
+   "published": "2020-09-10"
+  },
+  {
+   "pid": "m000k2lf",
+   "title": "Hearing Architecture",
+   "published": "2020-06-16"
+  },
+  {
+   "pid": "m000j805",
+   "title": "The Gospel of Grime",
+   "published": "2020-05-19"
+  },
+  {
+   "pid": "m000j1j7",
+   "title": "Berlin’s Nightlife",
+   "published": "2020-05-14"
+  },
+  {
+   "pid": "m000j21y",
+   "title": "Black and Creative in Scotland",
+   "published": "2020-05-12"
+  },
+  {
+   "pid": "m000hmg1",
+   "title": "Raw Meat",
+   "published": "2020-04-28"
+  },
+  {
+   "pid": "m000hfy4",
+   "title": "Mixtape For Zimbabwe",
+   "published": "2020-04-21"
+  },
+  {
+   "pid": "m000h8pq",
+   "title": "Out of the Wood",
+   "published": "2020-04-14"
+  },
+  {
+   "pid": "m000gd7k",
+   "title": "Christchurch",
+   "published": "2020-03-15"
+  },
+  {
+   "pid": "m000g3hz",
+   "title": "Good Vibrations",
+   "published": "2020-03-10"
+  },
+  {
+   "pid": "m000fvv1",
+   "title": "North Korea",
+   "published": "2020-03-03"
+  },
+  {
+   "pid": "m000fgd1",
+   "title": "A Mathematician's Guide to Beauty",
+   "published": "2020-02-18"
+  },
+  {
+   "pid": "m000dy52",
+   "title": "Recovery",
+   "published": "2020-02-04"
+  },
+  {
+   "pid": "m000dpjh",
+   "title": "Filth",
+   "published": "2020-01-28"
+  },
+  {
+   "pid": "m000dfp9",
+   "title": "The Algorhythms of Epilepsy",
+   "published": "2020-01-21"
+  },
+  {
+   "pid": "m000d70k",
+   "title": "The Last Exposure",
+   "published": "2020-01-14"
+  },
+  {
+   "pid": "m000cc4l",
+   "title": "The Tides of the Staithe",
+   "published": "2019-12-15"
+  },
+  {
+   "pid": "m000c4pp",
+   "title": "The Walking Dance",
+   "published": "2019-12-10"
+  },
+  {
+   "pid": "m000bx1h",
+   "title": "Innervisions",
+   "published": "2019-12-03"
+  },
+  {
+   "pid": "m000bfgq",
+   "title": "Playing Well: VERY LOUD SCIENCE",
+   "published": "2019-11-19"
+  },
+  {
+   "pid": "m000b5kd",
+   "title": "Playing Well: On the Road",
+   "published": "2019-11-12"
+  },
+  {
+   "pid": "m0009zby",
+   "title": "Playing Well: Frightened Rabbit",
+   "published": "2019-11-05"
+  },
+  {
+   "pid": "m0008wkx",
+   "title": "Rwanda's Returnees",
+   "published": "2019-10-03"
+  },
+  {
+   "pid": "m0008p2w",
+   "title": "Harlem's New Renaissance",
+   "published": "2019-09-26"
+  },
+  {
+   "pid": "m0008jdd",
+   "title": "Bangladesh",
+   "published": "2019-09-19"
+  },
+  {
+   "pid": "m0008hkj",
+   "title": "Limbo Land",
+   "published": "2019-09-16"
+  },
+  {
+   "pid": "m0008b9j",
+   "title": "Scandinavia",
+   "published": "2019-09-12"
+  },
+  {
+   "pid": "m00088mk",
+   "title": "Brazilian Art Under Bolsonaro",
+   "published": "2019-09-10"
+  },
+  {
+   "pid": "m00081w8",
+   "title": "Hostile Design",
+   "published": "2019-09-05"
+  },
+  {
+   "pid": "m000823r",
+   "title": "Sell Out",
+   "published": "2019-09-03"
+  },
+  {
+   "pid": "m0007x4z",
+   "title": "The World in Their Hands",
+   "published": "2019-08-29"
+  },
+  {
+   "pid": "m0007wvj",
+   "title": "Cymru Rising",
+   "published": "2019-08-27"
+  },
+  {
+   "pid": "m0007qyv",
+   "title": "Tin Roof Symphony",
+   "published": "2019-08-20"
+  },
+  {
+   "pid": "m0007kyf",
+   "title": "Jeremy Deller’s Peterloo",
+   "published": "2019-08-15"
+  },
+  {
+   "pid": "m0007kj2",
+   "title": "Hairy Art",
+   "published": "2019-08-13"
+  },
+  {
+   "pid": "m0007cvf",
+   "title": "Batter! Batter! Boom!",
+   "published": "2019-08-08"
+  },
+  {
+   "pid": "m000765p",
+   "title": "An Orchestra of the Rainforest",
+   "published": "2019-08-01"
+  },
+  {
+   "pid": "m00074hl",
+   "title": "Hands",
+   "published": "2019-07-30"
+  },
+  {
+   "pid": "m000678d",
+   "title": "Migraine",
+   "published": "2019-06-25"
+  },
+  {
+   "pid": "m000615f",
+   "title": "Music of the Kaka'i",
+   "published": "2019-06-20"
+  },
+  {
+   "pid": "m00060w4",
+   "title": "Istanbul's Factory of Tears",
+   "published": "2019-06-18"
+  },
+  {
+   "pid": "m0005t3z",
+   "title": "Art Surgery: Anxiety",
+   "published": "2019-06-10"
+  },
+  {
+   "pid": "m0005f0j",
+   "title": "Karaoke Rage",
+   "published": "2019-05-28"
+  },
+  {
+   "pid": "m00057mk",
+   "title": "Puerto Rico",
+   "published": "2019-05-21"
+  },
+  {
+   "pid": "m00050pd",
+   "title": "Afghan Stars - the Women's Story",
+   "published": "2019-05-14"
+  },
+  {
+   "pid": "m0004sf7",
+   "title": "Afghan Stars",
+   "published": "2019-05-07"
+  },
+  {
+   "pid": "m0004f1p",
+   "title": "Race and Fashion",
+   "published": "2019-04-23"
+  },
+  {
+   "pid": "m00045kw",
+   "title": "The Return of Voguing",
+   "published": "2019-04-16"
+  },
+  {
+   "pid": "m0002z90",
+   "title": "A New School for New Orleans",
+   "published": "2019-03-04"
+  },
+  {
+   "pid": "m0002rkb",
+   "title": "Recombinant Rhymes and DNA Art",
+   "published": "2019-02-25"
+  },
+  {
+   "pid": "m0000nds",
+   "title": "Visual Assault",
+   "published": "2018-10-11"
+  },
+  {
+   "pid": "m0000nmn",
+   "title": "Women Who Walk",
+   "published": "2018-10-08"
+  },
+  {
+   "pid": "m0000mll",
+   "title": "Border Wall",
+   "published": "2018-10-04"
+  },
+  {
+   "pid": "m0000m89",
+   "title": "Nick Danziger's Shutter Stories",
+   "published": "2018-10-01"
+  },
+  {
+   "pid": "b0bktyd7",
+   "title": "Surveillance",
+   "published": "2018-09-27"
+  },
+  {
+   "pid": "b0bkqv3x",
+   "title": "The Joy of Text",
+   "published": "2018-09-24"
+  },
+  {
+   "pid": "b0bk1rz1",
+   "title": "Inbox",
+   "published": "2018-09-20"
+  },
+  {
+   "pid": "b0bjzq66",
+   "title": "Identity Crisis",
+   "published": "2018-09-17"
+  },
+  {
+   "pid": "b0bh431g",
+   "title": "Atmosfears",
+   "published": "2018-09-10"
+  },
+  {
+   "pid": "b0bgw7lm",
+   "title": "Outsiders",
+   "published": "2018-09-09"
+  },
+  {
+   "pid": "b0bgpqgf",
+   "title": "Warsaw",
+   "published": "2018-09-03"
+  },
+  {
+   "pid": "b0bgblcj",
+   "title": "True Jit",
+   "published": "2018-08-26"
+  },
+  {
+   "pid": "b0bfz9pw",
+   "title": "The Architecture of Incarceration",
+   "published": "2018-08-23"
+  },
+  {
+   "pid": "b09wvgg4",
+   "title": "Guantanamo",
+   "published": "2018-03-29"
+  },
+  {
+   "pid": "b0b87m2h",
+   "title": "Band Politics",
+   "published": "2018-03-22"
+  },
+  {
+   "pid": "b09w14np",
+   "title": "Band Politics",
+   "published": "2018-03-22"
+  },
+  {
+   "pid": "b09w05z7",
+   "title": "Return to Catalonia",
+   "published": "2018-03-19"
+  },
+  {
+   "pid": "b09v6zv3",
+   "title": "Dangerous Places",
+   "published": "2018-03-15"
+  },
+  {
+   "pid": "b09v3fdk",
+   "title": "No Singing, No Movement: Part 2, Sudan's New Generation",
+   "published": "2018-03-13"
+  },
+  {
+   "pid": "b09tdr10",
+   "title": "No Singing, No Movement: Part 1",
+   "published": "2018-03-06"
+  },
+  {
+   "pid": "b09sn8j7",
+   "title": "Greek Revival",
+   "published": "2018-02-27"
+  }
+ ]
+}

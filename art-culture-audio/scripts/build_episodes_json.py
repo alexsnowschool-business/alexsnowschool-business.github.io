@@ -65,12 +65,34 @@ def passes_topic_gate(ep: dict, topic: str) -> bool:
     return topic == "Uncategorized" and ART_LIT_PATTERN.search(text) is not None
 
 
+def _normalize_title(title: str) -> str:
+    """Lower-case, accent-free title without a leading "(The) Art of Now:" prefix."""
+    title = re.sub(r"^(the )?art of now\s*[:\-–]\s*", "", title.strip(), flags=re.IGNORECASE)
+    return re.sub(r"[^a-z0-9]+", " ", normalize(title)).strip()
+
+
+_art_of_now_titles = None
+
+
+def art_of_now_titles() -> set:
+    """Normalized titles of every Art of Now episode (BBC's programme page)."""
+    global _art_of_now_titles
+    if _art_of_now_titles is None:
+        data = json.loads((BASE_DIR / "src" / "utils" / "art_of_now_episodes.json").read_text(encoding="utf-8"))
+        _art_of_now_titles = {_normalize_title(e["title"]) for e in data["episodes"]}
+    return _art_of_now_titles
+
+
 def keep_episode(feed_name: str, ep: dict) -> bool:
     """Feeds that only partly cover our subject are narrowed: German feeds keep
     art-related episodes only; FEED_TITLE_FILTERS feeds keep pattern matches."""
     text = f"{ep.get('title', '')} {ep.get('description') or ''}"
     pattern = RSScraper.FEED_TITLE_FILTERS.get(feed_name)
     if pattern:
+        # Art of Now: the "Seriously..." feed only sometimes says "Art of Now"
+        # in the title, so also accept an exact title from BBC's episode list.
+        if feed_name == "art_of_now" and _normalize_title(ep.get("title", "")) in art_of_now_titles():
+            return True
         return re.search(pattern, text, re.IGNORECASE) is not None
     if feed_name in RSScraper.GERMAN_FEEDS:
         return is_art_related(text) or german_artists().in_metadata(text)

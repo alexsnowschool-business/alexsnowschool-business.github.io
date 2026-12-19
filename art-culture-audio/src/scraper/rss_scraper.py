@@ -31,7 +31,8 @@ class RSScraper:
         'great_lives': 'https://podcasts.files.bbci.co.uk/b006qxsb.rss',
         'free_thinking': 'https://podcasts.files.bbci.co.uk/b0144txn.rss',
         # Art of Now has no feed of its own: BBC publishes its episodes inside
-        # the "Seriously..." podcast, so this feed is narrowed by FEED_TITLE_FILTERS.
+        # the "Seriously..." podcast, so this feed is narrowed by FEED_TITLE_FILTERS
+        # plus the title list in src/utils/art_of_now_episodes.json.
         'art_of_now': 'https://podcasts.files.bbci.co.uk/p02pc9qx.rss',
     }
 

@@ -118,6 +118,13 @@ def test_missing_movement_becomes_other():
     assert build.ARTIST_PROFILES["Some Painter"]["movement"] == "Other"
 
 
+def test_art_of_now_keeps_listed_titles_even_without_the_series_name():
+    assert build.keep_episode("art_of_now", {"title": "The Last Exposure", "description": "darkroom photography"})
+    assert build.keep_episode("art_of_now", {"title": "Art of Now: Raw Meat", "description": ""})
+    assert build.keep_episode("art_of_now", {"title": "Something else", "description": "part of the Art of Now series"})
+    assert not build.keep_episode("art_of_now", {"title": "Unrelated Seriously episode", "description": "cooking"})
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
