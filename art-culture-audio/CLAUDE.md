@@ -6,7 +6,7 @@ Brand tone: Editorial listening room — quiet, unhurried, text-forward
 
 ## Key sections
 - Library (`index.html#/`) — searchable list of episodes. One filter bar (search, Programme, Topic, and a
-  "Filters · N" button opening a panel with Status, Transcript, German-born artists and Movement); filters that
+  "Filters · N" button opening a panel with Status, Transcript, Language, German-born artists and Movement); filters that
   are active show as removable chips below the bar, with "Clear all". Programme and search are not chips.
 - Episode detail (`index.html#/episode/<id>`) — audio player + full transcript, status tracked in `localStorage`
 - History (`index.html#/history`) — episodes with any progress, newest-activity first

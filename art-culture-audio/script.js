@@ -58,6 +58,12 @@ function topicTag(topic) {
 }
 
 const LANG_LABEL = { de: 'Deutsch' };
+const LANGUAGE_FILTER_LABEL = { en: 'English', de: 'Deutsch' };
+
+// Episodes carry `lang` only when it is not English.
+function episodeLang(episode) {
+    return episode.lang || 'en';
+}
 
 function langTag(episode) {
     const label = LANG_LABEL[episode.lang];
@@ -126,6 +132,7 @@ let history = loadHistory();
 let activeStatusFilter = 'all';
 let activeTopicFilter = 'all';
 let activeProgramFilter = 'Reith Lectures';
+let activeLanguageFilter = 'all';
 let activeGermanFilter = false;
 let activeMovement = 'all';
 let artistsMeta = {};
@@ -139,6 +146,7 @@ const historyView = document.getElementById('view-history');
 const artistsView = document.getElementById('view-artists');
 const artistIndexEl = document.getElementById('artistIndex');
 const artistsEmptyStateEl = document.getElementById('artistsEmptyState');
+const languageFiltersEl = document.getElementById('languageFilters');
 const germanFiltersEl = document.getElementById('germanFilters');
 const movementFiltersEl = document.getElementById('movementFilters');
 const episodeArtistsEl = document.getElementById('episodeArtists');
@@ -194,6 +202,23 @@ function makePill(label, dataAttr, value, active) {
     return btn;
 }
 
+function renderLanguageFilters() {
+    const base = filteredEpisodes({ ignoreLanguage: true });
+    const counts = {};
+    base.forEach((e) => { counts[episodeLang(e)] = (counts[episodeLang(e)] || 0) + 1; });
+    // Offer every language present in the archive, not just those in the current view,
+    // so e.g. Deutsch stays reachable while the default programme is English-only.
+    const present = new Set(episodes.map(episodeLang));
+
+    languageFiltersEl.innerHTML = '';
+    languageFiltersEl.appendChild(makePill(`All (${base.length})`, 'language', 'all', activeLanguageFilter === 'all'));
+    Object.keys(LANGUAGE_FILTER_LABEL).filter(code => present.has(code)).forEach((code) => {
+        languageFiltersEl.appendChild(
+            makePill(`${LANGUAGE_FILTER_LABEL[code]} (${counts[code] || 0})`, 'language', code, activeLanguageFilter === code)
+        );
+    });
+}
+
 function renderGermanFilters() {
     // The toggle's count ignores the toggle itself, like the topic pills do.
     const wasActive = activeGermanFilter;
@@ -244,6 +269,12 @@ function activeFilterChips() {
         chips.push({
             label: `Transcript: ${TRANSCRIPT_FILTER_LABEL[activeTranscriptFilter]}`,
             clear: () => { activeTranscriptFilter = 'all'; activatePill(transcriptFiltersEl, 'transcript', 'all'); },
+        });
+    }
+    if (activeLanguageFilter !== 'all') {
+        chips.push({
+            label: `Language: ${LANGUAGE_FILTER_LABEL[activeLanguageFilter]}`,
+            clear: () => { activeLanguageFilter = 'all'; },
         });
     }
     if (activeGermanFilter) {
@@ -342,8 +373,9 @@ function episodeHasMovement(episode, movement) {
     return (episode.artists || []).some(name => artistsMeta[name]?.movement === movement);
 }
 
-function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false } = {}) {
+function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false, ignoreLanguage = false } = {}) {
     return episodes.filter(e => {
+        const matchesLanguage = ignoreLanguage || activeLanguageFilter === 'all' || episodeLang(e) === activeLanguageFilter;
         const matchesGerman = !activeGermanFilter || (e.artists || []).length > 0;
         const matchesMovement = ignoreMovement || !activeGermanFilter || activeMovement === 'all'
             || episodeHasMovement(e, activeMovement);
@@ -355,12 +387,13 @@ function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false } = {}) 
             || (activeTranscriptFilter === 'yes' ? !!e.has_transcript : !e.has_transcript);
         const matchesQuery = e.title.toLowerCase().includes(activeQuery.toLowerCase());
         return matchesStatus && matchesTopic && matchesProgram && matchesTranscript && matchesQuery
-            && matchesGerman && matchesMovement;
+            && matchesGerman && matchesMovement && matchesLanguage;
     });
 }
 
 function renderList() {
     renderTopicFilters();
+    renderLanguageFilters();
     renderGermanFilters();
     renderActiveFilters();
     const list = filteredEpisodes();
@@ -711,6 +744,7 @@ statsEl.addEventListener('click', (e) => {
         activeProgramFilter = 'all';
         activeGermanFilter = false;
         activeMovement = 'all';
+        activeLanguageFilter = 'all';
         activatePill(statusFiltersEl, 'status', 'all');
         activatePill(transcriptFiltersEl, 'transcript', 'all');
     }
@@ -758,6 +792,20 @@ topicFilterEl.addEventListener('change', (e) => {
 filtersToggleEl.addEventListener('click', () => {
     filtersPanelEl.hidden = !filtersPanelEl.hidden;
     filtersToggleEl.setAttribute('aria-expanded', String(!filtersPanelEl.hidden));
+});
+
+languageFiltersEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.pill');
+    if (!btn) return;
+    activeLanguageFilter = btn.dataset.language;
+    if (activeLanguageFilter !== 'all') {
+        // Languages cut across programmes, so widen the default programme.
+        activeProgramFilter = 'all';
+        renderProgramFilter();
+    }
+    currentPage = 1;
+    renderStats();
+    renderList();
 });
 
 germanFiltersEl.addEventListener('click', (e) => {
