@@ -22,6 +22,7 @@
         <a href="../" class="brand"><img src="logo/figco.ico" alt="Figco" class="brand__logo" width="32" height="32">Culture <span>&amp; Audio Archive</span></a>
         <nav class="header__nav">
             <button type="button" class="header__link" data-view="library">Library</button>
+            <button type="button" class="header__link" data-view="artists">Artists</button>
             <button type="button" class="header__link" data-view="history">History</button>
             <a class="header__link" href="../">Portfolio</a>
         </nav>
@@ -58,9 +59,25 @@
 
             <div class="toolbar__filters filter-row" id="topicFilters"></div>
 
+            <div class="toolbar__filters filter-row" id="germanFilters"></div>
+            <div class="toolbar__filters filter-row" id="movementFilters" hidden></div>
+
             <div class="episode-list" id="episodeList"></div>
             <p class="empty-state" id="emptyState" hidden>No episodes match your search.</p>
             <div class="pagination" id="pagination"></div>
+        </section>
+
+        <!-- ARTISTS VIEW -->
+        <section id="view-artists" class="view" hidden>
+            <div class="hero">
+                <p class="hero__eyebrow">I. German Art</p>
+                <h1 class="hero__title">Artists Born or<br>Working in Germany</h1>
+                <p class="hero__desc">Named in an episode's title or description, or discussed at length in its
+                    transcript. Grouped by movement, with the episodes that mention each.</p>
+            </div>
+
+            <div id="artistIndex"></div>
+            <p class="empty-state" id="artistsEmptyState" hidden>No artists found in the archive yet.</p>
         </section>
 
         <!-- HISTORY VIEW -->
@@ -92,6 +109,10 @@
                     <span class="status-badge" id="episodeStatus"></span>
                     <button type="button" class="btn" id="markCompleted">Mark as Read</button>
                     <button type="button" class="btn" id="copyTitle" title="Copy the title to paste into the &quot;Mark Episode Completed&quot; GitHub Action, for cross-device sync">Copy Title</button>
+                </div>
+
+                <div class="artist-list" id="episodeArtists" hidden>
+                    <span class="artist-list__label">Artists</span>
                 </div>
 
                 <nav class="episode-nav episode-nav--player" aria-label="Transcribed lectures" hidden>

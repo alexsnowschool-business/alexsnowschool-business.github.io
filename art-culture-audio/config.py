@@ -39,7 +39,7 @@ class Config:
     MAX_TOKENS = 2048
 
     # Topic Categorization Settings
-    PREDEFINED_TOPICS = ['History', 'Philosophy', 'Culture', 'Sociology', 'Economics', 'Arts', 'Literature', 'Uncategorized']
+    PREDEFINED_TOPICS = ['History', 'Philosophy', 'Culture', 'Sociology', 'Economics', 'Arts', 'Art History', 'Literature', 'Uncategorized']
     
     @classmethod
     def ensure_directories(cls):

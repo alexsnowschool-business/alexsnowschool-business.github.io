@@ -1,7 +1,7 @@
 """
 Daily CI job for the Read & Listen archive:
 
-1. Scan every feed in RSScraper.BBC_FEEDS for episodes (covers both the
+1. Scan every feed in RSScraper.BBC_FEEDS and GERMAN_FEEDS for episodes (covers both the
    long-standing backlog and anything newly published since yesterday).
 2. Transcribe up to DAILY_LIMIT episodes that don't have a transcript yet
    (oldest-published first), downloading each one only for the duration of
@@ -92,9 +92,20 @@ def matches_filters(ep: dict) -> bool:
     return True
 
 
+def art_priority(ep: dict) -> int:
+    """0 = German-language art feeds, Art of Now, and any episode naming an
+    allowlisted German artist in its title/description; 1 = everything else.
+    These sets are small after filtering, so they are queued ahead of the
+    large oldest-first backlog instead of waiting years behind it."""
+    if ep.get("feed") in RSScraper.GERMAN_FEEDS or ep.get("feed") == "art_of_now":
+        return 0
+    text = f"{ep.get('title', '')} {ep.get('description') or ''}"
+    return 0 if build_episodes_json.german_artists().in_metadata(text) else 1
+
+
 def find_untranscribed(all_episodes: list, manifest: dict) -> list:
     candidates = [ep for ep in all_episodes if ep["id"] not in manifest and matches_filters(ep)]
-    candidates.sort(key=published_sort_key)
+    candidates.sort(key=lambda ep: (art_priority(ep), published_sort_key(ep)))
     return candidates
 
 
@@ -120,7 +131,10 @@ def transcribe_episode(scraper: RSScraper, transcriber: WhisperTranscriber, ep: 
         return False
 
     try:
-        transcript_path = transcriber.transcribe_and_save(audio_path)
+        # German feeds must be decoded as German, or Whisper would force-translate
+        # the audio into English-looking gibberish.
+        language = RSScraper.FEED_LANGUAGES.get(ep.get("feed"), "en")
+        transcript_path = transcriber.transcribe_and_save(audio_path, language)
         if not transcript_path:
             logger.error(f"Transcription failed: {title}")
         return transcript_path is not None

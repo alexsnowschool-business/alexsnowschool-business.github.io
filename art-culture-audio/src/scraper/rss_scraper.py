@@ -28,6 +28,40 @@ class RSScraper:
         'analysis': 'https://podcasts.files.bbci.co.uk/b006r4vz.rss',
         'thinking_allowed': 'https://podcasts.files.bbci.co.uk/b006qy05.rss',
         'more_or_less': 'https://podcasts.files.bbci.co.uk/p02nrss1.rss',
+        'great_lives': 'https://podcasts.files.bbci.co.uk/b006qxsb.rss',
+        'free_thinking': 'https://podcasts.files.bbci.co.uk/b0144txn.rss',
+        # Art of Now has no feed of its own: BBC publishes its episodes inside
+        # the "Seriously..." podcast, so this feed is narrowed by FEED_TITLE_FILTERS.
+        'art_of_now': 'https://podcasts.files.bbci.co.uk/p02pc9qx.rss',
+    }
+
+    # German-language public-broadcaster feeds. These are large and mostly
+    # off-topic, so only art-related episodes are kept (see
+    # build_episodes_json.keep_episode) and they are transcribed with Whisper
+    # language="de".
+    GERMAN_FEEDS = {
+        'dlf_kultur_fazit': 'https://www.deutschlandfunkkultur.de/podcast-fazit-kultur-vom-tage-100.xml',
+        'dlf_kultur_im_gespraech': 'https://www.deutschlandfunkkultur.de/podcast-im-gespraech-100.xml',
+        'dlf_kultur_lange_nacht': 'https://www.deutschlandfunkkultur.de/lange-nacht-106.xml',
+        'br2_kulturwelt': 'https://feeds.br.de/kulturwelt/feed.xml',
+        'br2_kulturleben': 'https://feeds.br.de/nachtstudio/feed.xml',
+        'swr2_wissen': 'https://www.swr.de/~podcast/swr2/programm/podcast-swr2-wissen-100.xml',
+    }
+
+    # Whisper language code per feed; anything not listed is English.
+    FEED_LANGUAGES = {name: 'de' for name in GERMAN_FEEDS}
+
+    # BBC feeds that are only partly about art/literature: an episode is kept
+    # when the AI topic categorizer labels it one of GATED_TOPICS (see
+    # build_episodes_json.passes_topic_gate), not by keywords, which proved both
+    # too loose and too narrow on these feeds.
+    TOPIC_GATED_FEEDS = {'great_lives', 'free_thinking'}
+    GATED_TOPICS = {'Arts', 'Art History', 'Literature'}
+
+    # Feeds that only partly cover our subject: keep an episode only when this
+    # case-insensitive pattern matches its title or description.
+    FEED_TITLE_FILTERS = {
+        'art_of_now': r'art of now',
     }
     
     def __init__(self):
@@ -191,9 +225,9 @@ class RSScraper:
     
     def list_available_feeds(self) -> Dict[str, str]:
         """
-        Get list of predefined BBC feeds.
+        Get list of predefined feeds (BBC plus German-language).
         
         Returns:
             Dictionary of feed names and URLs
         """
-        return self.BBC_FEEDS
+        return {**self.BBC_FEEDS, **self.GERMAN_FEEDS}

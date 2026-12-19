@@ -22,6 +22,7 @@ const TOPIC_COLORS = {
     Sociology: '#7d7a3f',     // olive
     Economics: '#8c6a3f',     // bronze
     Arts: '#a3463d',          // brick red
+    'Art History': '#b0743a', // ochre
     Literature: '#6b4f3f',    // umber
     Uncategorized: '#8a7f6a', // taupe
 };
@@ -36,6 +37,15 @@ const PROGRAM_LABELS = {
     analysis: 'Analysis',
     thinking_allowed: 'Thinking Allowed',
     more_or_less: 'More or Less',
+    great_lives: 'Great Lives',
+    free_thinking: 'Free Thinking',
+    art_of_now: 'Art of Now',
+    dlf_kultur_fazit: 'Deutschlandfunk Kultur',
+    dlf_kultur_im_gespraech: 'Deutschlandfunk Kultur',
+    dlf_kultur_lange_nacht: 'Deutschlandfunk Kultur',
+    br2_kulturwelt: 'BR2 Kultur',
+    br2_kulturleben: 'BR2 Kultur',
+    swr2_wissen: 'SWR2 Wissen',
 };
 
 function programLabel(episode) {
@@ -46,6 +56,19 @@ function topicTag(topic) {
     if (!topic || topic === 'Uncategorized') return '';
     const color = TOPIC_COLORS[topic] || TOPIC_COLORS.Uncategorized;
     return `<span class="tag" style="--tag-color: ${color}">${topic}</span>`;
+}
+
+const LANG_LABEL = { de: 'Deutsch' };
+
+function langTag(episode) {
+    const label = LANG_LABEL[episode.lang];
+    return label ? `<span class="tag" style="--tag-color: ${TOPIC_COLORS.Uncategorized}">${label}</span>` : '';
+}
+
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+
+function artistSlug(name) {
+    return name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 function loadHistory() {
@@ -104,6 +127,9 @@ let history = loadHistory();
 let activeStatusFilter = 'all';
 let activeTopicFilter = 'all';
 let activeProgramFilter = 'Reith Lectures';
+let activeGermanFilter = false;
+let activeMovement = 'all';
+let artistsMeta = {};
 let activeTranscriptFilter = 'all';
 let activeQuery = '';
 let currentPage = 1;
@@ -111,6 +137,12 @@ let currentPage = 1;
 const libraryView = document.getElementById('view-library');
 const episodeView = document.getElementById('view-episode');
 const historyView = document.getElementById('view-history');
+const artistsView = document.getElementById('view-artists');
+const artistIndexEl = document.getElementById('artistIndex');
+const artistsEmptyStateEl = document.getElementById('artistsEmptyState');
+const germanFiltersEl = document.getElementById('germanFilters');
+const movementFiltersEl = document.getElementById('movementFilters');
+const episodeArtistsEl = document.getElementById('episodeArtists');
 const episodeListEl = document.getElementById('episodeList');
 const emptyStateEl = document.getElementById('emptyState');
 const historyListEl = document.getElementById('historyList');
@@ -154,6 +186,46 @@ function renderTopicFilters() {
         btn.dataset.topic = topic;
         btn.textContent = `${topic} (${counts[topic]})`;
         topicFiltersEl.appendChild(btn);
+    });
+}
+
+function makePill(label, dataAttr, value, active) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `pill ${active ? 'pill--active' : ''}`;
+    btn.dataset[dataAttr] = value;
+    btn.textContent = label;
+    return btn;
+}
+
+function renderGermanFilters() {
+    // The toggle's count ignores the toggle itself, like the topic pills do.
+    const wasActive = activeGermanFilter;
+    activeGermanFilter = false;
+    const base = filteredEpisodes({ ignoreMovement: true });
+    activeGermanFilter = wasActive;
+    const germanCount = base.filter(e => (e.artists || []).length > 0).length;
+
+    germanFiltersEl.innerHTML = '';
+    germanFiltersEl.appendChild(
+        makePill(`German-Born Artists (${germanCount})`, 'german', 'toggle', activeGermanFilter)
+    );
+
+    movementFiltersEl.hidden = !activeGermanFilter;
+    movementFiltersEl.innerHTML = '';
+    if (!activeGermanFilter) return;
+
+    const german = filteredEpisodes({ ignoreMovement: true });
+    const counts = {};
+    german.forEach(e => {
+        new Set((e.artists || []).map(n => artistsMeta[n]?.movement).filter(Boolean))
+            .forEach(m => { counts[m] = (counts[m] || 0) + 1; });
+    });
+    // Chronological order = order of first appearance in the artist allowlist.
+    const order = [...new Set(Object.values(artistsMeta).map(a => a.movement))];
+    movementFiltersEl.appendChild(makePill(`All Movements (${german.length})`, 'movement', 'all', activeMovement === 'all'));
+    order.filter(m => counts[m]).forEach(m => {
+        movementFiltersEl.appendChild(makePill(`${m} (${counts[m]})`, 'movement', m, activeMovement === m));
     });
 }
 
@@ -201,8 +273,15 @@ function activatePill(container, dataAttr, value) {
     });
 }
 
-function filteredEpisodes({ ignoreTopic = false } = {}) {
+function episodeHasMovement(episode, movement) {
+    return (episode.artists || []).some(name => artistsMeta[name]?.movement === movement);
+}
+
+function filteredEpisodes({ ignoreTopic = false, ignoreMovement = false } = {}) {
     return episodes.filter(e => {
+        const matchesGerman = !activeGermanFilter || (e.artists || []).length > 0;
+        const matchesMovement = ignoreMovement || !activeGermanFilter || activeMovement === 'all'
+            || episodeHasMovement(e, activeMovement);
         const status = getStatus(history, e.id);
         const matchesStatus = activeStatusFilter === 'all' || status === activeStatusFilter;
         const matchesTopic = ignoreTopic || activeTopicFilter === 'all' || e.topic === activeTopicFilter;
@@ -210,12 +289,14 @@ function filteredEpisodes({ ignoreTopic = false } = {}) {
         const matchesTranscript = activeTranscriptFilter === 'all'
             || (activeTranscriptFilter === 'yes' ? !!e.has_transcript : !e.has_transcript);
         const matchesQuery = e.title.toLowerCase().includes(activeQuery.toLowerCase());
-        return matchesStatus && matchesTopic && matchesProgram && matchesTranscript && matchesQuery;
+        return matchesStatus && matchesTopic && matchesProgram && matchesTranscript && matchesQuery
+            && matchesGerman && matchesMovement;
     });
 }
 
 function renderList() {
     renderTopicFilters();
+    renderGermanFilters();
     const list = filteredEpisodes();
     const pageCount = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
     currentPage = Math.min(Math.max(1, currentPage), pageCount);
@@ -233,7 +314,7 @@ function renderList() {
         card.innerHTML = `
             <span class="episode-card__heading">
                 <span class="episode-card__title">${episode.title}</span>
-                ${topicTag(episode.topic)}
+                ${langTag(episode)}${topicTag(episode.topic)}
             </span>
             <span class="episode-card__meta">
                 <span class="status-badge status-badge--${status}">${STATUS_LABEL[status]}</span>
@@ -316,6 +397,7 @@ function loadTranscript(episode) {
     const show = (text, isEmpty) => {
         if (transcriptRequestId !== episode.id) return; // user navigated away
         transcriptBody.textContent = text;
+        transcriptBody.lang = episode.lang || 'en';
         transcriptBody.classList.toggle('transcript--empty', isEmpty);
     };
 
@@ -357,6 +439,8 @@ function renderEpisode(id) {
 
     loadTranscript(episode);
 
+    renderEpisodeArtists(episode);
+
     renderEpisodeNav(episode);
 
     updateStatusBadge(episode.id);
@@ -380,6 +464,76 @@ function renderEpisode(id) {
         history = loadHistory();
         updateStatusBadge(episode.id);
     };
+}
+
+function renderEpisodeArtists(episode) {
+    const names = (episode.artists || []).filter(n => artistsMeta[n]);
+    episodeArtistsEl.hidden = names.length === 0;
+    episodeArtistsEl.querySelectorAll('.artist-chip').forEach(el => el.remove());
+    names.forEach(name => {
+        const chip = document.createElement('a');
+        chip.className = 'artist-chip';
+        chip.href = `#/artists/${artistSlug(name)}`;
+        chip.textContent = name;
+        episodeArtistsEl.appendChild(chip);
+    });
+}
+
+const LINK_LABEL = { born: 'Born in Germany', worked: 'Worked in Germany' };
+
+function renderArtists(targetSlug) {
+    const names = Object.keys(artistsMeta);
+    artistIndexEl.innerHTML = '';
+    artistsEmptyStateEl.hidden = names.length > 0;
+
+    const movements = [...new Set(names.map(n => artistsMeta[n].movement))];
+    movements.forEach((movement, index) => {
+        const group = document.createElement('section');
+        group.className = 'artist-group';
+
+        const title = document.createElement('h2');
+        title.className = 'artist-group__title';
+        const numeral = document.createElement('span');
+        numeral.className = 'artist-group__numeral';
+        numeral.textContent = `${ROMAN[index] || index + 1}.`;
+        title.append(numeral, movement);
+        group.appendChild(title);
+
+        names.filter(n => artistsMeta[n].movement === movement).forEach(name => {
+            const meta = artistsMeta[name];
+            const slug = artistSlug(name);
+            const entry = document.createElement('article');
+            entry.className = `artist-entry ${slug === targetSlug ? 'artist-entry--target' : ''}`;
+            entry.id = `artist-${slug}`;
+
+            const nameEl = document.createElement('h3');
+            nameEl.className = 'artist-entry__name';
+            nameEl.textContent = name;
+
+            const metaEl = document.createElement('p');
+            metaEl.className = 'artist-entry__meta';
+            metaEl.textContent = `${meta.years} · ${LINK_LABEL[meta.link] || ''}`;
+
+            const list = document.createElement('ul');
+            list.className = 'artist-entry__episodes';
+            episodes.filter(e => (e.artists || []).includes(name)).forEach(e => {
+                const item = document.createElement('li');
+                const link = document.createElement('a');
+                link.className = 'artist-entry__link';
+                link.href = `#/episode/${e.id}`;
+                link.textContent = e.lang === 'de' ? `${e.title} (Deutsch)` : e.title;
+                item.appendChild(link);
+                list.appendChild(item);
+            });
+
+            entry.append(nameEl, metaEl, list);
+            group.appendChild(entry);
+        });
+
+        artistIndexEl.appendChild(group);
+    });
+
+    if (targetSlug) document.getElementById(`artist-${targetSlug}`)?.scrollIntoView({ block: 'start' });
 }
 
 function renderHistoryList() {
@@ -406,7 +560,7 @@ function renderHistoryList() {
         card.innerHTML = `
             <span class="episode-card__heading">
                 <span class="episode-card__title">${episode.title}</span>
-                ${topicTag(episode.topic)}
+                ${langTag(episode)}${topicTag(episode.topic)}
             </span>
             <span class="episode-card__meta">
                 <span class="status-badge status-badge--${status}">${STATUS_LABEL[status]}</span>
@@ -434,9 +588,11 @@ function updateStatusBadge(id) {
 function router() {
     const hash = location.hash;
     const episodeMatch = hash.match(/^#\/episode\/(.+)$/);
+    const artistsMatch = hash.match(/^#\/artists(?:\/(.+))?$/);
 
     libraryView.hidden = true;
     historyView.hidden = true;
+    artistsView.hidden = true;
     episodeView.hidden = true;
     audioPlayer.pause();
 
@@ -445,6 +601,11 @@ function router() {
         setActiveNav('library');
         renderEpisode(episodeMatch[1]);
         window.scrollTo(0, 0);
+    } else if (artistsMatch) {
+        artistsView.hidden = false;
+        setActiveNav('artists');
+        renderArtists(artistsMatch[1]);
+        if (!artistsMatch[1]) window.scrollTo(0, 0);
     } else if (hash === '#/history') {
         historyView.hidden = false;
         setActiveNav('history');
@@ -461,7 +622,8 @@ function router() {
 
 navLinks.forEach((link) => {
     link.addEventListener('click', () => {
-        location.hash = link.dataset.view === 'history' ? '#/history' : '#/';
+        const routes = { history: '#/history', artists: '#/artists' };
+        location.hash = routes[link.dataset.view] || '#/';
     });
 });
 
@@ -481,6 +643,8 @@ statsEl.addEventListener('click', (e) => {
         activeTranscriptFilter = 'all';
         activeTopicFilter = 'all';
         activeProgramFilter = 'all';
+        activeGermanFilter = false;
+        activeMovement = 'all';
         activatePill(statusFiltersEl, 'status', 'all');
         activatePill(transcriptFiltersEl, 'transcript', 'all');
     }
@@ -529,6 +693,29 @@ topicFiltersEl.addEventListener('click', (e) => {
     renderList();
 });
 
+germanFiltersEl.addEventListener('click', (e) => {
+    if (!e.target.closest('.pill')) return;
+    activeGermanFilter = !activeGermanFilter;
+    activeMovement = 'all';
+    if (activeGermanFilter) {
+        // German-art episodes are spread across programmes and topics, so
+        // widen both rather than leaving the default programme in place.
+        activeProgramFilter = 'all';
+        activeTopicFilter = 'all';
+        renderProgramFilter();
+    }
+    currentPage = 1;
+    renderList();
+});
+
+movementFiltersEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.pill');
+    if (!btn) return;
+    activeMovement = btn.dataset.movement;
+    currentPage = 1;
+    renderList();
+});
+
 programFilterEl.addEventListener('change', (e) => {
     activeProgramFilter = e.target.value;
     currentPage = 1;
@@ -556,6 +743,7 @@ Promise.all([
         episodes = (data.episodes || []).sort(
             (a, b) => parsePublished(b.published) - parsePublished(a.published)
         );
+        artistsMeta = data.artists || {};
         sharedCompleted = completedData || {};
         router();
     })
