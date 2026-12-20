@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: '0 2 * * 1,4'   # 02:00 UTC every Monday and Thursday
   workflow_dispatch:        # allow manual trigger from GitHub UI
+    inputs:
+      christies_max_lots:
+        description: "Christie's: max new lots this run (scheduled runs use 300)"
+        default: '300'
+      sothebys_max_lots:
+        description: "Sotheby's: max new lots this run (scheduled runs use 50)"
+        default: '50'
+      ketterer_max_lots:
+        description: "Ketterer Kunst: max new lots this run (scheduled runs use 100)"
+        default: '100'
 
 jobs:
   scrape-art:
@@ -32,19 +42,19 @@ jobs:
           UV_INDEX_URL: https://pypi.org/simple/
 
       - name: Run Christie's scraper
-        run: uv run python -m scraper.christies --max-lots 300 --lookback-months 18
+        run: uv run python -m scraper.christies --max-lots ${{ inputs.christies_max_lots || 300 }} --lookback-months 18
         env:
           UV_INDEX_URL: https://pypi.org/simple/
           PYTHONPATH: .
 
       - name: Run Sotheby's scraper
-        run: uv run python -m scraper.sothebys --max-lots 50
+        run: uv run python -m scraper.sothebys --max-lots ${{ inputs.sothebys_max_lots || 50 }}
         env:
           UV_INDEX_URL: https://pypi.org/simple/
           PYTHONPATH: .
 
       - name: Run Ketterer Kunst scraper
-        run: uv run python -m scraper.kettererkunst --max-lots 100 --max-pages 20
+        run: uv run python -m scraper.kettererkunst --max-lots ${{ inputs.ketterer_max_lots || 100 }} --max-pages 20
         env:
           UV_INDEX_URL: https://pypi.org/simple/
           PYTHONPATH: .
