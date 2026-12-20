@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_lots": 4885,
-    "total_artists": 1926,
-    "median_hammer_usd": 81900,
-    "pct_above_estimate": 47.4,
+    "total_lots": 5235,
+    "total_artists": 2135,
+    "median_hammer_usd": 75000,
+    "pct_above_estimate": 47.0,
     "max_ratio": 56.8,
     "sources": [
       "Christie's",
@@ -341,10 +341,10 @@
         }
       ],
       "dataset": {
-        "lot_count": 60,
-        "total_usd": 61033761,
-        "avg_usd": 1017229,
-        "total_label": "$61.03M",
+        "lot_count": 63,
+        "total_usd": 64229423,
+        "avg_usd": 1019515,
+        "total_label": "$64.23M",
         "avg_label": "$1.02M",
         "top_lot": {
           "title": "Homme assis",
@@ -3180,11 +3180,11 @@
         }
       ],
       "dataset": {
-        "lot_count": 10,
-        "total_usd": 7878355,
-        "avg_usd": 1969589,
-        "total_label": "$7.88M",
-        "avg_label": "$1.97M",
+        "lot_count": 11,
+        "total_usd": 8099843,
+        "avg_usd": 1619969,
+        "total_label": "$8.10M",
+        "avg_label": "$1.62M",
         "top_lot": {
           "title": "Femme debout (Poseuse I)",
           "hammer_usd": 5700000,
@@ -8299,6 +8299,60 @@
       }
     },
     {
+      "norm_name": "PAUL KLEE",
+      "display_name": "Paul Klee",
+      "dates": "1879–1940",
+      "nationality": "German-Swiss",
+      "movement": "Expressionism · Abstraction · Bauhaus",
+      "movement_id": "expressionism",
+      "bio": "Paul Klee was one of the most intellectually agile and formally inventive artists of the twentieth century, a German-Swiss painter, printmaker, and theorist whose output of over nine thousand works ranges from tiny watercolour poems to large abstract canvases, all animated by a playful, probing intelligence that made him one of the Bauhaus's most celebrated teachers and a lasting influence on painters, designers, and illustrators worldwide. Born in Münchenbuchsee near Bern to a German music teacher and a Swiss singer, he trained at the Munich Academy and spent a formative year in Italy before gravitating to the Munich avant-garde circle around Kandinsky and Marc, participating in the Blaue Reiter almanac and exhibitions.\n\nKlee's characteristic method is irreducible to any single style: he moved between figuration and abstraction, between irony and lyricism, between the microscopically miniature and the architecturally scaled, using every medium available — oil, watercolour, tempera, gouache, pastel, drawing, and printmaking. His Tunisian journey in 1914 with Macke and Moilliet revealed the power of colour to a painter who had worked primarily in line, producing the famous diary note: 'Colour and I are one. I am a painter.' At the Bauhaus, where he taught from 1921 to 1931, he developed the theoretical texts published as Pedagogical Sketchbook (1925) and Contributions to a Theory of Pictorial Form, which remain among the most searching investigations of visual thinking ever written.\n\nDiagnosed with scleroderma in 1935, a disease that progressively paralysed his hands, Klee responded by developing a new style of bold, simplified line that produced works of unexpected monumental force in his final years.",
+      "famous_works": [
+        {
+          "title": "Twittering Machine (Die Zwitscher-Maschine)",
+          "year": "1922",
+          "notes": "A mechanised bird contraption drawn in pen and watercolour with deadpan wit, now in MoMA and among his most reproduced works."
+        },
+        {
+          "title": "Ad Parnassum",
+          "year": "1932",
+          "notes": "A large mosaic-like composition of coloured squares building toward a pyramidal mountain form, his most sustained investigation of Divisionist colour in architectural space."
+        },
+        {
+          "title": "Senecio (Head of a Man Going Senile)",
+          "year": "1922",
+          "notes": "A circular face of childlike simplicity that captures the dissolution of the self with characteristic Klee-ian blend of humour and pathos."
+        }
+      ],
+      "lesser_known_works": [
+        {
+          "title": "Villa R",
+          "year": "1919",
+          "notes": "An early architectural fantasy in which geometric forms and natural elements are balanced with a formal intelligence that anticipates his Bauhaus work."
+        },
+        {
+          "title": "Insula dulcamara",
+          "year": "1938",
+          "notes": "A late large canvas of bold simplified marks in pink, black, and white made when his hands were already compromised by scleroderma — among his most emotionally exposed works."
+        }
+      ],
+      "dataset": {
+        "lot_count": 11,
+        "total_usd": 2146243,
+        "avg_usd": 195113,
+        "total_label": "$2.15M",
+        "avg_label": "$195k",
+        "top_lot": {
+          "title": "Nördlich-Winterlich",
+          "hammer_usd": 858266,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
+        },
+        "top_ratio_lot": {
+          "title": "mir Hering?!",
+          "ratio": 4.3
+        }
+      }
+    },
+    {
       "norm_name": "GIORGIO DE CHIRICO",
       "display_name": "Giorgio de Chirico",
       "dates": "1888–1978",
@@ -11727,60 +11781,6 @@
         "top_ratio_lot": {
           "title": "Contours in Prime Color Field 原色領域之輪廓",
           "ratio": 0.93
-        }
-      }
-    },
-    {
-      "norm_name": "PAUL KLEE",
-      "display_name": "Paul Klee",
-      "dates": "1879–1940",
-      "nationality": "German-Swiss",
-      "movement": "Expressionism · Abstraction · Bauhaus",
-      "movement_id": "expressionism",
-      "bio": "Paul Klee was one of the most intellectually agile and formally inventive artists of the twentieth century, a German-Swiss painter, printmaker, and theorist whose output of over nine thousand works ranges from tiny watercolour poems to large abstract canvases, all animated by a playful, probing intelligence that made him one of the Bauhaus's most celebrated teachers and a lasting influence on painters, designers, and illustrators worldwide. Born in Münchenbuchsee near Bern to a German music teacher and a Swiss singer, he trained at the Munich Academy and spent a formative year in Italy before gravitating to the Munich avant-garde circle around Kandinsky and Marc, participating in the Blaue Reiter almanac and exhibitions.\n\nKlee's characteristic method is irreducible to any single style: he moved between figuration and abstraction, between irony and lyricism, between the microscopically miniature and the architecturally scaled, using every medium available — oil, watercolour, tempera, gouache, pastel, drawing, and printmaking. His Tunisian journey in 1914 with Macke and Moilliet revealed the power of colour to a painter who had worked primarily in line, producing the famous diary note: 'Colour and I are one. I am a painter.' At the Bauhaus, where he taught from 1921 to 1931, he developed the theoretical texts published as Pedagogical Sketchbook (1925) and Contributions to a Theory of Pictorial Form, which remain among the most searching investigations of visual thinking ever written.\n\nDiagnosed with scleroderma in 1935, a disease that progressively paralysed his hands, Klee responded by developing a new style of bold, simplified line that produced works of unexpected monumental force in his final years.",
-      "famous_works": [
-        {
-          "title": "Twittering Machine (Die Zwitscher-Maschine)",
-          "year": "1922",
-          "notes": "A mechanised bird contraption drawn in pen and watercolour with deadpan wit, now in MoMA and among his most reproduced works."
-        },
-        {
-          "title": "Ad Parnassum",
-          "year": "1932",
-          "notes": "A large mosaic-like composition of coloured squares building toward a pyramidal mountain form, his most sustained investigation of Divisionist colour in architectural space."
-        },
-        {
-          "title": "Senecio (Head of a Man Going Senile)",
-          "year": "1922",
-          "notes": "A circular face of childlike simplicity that captures the dissolution of the self with characteristic Klee-ian blend of humour and pathos."
-        }
-      ],
-      "lesser_known_works": [
-        {
-          "title": "Villa R",
-          "year": "1919",
-          "notes": "An early architectural fantasy in which geometric forms and natural elements are balanced with a formal intelligence that anticipates his Bauhaus work."
-        },
-        {
-          "title": "Insula dulcamara",
-          "year": "1938",
-          "notes": "A late large canvas of bold simplified marks in pink, black, and white made when his hands were already compromised by scleroderma — among his most emotionally exposed works."
-        }
-      ],
-      "dataset": {
-        "lot_count": 9,
-        "total_usd": 637356,
-        "avg_usd": 70817,
-        "total_label": "$637k",
-        "avg_label": "$71k",
-        "top_lot": {
-          "title": "Buntbewegtes an der Lage gemessen",
-          "hammer_usd": 117647,
-          "sale_name": "Evening Sale, Munich"
-        },
-        "top_ratio_lot": {
-          "title": "mir Hering?!",
-          "ratio": 4.3
         }
       }
     },
@@ -18248,6 +18248,33 @@
       }
     },
     {
+      "norm_name": "PIET MONDRIAN",
+      "display_name": "Piet Mondrian",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 4118300,
+        "avg_usd": 2059150,
+        "total_label": "$4.12M",
+        "avg_label": "$2.06M",
+        "top_lot": {
+          "title": "Study I for Broadway Boogie Woogie (recto); Sketch for a Rec",
+          "hammer_usd": 4054800,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
+        },
+        "top_ratio_lot": {
+          "title": "Farmstead Under Oak Trees - Oil Sketch III",
+          "ratio": 0.91
+        }
+      }
+    },
+    {
       "norm_name": "PHILIP GUSTON",
       "display_name": "Philip Guston",
       "dates": "",
@@ -18433,6 +18460,29 @@
       }
     },
     {
+      "norm_name": "AN IMPORTANT WHITE PORCELAIN MOON JAR",
+      "display_name": "An Important White Porcelain Moon Jar",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3186000,
+        "avg_usd": 3186000,
+        "total_label": "$3.19M",
+        "avg_label": "$3.19M",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (18TH CENTURY)",
+          "hammer_usd": 3186000,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "KONRAD KLAPHECK",
       "display_name": "Konrad Klapheck",
       "dates": "",
@@ -18595,6 +18645,29 @@
       }
     },
     {
+      "norm_name": "KATSUSHIKA HOKUSAI",
+      "display_name": "Katsushika Hokusai",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 22,
+        "total_usd": 2842293,
+        "avg_usd": 157905,
+        "total_label": "$2.84M",
+        "avg_label": "$158k",
+        "top_lot": {
+          "title": "Kanagawa oki nami ura (Under the well of the Great Wave off ",
+          "hammer_usd": 2149000,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "PIERRE SOULAGES",
       "display_name": "Pierre Soulages",
       "dates": "",
@@ -18726,6 +18799,29 @@
         "top_ratio_lot": {
           "title": "Vichy (David at the Spa)",
           "ratio": 4.32
+        }
+      }
+    },
+    {
+      "norm_name": "AN EXCEEDINGLY RARE PAIR OF GILT-BRONZE LUOHAN FIGURES",
+      "display_name": "An Exceedingly Rare Pair Of Gilt-Bronze Luohan Figures",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2406400,
+        "avg_usd": 2406400,
+        "total_label": "$2.41M",
+        "avg_label": "$2.41M",
+        "top_lot": {
+          "title": "EARLY MING DYNASTY, 15TH CENTURY",
+          "hammer_usd": 2406400,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -19324,6 +19420,33 @@
       }
     },
     {
+      "norm_name": "JOHN SINGER SARGENT",
+      "display_name": "John Singer Sargent",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 1678305,
+        "avg_usd": 559435,
+        "total_label": "$1.68M",
+        "avg_label": "$559k",
+        "top_lot": {
+          "title": "Portrait of Mrs. Frank Millet",
+          "hammer_usd": 1209675,
+          "sale_name": "Impressionist and Modern Art Day and Works on Paper Sale"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of Mrs. Frank Millet",
+          "ratio": 4.03
+        }
+      }
+    },
+    {
       "norm_name": "JEAN (HANS) ARP",
       "display_name": "Jean (Hans) Arp",
       "dates": "",
@@ -19432,6 +19555,33 @@
       }
     },
     {
+      "norm_name": "UTAGAWA HIROSHIGE",
+      "display_name": "Utagawa Hiroshige",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 44,
+        "total_usd": 1606701,
+        "avg_usd": 39188,
+        "total_label": "$1.61M",
+        "avg_label": "$39k",
+        "top_lot": {
+          "title": "UTAGAWA HIROSHIGE II (1826-1869) AND UTAGAWA KUNISADA (1786-",
+          "hammer_usd": 1079500,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Harima Province: Maiko Beach (Harima, Maiko no hama) | Edo p",
+          "ratio": 2.4
+        }
+      }
+    },
+    {
       "norm_name": "AD REINHARDT",
       "display_name": "Ad Reinhardt",
       "dates": "",
@@ -19509,33 +19659,6 @@
         "top_ratio_lot": {
           "title": "Balltsz and Joel BALLTSZ 和 JOEL",
           "ratio": 1.9
-        }
-      }
-    },
-    {
-      "norm_name": "JOHN SINGER SARGENT",
-      "display_name": "John Singer Sargent",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 1539875,
-        "avg_usd": 769938,
-        "total_label": "$1.54M",
-        "avg_label": "$770k",
-        "top_lot": {
-          "title": "Portrait of Mrs. Frank Millet",
-          "hammer_usd": 1209675,
-          "sale_name": "Impressionist and Modern Art Day and Works on Paper Sale"
-        },
-        "top_ratio_lot": {
-          "title": "Portrait of Mrs. Frank Millet",
-          "ratio": 4.03
         }
       }
     },
@@ -19941,6 +20064,29 @@
         "top_ratio_lot": {
           "title": "Nature morte au livre de Jean Teugels",
           "ratio": 1.9
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE AND IMPRESSIVE LARGE WHITE-GLAZED JAR AND A COVER",
+      "display_name": "A Rare And Impressive Large White-Glazed Jar And A Cover",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1251712,
+        "avg_usd": 1251712,
+        "total_label": "$1.25M",
+        "avg_label": "$1.25M",
+        "top_lot": {
+          "title": "SUI DYNASTY (581-618)",
+          "hammer_usd": 1251712,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -22598,6 +22744,56 @@
       }
     },
     {
+      "norm_name": "JOUNG YOUNG-JU",
+      "display_name": "Joung Young-Ju",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 575250,
+        "avg_usd": 287625,
+        "total_label": "$575k",
+        "avg_label": "$288k",
+        "top_lot": {
+          "title": "High Hills Village 905 高山村 905",
+          "hammer_usd": 480000,
+          "sale_name": "Contemporary Day Auction, NY 2023"
+        },
+        "top_ratio_lot": {
+          "title": "High Hills Village 905 高山村 905",
+          "ratio": 1.37
+        }
+      }
+    },
+    {
+      "norm_name": "AN EXCEPTIONALLY RARE ARCHAIC JADE CARVING OF A TIGER",
+      "display_name": "An Exceptionally Rare Archaic Jade Carving Of A Tiger",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 568960,
+        "avg_usd": 568960,
+        "total_label": "$569k",
+        "avg_label": "$569k",
+        "top_lot": {
+          "title": "LATE EASTERN HAN DYNASTY",
+          "hammer_usd": 568960,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "FRANCESCO GUARDI",
       "display_name": "Francesco Guardi",
       "dates": "",
@@ -22702,29 +22898,6 @@
         "top_ratio_lot": {
           "title": "\"...the event matured, accomplished in sight of all non-exis",
           "ratio": 0.73
-        }
-      }
-    },
-    {
-      "norm_name": "KATSUSHIKA HOKUSAI",
-      "display_name": "Katsushika Hokusai",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 8,
-        "total_usd": 549275,
-        "avg_usd": 78468,
-        "total_label": "$549k",
-        "avg_label": "$78k",
-        "top_lot": {
-          "title": "Standing Beauty",
-          "hammer_usd": 444500,
-          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -22941,6 +23114,29 @@
       }
     },
     {
+      "norm_name": "A FINELY PAINTED BLUE AND WHITE ‘GRAPES’ CHARGER",
+      "display_name": "A Finely Painted Blue And White ‘Grapes’ Charger",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 487680,
+        "avg_usd": 487680,
+        "total_label": "$488k",
+        "avg_label": "$488k",
+        "top_lot": {
+          "title": "YONGLE PERIOD (1403-1425)",
+          "hammer_usd": 487680,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "ASGER JORN",
       "display_name": "Asger Jorn",
       "dates": "",
@@ -23049,33 +23245,6 @@
       }
     },
     {
-      "norm_name": "JOUNG YOUNG-JU",
-      "display_name": "Joung Young-Ju",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 480000,
-        "avg_usd": 480000,
-        "total_label": "$480k",
-        "avg_label": "$480k",
-        "top_lot": {
-          "title": "High Hills Village 905 高山村 905",
-          "hammer_usd": 480000,
-          "sale_name": "Contemporary Day Auction, NY 2023"
-        },
-        "top_ratio_lot": {
-          "title": "High Hills Village 905 高山村 905",
-          "ratio": 1.37
-        }
-      }
-    },
-    {
       "norm_name": "WORKSHOP OF BERNHARD STRIGEL",
       "display_name": "Workshop Of Bernhard Strigel",
       "dates": "",
@@ -23126,6 +23295,33 @@
         "top_ratio_lot": {
           "title": "Musical Chair Suspended as Foucault Pendulum",
           "ratio": 1.52
+        }
+      }
+    },
+    {
+      "norm_name": "GEORGE GROSZ",
+      "display_name": "George Grosz",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 6,
+        "total_usd": 476062,
+        "avg_usd": 79344,
+        "total_label": "$476k",
+        "avg_label": "$79k",
+        "top_lot": {
+          "title": "Pandämonium",
+          "hammer_usd": 401447,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
+        },
+        "top_ratio_lot": {
+          "title": "Allherrscher Eros",
+          "ratio": 1.68
         }
       }
     },
@@ -23778,6 +23974,29 @@
       }
     },
     {
+      "norm_name": "JOSEPH MALLORD WILLIAM TURNER, R.A.",
+      "display_name": "Joseph Mallord William Turner, R.A.",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 415290,
+        "avg_usd": 415290,
+        "total_label": "$415k",
+        "avg_label": "$415k",
+        "top_lot": {
+          "title": "Jerusalem from the Latin Convent",
+          "hammer_usd": 415290,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
+        }
+      }
+    },
+    {
       "norm_name": "ALICE RAHON",
       "display_name": "Alice Rahon",
       "dates": "",
@@ -24040,6 +24259,29 @@
       }
     },
     {
+      "norm_name": "KAWASE HASUI",
+      "display_name": "Kawase Hasui",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 25,
+        "total_usd": 397002,
+        "avg_usd": 15880,
+        "total_label": "$397k",
+        "avg_label": "$16k",
+        "top_lot": {
+          "title": "Yuki no Zojoji (Snow at Zojoji Temple)",
+          "hammer_usd": 152400,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "CARL ANDRE",
       "display_name": "Carl Andre",
       "dates": "",
@@ -24086,6 +24328,52 @@
           "title": "The Grand Canal, Venice",
           "hammer_usd": 67742,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW-GROUND BLUE AND WHITE 'GARDENIA' DISH",
+      "display_name": "A Yellow-Ground Blue And White 'Gardenia' Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 390144,
+        "avg_usd": 390144,
+        "total_label": "$390k",
+        "avg_label": "$390k",
+        "top_lot": {
+          "title": "ZHENGDE SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUBL",
+          "hammer_usd": 390144,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE UNDERGLAZE-BLUE GROUND IRON-RED AND YELLOW-ENAMELLED QUATREFOIL ‘DRAGON’ WASHER",
+      "display_name": "A Rare Underglaze-Blue Ground Iron-Red And Yellow-Enamelled Quatrefoil ‘Dragon’ Washer",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 390144,
+        "avg_usd": 390144,
+        "total_label": "$390k",
+        "avg_label": "$390k",
+        "top_lot": {
+          "title": "LONGQING SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUB",
+          "hammer_usd": 390144,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -24807,6 +25095,29 @@
       }
     },
     {
+      "norm_name": "THE CELEBRATION OF THE HOLY FAMILY’S RETURN FROM MOUNT KAILASH",
+      "display_name": "The Celebration Of The Holy Family’S Return From Mount Kailash",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 342900,
+        "avg_usd": 342900,
+        "total_label": "$343k",
+        "avg_label": "$343k",
+        "top_lot": {
+          "title": "ATTRIBUTED TO SAJNU, INDIA, PUNJAB HILLS, MANDI, CIRCA 1800",
+          "hammer_usd": 342900,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "A GILT COPPER ALLOY FIGURE OF SHAKYAMUNI BUDDHA",
       "display_name": "A Gilt Copper Alloy Figure Of Shakyamuni Buddha",
       "dates": "",
@@ -24907,6 +25218,29 @@
         "top_ratio_lot": {
           "title": "Study for Sleeping Mime",
           "ratio": 1.02
+        }
+      }
+    },
+    {
+      "norm_name": "A YIXING TEAPOT AND COVER",
+      "display_name": "A Yixing Teapot And Cover",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 338125,
+        "avg_usd": 169062,
+        "total_label": "$338k",
+        "avg_label": "$169k",
+        "top_lot": {
+          "title": "LATE MING DYNASTY – EARLY QING DYNASTY",
+          "hammer_usd": 308864,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -26499,6 +26833,29 @@
       }
     },
     {
+      "norm_name": "SESSO TOYO (15TH-16TH CENTURY)",
+      "display_name": "Sesso Toyo (15Th-16Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 254000,
+        "avg_usd": 254000,
+        "total_label": "$254k",
+        "avg_label": "$254k",
+        "top_lot": {
+          "title": "Kishi Monju, Ko Shohei and Chokaro (Manjusri on lion, Huang ",
+          "hammer_usd": 254000,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "GERARD TER BORCH",
       "display_name": "Gerard Ter Borch",
       "dates": "",
@@ -26711,6 +27068,29 @@
       }
     },
     {
+      "norm_name": "A FINE AND RARE WUCAI 'ORCHID' MONTH CUP",
+      "display_name": "A Fine And Rare Wucai 'Orchid' Month Cup",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 243840,
+        "avg_usd": 243840,
+        "total_label": "$244k",
+        "avg_label": "$244k",
+        "top_lot": {
+          "title": "KANGXI SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUBLE",
+          "hammer_usd": 243840,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "ROGER DE LA FRESNAYE",
       "display_name": "Roger De La Fresnaye",
       "dates": "",
@@ -26761,6 +27141,29 @@
         "top_ratio_lot": {
           "title": "Rouge indien (Indian Red Earth)",
           "ratio": 2.42
+        }
+      }
+    },
+    {
+      "norm_name": "AN ILLUSTRATION FROM A RASIKAPRIYA SERIES: THE NAYIKA WATCHES THE MOON RISE AS SHE WAITS FOR HER LOVER",
+      "display_name": "An Illustration From A Rasikapriya Series: The Nayika Watches The Moon Rise As She Waits For Her Lover",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 241300,
+        "avg_usd": 241300,
+        "total_label": "$241k",
+        "avg_label": "$241k",
+        "top_lot": {
+          "title": "INDIA, HIMACHEL PRADESH, GULER, LATE 18TH CENTURY",
+          "hammer_usd": 241300,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -27802,6 +28205,33 @@
       }
     },
     {
+      "norm_name": "OKADA KENZO",
+      "display_name": "Okada Kenzo",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 209550,
+        "avg_usd": 69850,
+        "total_label": "$210k",
+        "avg_label": "$70k",
+        "top_lot": {
+          "title": "Rock",
+          "hammer_usd": 139700,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Rock",
+          "ratio": 19.96
+        }
+      }
+    },
+    {
       "norm_name": "EMMI WHITEHORSE",
       "display_name": "Emmi Whitehorse",
       "dates": "",
@@ -27848,6 +28278,29 @@
           "title": "The Grecian Marriage",
           "hammer_usd": 208026,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ITO SHINSUI",
+      "display_name": "Ito Shinsui",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 4,
+        "total_usd": 207010,
+        "avg_usd": 51752,
+        "total_label": "$207k",
+        "avg_label": "$52k",
+        "top_lot": {
+          "title": "Yujo (Courtesan)",
+          "hammer_usd": 114300,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -27983,6 +28436,29 @@
         "top_ratio_lot": {
           "title": "Le Fils du peintre Micheli",
           "ratio": 2.03
+        }
+      }
+    },
+    {
+      "norm_name": "THREE JADEITE ‘LANDSCAPE’ PLAQUES WITH GILT-BRONZE TWIN-DRAGON STANDS",
+      "display_name": "Three Jadeite ‘Landscape’ Plaques With Gilt-Bronze Twin-Dragon Stands",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 203200,
+        "avg_usd": 203200,
+        "total_label": "$203k",
+        "avg_label": "$203k",
+        "top_lot": {
+          "title": "THREE JADEITE ‘LANDSCAPE’ PLAQUES WITH GILT-BRONZE TWIN-DRAG",
+          "hammer_usd": 203200,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -28145,6 +28621,52 @@
         "top_ratio_lot": {
           "title": "Femme blonde au foulard",
           "ratio": 1.68
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE LARGE GE-TYPE GLAZED HU-FORM VASE",
+      "display_name": "A Rare Large Ge-Type Glazed Hu-Form Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 195072,
+        "avg_usd": 195072,
+        "total_label": "$195k",
+        "avg_label": "$195k",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF T",
+          "hammer_usd": 195072,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE CARVED GREY LIMESTONE FIGURE OF BUDDHA AND STAND",
+      "display_name": "A Large Carved Grey Limestone Figure Of Buddha And Stand",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 195072,
+        "avg_usd": 195072,
+        "total_label": "$195k",
+        "avg_label": "$195k",
+        "top_lot": {
+          "title": "TANG DYNASTY, DATED BY INSCRIPTION TO XIANQING THIRD YEAR (6",
+          "hammer_usd": 195072,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -28434,6 +28956,29 @@
         "top_ratio_lot": {
           "title": "Der blaue Berg",
           "ratio": 1.5
+        }
+      }
+    },
+    {
+      "norm_name": "INOUE YUICHI",
+      "display_name": "Inoue Yuichi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 187960,
+        "avg_usd": 93980,
+        "total_label": "$188k",
+        "avg_label": "$94k",
+        "top_lot": {
+          "title": "Shoku (To belong to, to pay attention to), 1976",
+          "hammer_usd": 101600,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -29448,6 +29993,29 @@
       }
     },
     {
+      "norm_name": "A SMALL ARCHAIC BRONZE VASE",
+      "display_name": "A Small Archaic Bronze Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 162560,
+        "avg_usd": 162560,
+        "total_label": "$163k",
+        "avg_label": "$163k",
+        "top_lot": {
+          "title": "HU, WESTERN ZHOU DYNASTY (1100-771 BC)",
+          "hammer_usd": 162560,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "RICHARD TUTTLE",
       "display_name": "Richard Tuttle",
       "dates": "",
@@ -29521,6 +30089,29 @@
           "title": "The Death of Cleopatra",
           "hammer_usd": 72009,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SAITO YOSHISHIGE",
+      "display_name": "Saito Yoshishige",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 4,
+        "total_usd": 160020,
+        "avg_usd": 40005,
+        "total_label": "$160k",
+        "avg_label": "$40k",
+        "top_lot": {
+          "title": "Work",
+          "hammer_usd": 69850,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -29656,33 +30247,6 @@
         "top_ratio_lot": {
           "title": "Cargador de coles y lechugas (Hombre cargando costal)",
           "ratio": 3.6
-        }
-      }
-    },
-    {
-      "norm_name": "UTAGAWA HIROSHIGE",
-      "display_name": "Utagawa Hiroshige",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 32,
-        "total_usd": 157504,
-        "avg_usd": 5431,
-        "total_label": "$158k",
-        "avg_label": "$5k",
-        "top_lot": {
-          "title": "Kameido ume yashiki (Plum estate, Kameido)",
-          "hammer_usd": 40640,
-          "sale_name": "Japanese and Korean Art"
-        },
-        "top_ratio_lot": {
-          "title": "Harima Province: Maiko Beach (Harima, Maiko no hama) | Edo p",
-          "ratio": 2.4
         }
       }
     },
@@ -30080,6 +30644,29 @@
       }
     },
     {
+      "norm_name": "A FINE JUN PURPLE-SPLASHED SKY-BLUE GLAZED DISH",
+      "display_name": "A Fine Jun Purple-Splashed Sky-Blue Glazed Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 146304,
+        "avg_usd": 146304,
+        "total_label": "$146k",
+        "avg_label": "$146k",
+        "top_lot": {
+          "title": "NORTHERN SONG - JIN DYNASTY (960-1234)",
+          "hammer_usd": 146304,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "MICHEL MAJERUS",
       "display_name": "Michel Majerus",
       "dates": "",
@@ -30373,33 +30960,6 @@
       }
     },
     {
-      "norm_name": "OKADA KENZO",
-      "display_name": "Okada Kenzo",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 139700,
-        "avg_usd": 139700,
-        "total_label": "$140k",
-        "avg_label": "$140k",
-        "top_lot": {
-          "title": "Rock",
-          "hammer_usd": 139700,
-          "sale_name": "Japanese and Korean Art"
-        },
-        "top_ratio_lot": {
-          "title": "Rock",
-          "ratio": 19.96
-        }
-      }
-    },
-    {
       "norm_name": "LOUIS FRATINO",
       "display_name": "Louis Fratino",
       "dates": "",
@@ -30450,6 +31010,75 @@
         "top_ratio_lot": {
           "title": "TANG DYNASTY (618-907)",
           "ratio": 0.35
+        }
+      }
+    },
+    {
+      "norm_name": "A FINE WUCAI 'DRAGON AND PHOENIX' BOWL",
+      "display_name": "A Fine Wucai 'Dragon And Phoenix' Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 138176,
+        "avg_usd": 138176,
+        "total_label": "$138k",
+        "avg_label": "$138k",
+        "top_lot": {
+          "title": "KANGXI SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUBLE",
+          "hammer_usd": 138176,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A FINE YANGCAI ‘BROCADE’ YELLOW-GROUND ‘MEDALLION’ BOWL",
+      "display_name": "A Fine Yangcai ‘Brocade’ Yellow-Ground ‘Medallion’ Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 138176,
+        "avg_usd": 138176,
+        "total_label": "$138k",
+        "avg_label": "$138k",
+        "top_lot": {
+          "title": "DAOGUANG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF T",
+          "hammer_usd": 138176,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "UTAGAWA KUNIYOSHI",
+      "display_name": "Utagawa Kuniyoshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 16,
+        "total_usd": 137160,
+        "avg_usd": 9797,
+        "total_label": "$137k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Oniwakamaru and the Giant Carp",
+          "hammer_usd": 38100,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -30650,6 +31279,52 @@
           "title": "NEPAL, KHASA MALLA KINGDOM, EARLY 14TH CENTURY",
           "hammer_usd": 130048,
           "sale_name": "Indian, Himalayan And Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A DEHUA FIGURE OF GUANYIN",
+      "display_name": "A Dehua Figure Of Guanyin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 130048,
+        "avg_usd": 130048,
+        "total_label": "$130k",
+        "avg_label": "$130k",
+        "top_lot": {
+          "title": "LATE MING DYNASTY, 16TH-EARLY 17TH CENTURY, IMPRESSED HE CHA",
+          "hammer_usd": 130048,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF FINE AND RARE DOUCAI ‘LOTUS’ DISHES",
+      "display_name": "A Pair Of Fine And Rare Doucai ‘Lotus’ Dishes",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 130048,
+        "avg_usd": 130048,
+        "total_label": "$130k",
+        "avg_label": "$130k",
+        "top_lot": {
+          "title": "YONGZHENG SIX-CHARACTER MARKS IN UNDERGLAZE BLUE WITHIN DOUB",
+          "hammer_usd": 130048,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -31039,6 +31714,29 @@
         "top_ratio_lot": {
           "title": "Kommendes Rot",
           "ratio": 1.82
+        }
+      }
+    },
+    {
+      "norm_name": "JOHANN HEINRICH FÜSSLI, HENRY FUSELI, R.A.",
+      "display_name": "Johann Heinrich Füssli, Henry Fuseli, R.A.",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 124587,
+        "avg_usd": 124587,
+        "total_label": "$125k",
+        "avg_label": "$125k",
+        "top_lot": {
+          "title": "Le roi Priam suppliant Achille de lui rendre le corps d'Hect",
+          "hammer_usd": 124587,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
         }
       }
     },
@@ -31725,6 +32423,52 @@
           "title": "Biblia Sacra: Saint Jean le Baptiste (Lucas 1 & Matthaeus 11",
           "hammer_usd": 114300,
           "sale_name": "Impressionist & Modern Works on Paper Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE LONGQUAN CELADON MEIPING",
+      "display_name": "A Large Longquan Celadon Meiping",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 113792,
+        "avg_usd": 113792,
+        "total_label": "$114k",
+        "avg_label": "$114k",
+        "top_lot": {
+          "title": "YONGLE PERIOD (1403-1424)",
+          "hammer_usd": 113792,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE WHITE JADE ARCHAISTIC ‘TAOTIE’ VASE",
+      "display_name": "A Rare White Jade Archaistic ‘Taotie’ Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 113792,
+        "avg_usd": 113792,
+        "total_label": "$114k",
+        "avg_label": "$114k",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER INCISED FANGGU MARK AND OF THE PERIOD",
+          "hammer_usd": 113792,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -32496,6 +33240,29 @@
       }
     },
     {
+      "norm_name": "A JUN SKY-BLUE GLAZED BOWL",
+      "display_name": "A Jun Sky-Blue Glazed Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 105664,
+        "avg_usd": 105664,
+        "total_label": "$106k",
+        "avg_label": "$106k",
+        "top_lot": {
+          "title": "NORTHERN SONG - JIN DYNASTY (960-1234)",
+          "hammer_usd": 105664,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "OTTO GUTFREUND",
       "display_name": "Otto Gutfreund",
       "dates": "",
@@ -32862,29 +33629,6 @@
       }
     },
     {
-      "norm_name": "INOUE YUICHI",
-      "display_name": "Inoue Yuichi",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 101600,
-        "avg_usd": 101600,
-        "total_label": "$102k",
-        "avg_label": "$102k",
-        "top_lot": {
-          "title": "Shoku (To belong to, to pay attention to), 1976",
-          "hammer_usd": 101600,
-          "sale_name": "Japanese and Korean Art"
-        }
-      }
-    },
-    {
       "norm_name": "LASZLO MOHOLY-NAGY",
       "display_name": "Laszlo Moholy-Nagy",
       "dates": "",
@@ -32904,6 +33648,29 @@
           "title": "Drei Elemente",
           "hammer_usd": 101600,
           "sale_name": "Impressionist & Modern Works on Paper Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "A THANGKA OF LHA'I GYALPO",
+      "display_name": "A Thangka Of Lha'I Gyalpo",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 101600,
+        "avg_usd": 101600,
+        "total_label": "$102k",
+        "avg_label": "$102k",
+        "top_lot": {
+          "title": "KING OF THE GODS, TIBET, 18TH CENTURY",
+          "hammer_usd": 101600,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -33686,6 +34453,29 @@
       }
     },
     {
+      "norm_name": "A PARCEL-GILT SILVER ‘FISH AND FLORAL’ BOWL",
+      "display_name": "A Parcel-Gilt Silver ‘Fish And Floral’ Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 94285,
+        "avg_usd": 94285,
+        "total_label": "$94k",
+        "avg_label": "$94k",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 94285,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "CHARLES DICKENS",
       "display_name": "Charles Dickens",
       "dates": "",
@@ -33921,6 +34711,75 @@
       }
     },
     {
+      "norm_name": "A JIAN-TYPE PAPER-CUT RESIST-DECORATED ‘PRUNUS’ TEA BOWL AND A LACQUER STAND",
+      "display_name": "A Jian-Type Paper-Cut Resist-Decorated ‘Prunus’ Tea Bowl And A Lacquer Stand",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 89408,
+        "avg_usd": 89408,
+        "total_label": "$89k",
+        "avg_label": "$89k",
+        "top_lot": {
+          "title": "THE BOWL: SOUTHERN SONG DYANSTY (1127-1279); LACQUER STAND: ",
+          "hammer_usd": 89408,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SUPERB FAMILLE VERTE ‘ROMANCE OF THE THREE KINGDOMS’ VASE",
+      "display_name": "A Superb Famille Verte ‘Romance Of The Three Kingdoms’ Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 89408,
+        "avg_usd": 89408,
+        "total_label": "$89k",
+        "avg_label": "$89k",
+        "top_lot": {
+          "title": "KANGXI PERIOD (1662-1722)",
+          "hammer_usd": 89408,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE STANDING FIGURE OF BUDDHA SAKYAMUNI",
+      "display_name": "A Gilt-Bronze Standing Figure Of Buddha Sakyamuni",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 89408,
+        "avg_usd": 89408,
+        "total_label": "$89k",
+        "avg_label": "$89k",
+        "top_lot": {
+          "title": "QIANLONG PERIOD (1736-1795)",
+          "hammer_usd": 89408,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "BILL TRAYLOR (C. 1853-1949)",
       "display_name": "Bill Traylor (C. 1853-1949)",
       "dates": "",
@@ -34133,6 +34992,29 @@
         "top_ratio_lot": {
           "title": "7 Maidens",
           "ratio": 0.89
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER FIGURE OF THE FIFTH SHARMAPA",
+      "display_name": "A Silver Figure Of The Fifth Sharmapa",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 88900,
+        "avg_usd": 88900,
+        "total_label": "$89k",
+        "avg_label": "$89k",
+        "top_lot": {
+          "title": "KONCHOK YANGLAK, TIBET, 17TH CENTURY",
+          "hammer_usd": 88900,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -34688,6 +35570,52 @@
       }
     },
     {
+      "norm_name": "A SANCAI AND BLUE-GLAZED POTTERY FIGURE OF A SEATED LION",
+      "display_name": "A Sancai And Blue-Glazed Pottery Figure Of A Seated Lion",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 81280,
+        "avg_usd": 81280,
+        "total_label": "$81k",
+        "avg_label": "$81k",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 81280,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE YAOZHOU CELADON CUP STAND",
+      "display_name": "A Rare Yaozhou Celadon Cup Stand",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 81280,
+        "avg_usd": 81280,
+        "total_label": "$81k",
+        "avg_label": "$81k",
+        "top_lot": {
+          "title": "NORTHERN SONG-JIN DYNASTY (960-1234)",
+          "hammer_usd": 81280,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALFRED RETH",
       "display_name": "Alfred Reth",
       "dates": "",
@@ -34873,6 +35801,29 @@
         "top_ratio_lot": {
           "title": "Nocturne",
           "ratio": 1.31
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE WHITE-GLAZED JAR",
+      "display_name": "A Large White-Glazed Jar",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 78029,
+        "avg_usd": 78029,
+        "total_label": "$78k",
+        "avg_label": "$78k",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 78029,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -35158,6 +36109,29 @@
       }
     },
     {
+      "norm_name": "AN ILLUSTRATION FROM THE HARIVAMSA: NARADA WARNS KAMSA",
+      "display_name": "An Illustration From The Harivamsa: Narada Warns Kamsa",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 76200,
+        "avg_usd": 76200,
+        "total_label": "$76k",
+        "avg_label": "$76k",
+        "top_lot": {
+          "title": "ATTRIBUTED TO PURKHU, INDIA, KANGRA, CIRCA 1800-1820",
+          "hammer_usd": 76200,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "ERNST YOHJI JAEGER",
       "display_name": "Ernst Yohji Jaeger",
       "dates": "",
@@ -35347,33 +36321,6 @@
       }
     },
     {
-      "norm_name": "GEORGE GROSZ",
-      "display_name": "George Grosz",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 5,
-        "total_usd": 74615,
-        "avg_usd": 14923,
-        "total_label": "$75k",
-        "avg_label": "$15k",
-        "top_lot": {
-          "title": "Im Bordell",
-          "hammer_usd": 45161,
-          "sale_name": "Impressionist and Modern Art Day and Works on Paper Sale"
-        },
-        "top_ratio_lot": {
-          "title": "Allherrscher Eros",
-          "ratio": 1.68
-        }
-      }
-    },
-    {
       "norm_name": "ENGLISH SCHOOL",
       "display_name": "English School",
       "dates": "",
@@ -35393,6 +36340,75 @@
           "title": "CIRCA 1760, View of Green Park from Piccadilly, London, with",
           "hammer_usd": 41605,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE DING PERSIMMON-GLAZED CUP STAND",
+      "display_name": "A Rare Ding Persimmon-Glazed Cup Stand",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 73152,
+        "avg_usd": 73152,
+        "total_label": "$73k",
+        "avg_label": "$73k",
+        "top_lot": {
+          "title": "NORTHERN SONG DYNASTY (960-1127)",
+          "hammer_usd": 73152,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE MING-STYLE BLUE AND WHITE 'MELON' DISH",
+      "display_name": "A Large Ming-Style Blue And White 'Melon' Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 73152,
+        "avg_usd": 73152,
+        "total_label": "$73k",
+        "avg_label": "$73k",
+        "top_lot": {
+          "title": "YONGZHENG PERIOD (1723-1735)",
+          "hammer_usd": 73152,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF IMPERIAL FURONG SOAPSTONE 'QILIN' SQUARE SEALS",
+      "display_name": "A Pair Of Imperial Furong Soapstone 'Qilin' Square Seals",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 73152,
+        "avg_usd": 73152,
+        "total_label": "$73k",
+        "avg_label": "$73k",
+        "top_lot": {
+          "title": "KANGXI PERIOD (1662-1722)",
+          "hammer_usd": 73152,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -35470,6 +36486,33 @@
         "top_ratio_lot": {
           "title": "Gao Jianfu, Calligraphy Inscription",
           "ratio": 0.94
+        }
+      }
+    },
+    {
+      "norm_name": "YOSHIDA HIROSHI",
+      "display_name": "Yoshida Hiroshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 11,
+        "total_usd": 70057,
+        "avg_usd": 6369,
+        "total_label": "$70k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "Hansen asa (Sailing boat morning)",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Sailboats: Mist (Hansen, kiri) | Taisho period, early 20th c",
+          "ratio": 2.2
         }
       }
     },
@@ -35659,6 +36702,52 @@
         "top_ratio_lot": {
           "title": "Premiere Enfance",
           "ratio": 2.79
+        }
+      }
+    },
+    {
+      "norm_name": "AN EARTHENWARE SCULPTURE OF A WOMAN (SHAKOKI DOGU)",
+      "display_name": "An Earthenware Sculpture Of A Woman (Shakoki Dogu)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 69850,
+        "avg_usd": 69850,
+        "total_label": "$70k",
+        "avg_label": "$70k",
+        "top_lot": {
+          "title": "LATE JOMON PERIOD (5TH-3RD CENTURY BCE)",
+          "hammer_usd": 69850,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL GILT-BRONZE FIGURE OF ELEVEN-HEADED AVALOKITESVARA",
+      "display_name": "A Small Gilt-Bronze Figure Of Eleven-Headed Avalokitesvara",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 68275,
+        "avg_usd": 68275,
+        "total_label": "$68k",
+        "avg_label": "$68k",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 68275,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -35890,6 +36979,75 @@
         "top_ratio_lot": {
           "title": "No title",
           "ratio": 2.64
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE BLUE-GLAZED BOX AND COVER",
+      "display_name": "A Rare Blue-Glazed Box And Cover",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 65024,
+        "avg_usd": 65024,
+        "total_label": "$65k",
+        "avg_label": "$65k",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 65024,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A MOULDED DING 'FISH AND LOTUS POND' BOWL",
+      "display_name": "A Moulded Ding 'Fish And Lotus Pond' Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 65024,
+        "avg_usd": 65024,
+        "total_label": "$65k",
+        "avg_label": "$65k",
+        "top_lot": {
+          "title": "NORTHERN SONG DYNASTY (960-1127)",
+          "hammer_usd": 65024,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A DOUCAI 'MAGPIE AND PRUNUS' DISH",
+      "display_name": "A Doucai 'Magpie And Prunus' Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 65024,
+        "avg_usd": 65024,
+        "total_label": "$65k",
+        "avg_label": "$65k",
+        "top_lot": {
+          "title": "KANGXI SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUBLE",
+          "hammer_usd": 65024,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -36472,33 +37630,6 @@
       }
     },
     {
-      "norm_name": "PIET MONDRIAN",
-      "display_name": "Piet Mondrian",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 63500,
-        "avg_usd": 63500,
-        "total_label": "$64k",
-        "avg_label": "$64k",
-        "top_lot": {
-          "title": "Farmstead Under Oak Trees - Oil Sketch III",
-          "hammer_usd": 63500,
-          "sale_name": "Modern Day Auction L26007"
-        },
-        "top_ratio_lot": {
-          "title": "Farmstead Under Oak Trees - Oil Sketch III",
-          "ratio": 0.91
-        }
-      }
-    },
-    {
       "norm_name": "EDMUND DE WAAL",
       "display_name": "Edmund De Waal",
       "dates": "",
@@ -36595,6 +37726,52 @@
           "title": "SIGNED ITTOSAI KANEYASU MASATOSHI (KANEYASU MASATOSHI; B. 18",
           "hammer_usd": 63500,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AN ILLUSTRATION FROM THE RAZMNAMA: THE GODS IN SEARCH FOR THE SACRED FIRE",
+      "display_name": "An Illustration From The Razmnama: The Gods In Search For The Sacred Fire",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 63500,
+        "avg_usd": 63500,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "SIGNED NARAYAN, SON OF KHEM KARAN, INDIA, MUGHAL PERIOD, CIR",
+          "hammer_usd": 63500,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A VAJRABHAIRAVA MANDALA",
+      "display_name": "A Vajrabhairava Mandala",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 63500,
+        "avg_usd": 63500,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "CENTRAL TIBET, 16TH CENTURY",
+          "hammer_usd": 63500,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -36699,6 +37876,52 @@
           "title": "KASHMIR OR SPITI VALLEY, CIRCA 11TH CENTURY",
           "hammer_usd": 61773,
           "sale_name": "Indian, Himalayan And Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE SPINACH-GREEN JADE 'TWIN FISH' WASHER",
+      "display_name": "A Rare Spinach-Green Jade 'Twin Fish' Washer",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 61773,
+        "avg_usd": 61773,
+        "total_label": "$62k",
+        "avg_label": "$62k",
+        "top_lot": {
+          "title": "QIANLONG INCISED FOUR-CHARACTER MARK IN GILT AND OF THE PERI",
+          "hammer_usd": 61773,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TSUKIOKA YOSHITOSHI",
+      "display_name": "Tsukioka Yoshitoshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 61722,
+        "avg_usd": 20574,
+        "total_label": "$62k",
+        "avg_label": "$21k",
+        "top_lot": {
+          "title": "Tsuki hyakushi (One hundred aspects of the moon)",
+          "hammer_usd": 50800,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -37300,6 +38523,29 @@
       }
     },
     {
+      "norm_name": "AN IMPERIAL THANGKA DEPICTING ARHAT BAKULA",
+      "display_name": "An Imperial Thangka Depicting Arhat Bakula",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 57150,
+        "avg_usd": 57150,
+        "total_label": "$57k",
+        "avg_label": "$57k",
+        "top_lot": {
+          "title": "QING DYNASTY, QIANLONG PERIOD, CIRCA 1794",
+          "hammer_usd": 57150,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "JULES OLITSKI",
       "display_name": "Jules Olitski",
       "dates": "",
@@ -37350,6 +38596,29 @@
         "top_ratio_lot": {
           "title": "\"Kornblut\" Cabinet",
           "ratio": 1.0
+        }
+      }
+    },
+    {
+      "norm_name": "A MOTTLED GREYISH JADE 'DRAGON' PLAQUE",
+      "display_name": "A Mottled Greyish Jade 'Dragon' Plaque",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 56896,
+        "avg_usd": 56896,
+        "total_label": "$57k",
+        "avg_label": "$57k",
+        "top_lot": {
+          "title": "WESTERN ZHOU DYNASTY, C. 1100-771 BC",
+          "hammer_usd": 56896,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -38517,6 +39786,75 @@
       }
     },
     {
+      "norm_name": "THE HOLY FAMILY'S DESCENT FROM THE HIMALAYAS",
+      "display_name": "The Holy Family'S Descent From The Himalayas",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 50800,
+        "avg_usd": 50800,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "STYLE OF SAJNU, INDIA, PUNJAB HILLS, MANDI, 1810-1820",
+          "hammer_usd": 50800,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A GRAY AND WHITE FALCON ON A RED PERCH",
+      "display_name": "A Gray And White Falcon On A Red Perch",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 50800,
+        "avg_usd": 50800,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "INDIA, MUGHAL PERIOD, CIRCA 1620",
+          "hammer_usd": 50800,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAGE FROM A DISPERSED HISTORICAL MANUSCRIPT: A PRINCE AND HIS ROYAL ARMY RECEIVING TRIBUTE BEFORE A WALLED CITY",
+      "display_name": "A Page From A Dispersed Historical Manuscript: A Prince And His Royal Army Receiving Tribute Before A Walled City",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 50800,
+        "avg_usd": 50800,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "ATTRIBUTED TO SUR DAS, INSCRIBED MIR KALAN, INDIA, MUGHAL PE",
+          "hammer_usd": 50800,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALINA SZAPOCZNIKOW",
       "display_name": "Alina Szapocznikow",
       "dates": "",
@@ -38613,6 +39951,52 @@
         "top_ratio_lot": {
           "title": "Mrs. Starlite Walker",
           "ratio": 1.61
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL JIAN TEA CUP",
+      "display_name": "A Small Jian Tea Cup",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48768,
+        "avg_usd": 48768,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "SOUTHERN SONG DYNASTY (1127-1279)",
+          "hammer_usd": 48768,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A VERY RARE GILT-BRONZE 'TORTOISE' SEAL",
+      "display_name": "A Very Rare Gilt-Bronze 'Tortoise' Seal",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48768,
+        "avg_usd": 48768,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "WESTERN HAN DYNASTY (206 BC - AD 8)",
+          "hammer_usd": 48768,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -38960,6 +40344,75 @@
       }
     },
     {
+      "norm_name": "A RED SANDSTONE STELE OF UMA-MAHESHVARA",
+      "display_name": "A Red Sandstone Stele Of Uma-Maheshvara",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48260,
+        "avg_usd": 48260,
+        "total_label": "$48k",
+        "avg_label": "$48k",
+        "top_lot": {
+          "title": "INDIA, MADHYA PRADESH, 11TH CENTURY",
+          "hammer_usd": 48260,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ANONYMOUS (MID-LATE 18TH CENTURY)",
+      "display_name": "Anonymous (Mid-Late 18Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48260,
+        "avg_usd": 48260,
+        "total_label": "$48k",
+        "avg_label": "$48k",
+        "top_lot": {
+          "title": "Maps of the World and Japan",
+          "hammer_usd": 48260,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "SHIBATA ZESHIN",
+      "display_name": "Shibata Zeshin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48260,
+        "avg_usd": 48260,
+        "total_label": "$48k",
+        "avg_label": "$48k",
+        "top_lot": {
+          "title": "The Four Elegant Pastimes",
+          "hammer_usd": 48260,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "FRITS THAULOW (OSLO 1847-1906 VOLENDAM)",
       "display_name": "Frits Thaulow (Oslo 1847-1906 Volendam)",
       "dates": "",
@@ -38979,29 +40432,6 @@
           "title": "La Chapelle de Lillebonne, neige",
           "hammer_usd": 24194,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
-        }
-      }
-    },
-    {
-      "norm_name": "UTAGAWA KUNIYOSHI",
-      "display_name": "Utagawa Kuniyoshi",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 12,
-        "total_usd": 48133,
-        "avg_usd": 4813,
-        "total_label": "$48k",
-        "avg_label": "$5k",
-        "top_lot": {
-          "title": "Hito katamatte hito ni naru (Men come together to make a man",
-          "hammer_usd": 13970,
-          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -39164,6 +40594,33 @@
       }
     },
     {
+      "norm_name": "SUGIMOTO HIROSHI",
+      "display_name": "Sugimoto Hiroshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 46830,
+        "avg_usd": 15610,
+        "total_label": "$47k",
+        "avg_label": "$16k",
+        "top_lot": {
+          "title": "Ligurian Sea, Saviore",
+          "hammer_usd": 20160,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "South Bay Drive-In, San Diego, 1993",
+          "ratio": 1.65
+        }
+      }
+    },
+    {
       "norm_name": "RANA BEGUM",
       "display_name": "Rana Begum",
       "dates": "",
@@ -39264,6 +40721,75 @@
         "top_ratio_lot": {
           "title": "Composition",
           "ratio": 3.05
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE ‘FISH AND LOTUS POND’ JARDINIÈRE",
+      "display_name": "A Blue And White ‘Fish And Lotus Pond’ Jardinière",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 45517,
+        "avg_usd": 45517,
+        "total_label": "$46k",
+        "avg_label": "$46k",
+        "top_lot": {
+          "title": "WANLI PERIOD (1573-1619)",
+          "hammer_usd": 45517,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE ALBARELLO JAR AND COVER",
+      "display_name": "A Blue And White Albarello Jar And Cover",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 45517,
+        "avg_usd": 45517,
+        "total_label": "$46k",
+        "avg_label": "$46k",
+        "top_lot": {
+          "title": "QING DYNASTY, 18TH CENTURY",
+          "hammer_usd": 45517,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE CLOISONNÉ ENAMEL TRIPLE-GOURD VASE",
+      "display_name": "A Large Cloisonné Enamel Triple-Gourd Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 45517,
+        "avg_usd": 45517,
+        "total_label": "$46k",
+        "avg_label": "$46k",
+        "top_lot": {
+          "title": "QING DYNASTY, 18TH CENTURY",
+          "hammer_usd": 45517,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -40697,6 +42223,33 @@
       }
     },
     {
+      "norm_name": "SUZUKI HARUNOBU",
+      "display_name": "Suzuki Harunobu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 38395,
+        "avg_usd": 12798,
+        "total_label": "$38k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "Kagurazuki (Eleventh month)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Young couple with auspicious New Year dream symbols: Mount F",
+          "ratio": 0.88
+        }
+      }
+    },
+    {
       "norm_name": "HERMANN NITSCH",
       "display_name": "Hermann Nitsch",
       "dates": "",
@@ -40936,6 +42489,29 @@
       }
     },
     {
+      "norm_name": "A GILT-COPPER FIGURE OF HEVAJRA",
+      "display_name": "A Gilt-Copper Figure Of Hevajra",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 38100,
+        "avg_usd": 38100,
+        "total_label": "$38k",
+        "avg_label": "$38k",
+        "top_lot": {
+          "title": "NEPAL, 15TH-16TH CENTURY",
+          "hammer_usd": 38100,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "MARY ABBOTT",
       "display_name": "Mary Abbott",
       "dates": "",
@@ -41044,6 +42620,29 @@
       }
     },
     {
+      "norm_name": "A WOOD PAGODA FROM THE SET OF 'ONE MILLION PAGODAS' (HYAKUMANTO)",
+      "display_name": "A Wood Pagoda From The Set Of 'One Million Pagodas' (Hyakumanto)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 36830,
+        "avg_usd": 18415,
+        "total_label": "$37k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "NARA PERIOD (8TH CENTURY)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "KARL HARTUNG",
       "display_name": "Karl Hartung",
       "dates": "",
@@ -41067,33 +42666,6 @@
         "top_ratio_lot": {
           "title": "Kleine Liegende mit aufgestütztem Kopf",
           "ratio": 1.47
-        }
-      }
-    },
-    {
-      "norm_name": "SUGIMOTO HIROSHI",
-      "display_name": "Sugimoto Hiroshi",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 36670,
-        "avg_usd": 18335,
-        "total_label": "$37k",
-        "avg_label": "$18k",
-        "top_lot": {
-          "title": "Ligurian Sea, Saviore",
-          "hammer_usd": 20160,
-          "sale_name": "Japanese and Korean Art"
-        },
-        "top_ratio_lot": {
-          "title": "South Bay Drive-In, San Diego, 1993",
-          "ratio": 1.65
         }
       }
     },
@@ -41229,6 +42801,52 @@
         "top_ratio_lot": {
           "title": "Fütterung",
           "ratio": 2.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN ILLUSTRATION FROM THE BHAGAVATA PURANA: KRISHNA PREPARES TO SLAY KANSA",
+      "display_name": "An Illustration From The Bhagavata Purana: Krishna Prepares To Slay Kansa",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 35560,
+        "avg_usd": 35560,
+        "total_label": "$36k",
+        "avg_label": "$36k",
+        "top_lot": {
+          "title": "INDIA, BIKANER, CIRCA 1600-1610",
+          "hammer_usd": 35560,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT COPPER ALLOY FIGURE OF PADMAPANI",
+      "display_name": "A Gilt Copper Alloy Figure Of Padmapani",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 35560,
+        "avg_usd": 35560,
+        "total_label": "$36k",
+        "avg_label": "$36k",
+        "top_lot": {
+          "title": "TIBET, 16TH CENTURY",
+          "hammer_usd": 35560,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -41803,6 +43421,75 @@
       }
     },
     {
+      "norm_name": "AN ILLUSTRATION TO A RAGAMALA SERIES: RAGINI BHAIRAVI",
+      "display_name": "An Illustration To A Ragamala Series: Ragini Bhairavi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 33020,
+        "avg_usd": 33020,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "SIGNED FATH CHAND, INDIA, LATE MUGHAL PERIOD, AWADH, CIRCA 1",
+          "hammer_usd": 33020,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLACKSTONE STELE OF VISHNU ANANTASAYANA",
+      "display_name": "A Blackstone Stele Of Vishnu Anantasayana",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 33020,
+        "avg_usd": 33020,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "NORTHEASTERN INDIA, PALA PERIOD, 11TH-12TH CENTURY",
+          "hammer_usd": 33020,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A COPPER ALLOY FIGURE OF SHADAKSHARI LOKESHVARA",
+      "display_name": "A Copper Alloy Figure Of Shadakshari Lokeshvara",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 33020,
+        "avg_usd": 33020,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "CENTRAL TIBET, TSANG PROVINCE, 15TH-16TH CENTURY",
+          "hammer_usd": 33020,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "ANITA RÉE",
       "display_name": "Anita Rée",
       "dates": "",
@@ -41826,6 +43513,29 @@
         "top_ratio_lot": {
           "title": "Knabe mit Kaninchen",
           "ratio": 1.65
+        }
+      }
+    },
+    {
+      "norm_name": "A VERY RARE GILT-BRONZE ‘SERPENT’ SEAL",
+      "display_name": "A Very Rare Gilt-Bronze ‘Serpent’ Seal",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32512,
+        "avg_usd": 32512,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "WESTERN HAN DYNASTY (206 BC - AD 8)",
+          "hammer_usd": 32512,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -42619,6 +44329,75 @@
           "title": "White and purple irises, tulips and other flowers, in a vase",
           "hammer_usd": 30480,
           "sale_name": "Old Master Paintings and Sculpture Part II"
+        }
+      }
+    },
+    {
+      "norm_name": "KRISHNA HOLDING UP MOUNT GORVARDHAN",
+      "display_name": "Krishna Holding Up Mount Gorvardhan",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30480,
+        "avg_usd": 30480,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "INDIA, RAJASTHAN, NATHDWARA, LATE 19TH CENTURY",
+          "hammer_usd": 30480,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A WOOD SCULPTURE OF BISHAMONTEN (VAISRAVANA)",
+      "display_name": "A Wood Sculpture Of Bishamonten (Vaisravana)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30480,
+        "avg_usd": 30480,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "HEIAN PERIOD (11TH CENTURY)",
+          "hammer_usd": 30480,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF GOLD-INLAID SILVER VASES OF SUMA AKASHI, MEIJI-TAISHO PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Pair Of Gold-Inlaid Silver Vases Of Suma Akashi, Meiji-Taisho Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30480,
+        "avg_usd": 30480,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "ONE SIGNED KAGAWA KATSUHIRO SAKU AND SEALED HIRO, THE OTHER ",
+          "hammer_usd": 30480,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -43502,6 +45281,52 @@
       }
     },
     {
+      "norm_name": "THE TAMING OF WILD ELEPHANTS",
+      "display_name": "The Taming Of Wild Elephants",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 27940,
+        "avg_usd": 27940,
+        "total_label": "$28k",
+        "avg_label": "$28k",
+        "top_lot": {
+          "title": "INDIA, DECCAN, HYDERABAD, 18TH CENTURY",
+          "hammer_usd": 27940,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A ROYAL COUPLE CELEBRATING HOLI",
+      "display_name": "A Royal Couple Celebrating Holi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 27940,
+        "avg_usd": 27940,
+        "total_label": "$28k",
+        "avg_label": "$28k",
+        "top_lot": {
+          "title": "NORTH INDIA, LATE MUGHAL PERIOD, AWADH, LATE 18TH CENTURY",
+          "hammer_usd": 27940,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "MARUYAMA OKYO",
       "display_name": "Maruyama Okyo",
       "dates": "",
@@ -43575,33 +45400,6 @@
         "top_ratio_lot": {
           "title": "Sans titre (L'homme à la carafe)",
           "ratio": 1.85
-        }
-      }
-    },
-    {
-      "norm_name": "SUZUKI HARUNOBU",
-      "display_name": "Suzuki Harunobu",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 27600,
-        "avg_usd": 13800,
-        "total_label": "$28k",
-        "avg_label": "$14k",
-        "top_lot": {
-          "title": "Kagurazuki (Eleventh month)",
-          "hammer_usd": 25400,
-          "sale_name": "Japanese and Korean Art"
-        },
-        "top_ratio_lot": {
-          "title": "Young couple with auspicious New Year dream symbols: Mount F",
-          "ratio": 0.88
         }
       }
     },
@@ -44203,6 +46001,33 @@
       }
     },
     {
+      "norm_name": "SHINODA TOKO",
+      "display_name": "Shinoda Toko",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 4,
+        "total_usd": 25550,
+        "avg_usd": 8517,
+        "total_label": "$26k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Genji",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Untitled",
+          "ratio": 0.93
+        }
+      }
+    },
+    {
       "norm_name": "WOLFGANG LAIB",
       "display_name": "Wolfgang Laib",
       "dates": "",
@@ -44480,6 +46305,75 @@
       }
     },
     {
+      "norm_name": "A MAIDEN WITH MANGOES",
+      "display_name": "A Maiden With Mangoes",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "INDIA, DECCAN, GOLCONDA, CIRCA 1680",
+          "hammer_usd": 25400,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AN ILLUSTRATION TO A DEVI MAHATMYA SERIES: THE GODS APPEAL TO THE GREAT DEVI FOR HELP",
+      "display_name": "An Illustration To A Devi Mahatmya Series: The Gods Appeal To The Great Devi For Help",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "INDIA, KANGRA OR GULER, 1810-1820",
+          "hammer_usd": 25400,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ITO JAKUCHU",
+      "display_name": "Ito Jakuchu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "Rooster and Branch",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ANDRÉ BRETON",
       "display_name": "André Breton",
       "dates": "",
@@ -44557,6 +46451,121 @@
         "top_ratio_lot": {
           "title": "Bouquet d'œillets et tulipes",
           "ratio": 0.91
+        }
+      }
+    },
+    {
+      "norm_name": "A CIZHOU CARVED 'PEONY' PILLOW",
+      "display_name": "A Cizhou Carved 'Peony' Pillow",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24384,
+        "avg_usd": 24384,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "NORTHERN SONG-JIN DYNASTY (960-1234)",
+          "hammer_usd": 24384,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A FAHUA ‘EIGHT IMMORTALS AND SHOULAO’ JAR",
+      "display_name": "A Fahua ‘Eight Immortals And Shoulao’ Jar",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24384,
+        "avg_usd": 24384,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "MING DYNASTY, 15TH-16TH CENTURY",
+          "hammer_usd": 24384,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE-GLAZED ANHUA-DECORATED 'DRAGON' STEM BOWL",
+      "display_name": "A White-Glazed Anhua-Decorated 'Dragon' Stem Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24384,
+        "avg_usd": 24384,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER INCISED MARK WITHIN A DOUBLE CIRCLE A",
+          "hammer_usd": 24384,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW JADE 'THREE FRIENDS OF WINTER' CARVING",
+      "display_name": "A Yellow Jade 'Three Friends Of Winter' Carving",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24384,
+        "avg_usd": 24384,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "QING DYNASTY, 18TH-19TH CENTURY",
+          "hammer_usd": 24384,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED AMBER LOTUS LEAF-FORM WASHER",
+      "display_name": "A Carved Amber Lotus Leaf-Form Washer",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24384,
+        "avg_usd": 24384,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 24384,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -44823,6 +46832,52 @@
       }
     },
     {
+      "norm_name": "AN ILLUSTRATION TO THE SHAHNAMA: RUSTAM LASSOS HIS STEED RAKHSH",
+      "display_name": "An Illustration To The Shahnama: Rustam Lassos His Steed Rakhsh",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24130,
+        "avg_usd": 24130,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "INDIA, MUGHAL PERIOD, CIRCA 1590-1595",
+          "hammer_usd": 24130,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RED GROUND THANGKA OF AMITAYUS",
+      "display_name": "A Red Ground Thangka Of Amitayus",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24130,
+        "avg_usd": 24130,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "TIBET, 18TH CENTURY",
+          "hammer_usd": 24130,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "PAMELA PHATSIMO SUNSTRUM",
       "display_name": "Pamela Phatsimo Sunstrum",
       "dates": "",
@@ -44900,6 +46955,33 @@
         "top_ratio_lot": {
           "title": "Floor Lamp",
           "ratio": 0.94
+        }
+      }
+    },
+    {
+      "norm_name": "NGUYEN VAN RO",
+      "display_name": "Nguyen Van Ro",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23980,
+        "avg_usd": 23980,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "Landscape",
+          "hammer_usd": 23980,
+          "sale_name": "Asian Art / 5000 Years"
+        },
+        "top_ratio_lot": {
+          "title": "Landscape",
+          "ratio": 0.8
         }
       }
     },
@@ -45058,6 +47140,98 @@
         "top_ratio_lot": {
           "title": "Maame Eskwami",
           "ratio": 1.52
+        }
+      }
+    },
+    {
+      "norm_name": "A STUCCO FIGURE OF BUDDHA",
+      "display_name": "A Stucco Figure Of Buddha",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22860,
+        "avg_usd": 22860,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "ANCIENT REGION OF GANDHARA, 5TH-6TH CENTURY",
+          "hammer_usd": 22860,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "NAKANO KIMEI",
+      "display_name": "Nakano Kimei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22860,
+        "avg_usd": 22860,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "Pine Trees and Mount Fuji",
+          "hammer_usd": 22860,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CLOISONNÉ ENAMEL AND SOFT-METAL-INLAID SILVER AND SHAKUDO VASE, MEIJI PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Cloisonné Enamel And Soft-Metal-Inlaid Silver And Shakudo Vase, Meiji Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22860,
+        "avg_usd": 22860,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "SEALED TAKASAKI (TAKASAKI KOICHI)",
+          "hammer_usd": 22860,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE-AND-WHITE AND IRON DECORATED HAETAE-SHAPE PORCELAN WATER DROPPER",
+      "display_name": "A Blue-And-White And Iron Decorated Haetae-Shape Porcelan Water Dropper",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22860,
+        "avg_usd": 22860,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (19TH CENTURY)",
+          "hammer_usd": 22860,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -45374,6 +47548,75 @@
       }
     },
     {
+      "norm_name": "AN ILLUSTRATION TO A DASAVATAR SERIES: MATSYAVATARA INCARNATION OF VISHNU",
+      "display_name": "An Illustration To A Dasavatar Series: Matsyavatara Incarnation Of Vishnu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21590,
+        "avg_usd": 21590,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "NORTH INDIA, PUNJAB HILLS, CHAMBA OR BASOHLI, CIRCA 1710",
+          "hammer_usd": 21590,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAUBHA OF VASUDHARA",
+      "display_name": "A Paubha Of Vasudhara",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21590,
+        "avg_usd": 21590,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "NEPAL, CIRCA 1375-1400",
+          "hammer_usd": 21590,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A MOULDED CELADON-GLAZED 'RUYI' BOWL",
+      "display_name": "A Moulded Celadon-Glazed 'Ruyi' Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21133,
+        "avg_usd": 21133,
+        "total_label": "$21k",
+        "avg_label": "$21k",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF T",
+          "hammer_usd": 21133,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
       "norm_name": "IRMA BLANK",
       "display_name": "Irma Blank",
       "dates": "",
@@ -45686,6 +47929,52 @@
       }
     },
     {
+      "norm_name": "A COPPER FIGURE OF TANGTONG GYALPO",
+      "display_name": "A Copper Figure Of Tangtong Gyalpo",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20320,
+        "avg_usd": 20320,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "TIBET, 14TH-15TH CENTURY",
+          "hammer_usd": 20320,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAINTED WOOD BODY OF DRUM, MUROMACHI PERIOD (15TH CENTURY)",
+      "display_name": "A Painted Wood Body Of Drum, Muromachi Period (15Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20320,
+        "avg_usd": 20320,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "DATED 19TH OF FIFTH MONTH IN 1449 (BUN'AN ROKUNEN)",
+          "hammer_usd": 20320,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "IPPITSUSAI BUNCHO (ACTIVE CIRCA 1765-1792)",
       "display_name": "Ippitsusai Buncho (Active Circa 1765-1792)",
       "dates": "",
@@ -45786,6 +48075,52 @@
         "top_ratio_lot": {
           "title": "Seven works",
           "ratio": 1.12
+        }
+      }
+    },
+    {
+      "norm_name": "A JUN GREEN-GLAZED DISH",
+      "display_name": "A Jun Green-Glazed Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19507,
+        "avg_usd": 19507,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "NORTHERN SONG-JIN DYNASTY (960-1234)",
+          "hammer_usd": 19507,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CLAIR-DE-LUNE GLAZED WATER POT",
+      "display_name": "A Pale Clair-De-Lune Glazed Water Pot",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19507,
+        "avg_usd": 19507,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "TAIBAI ZUN, QING DYNASTY (1644-1911)",
+          "hammer_usd": 19507,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
         }
       }
     },
@@ -46134,6 +48469,75 @@
         "avg_label": "$19k",
         "top_lot": {
           "title": "Hotei and Jurojin Playing Kemari",
+          "hammer_usd": 19050,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A THANGKA OF VAJRABHAIRAVA",
+      "display_name": "A Thangka Of Vajrabhairava",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19050,
+        "avg_usd": 19050,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "TIBET, 18TH-19TH CENTURY",
+          "hammer_usd": 19050,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF SOFT-METAL-INLAID SILVER VASES WITH PIGEONS, TAISHO PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Pair Of Soft-Metal-Inlaid Silver Vases With Pigeons, Taisho Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19050,
+        "avg_usd": 19050,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "ON BODY SIGNED MORIHISA KOKU (SUZUKI MORIHISA) AND MITSUTERU",
+          "hammer_usd": 19050,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ANONYMOUS (MID-16TH CENTURY)",
+      "display_name": "Anonymous (Mid-16Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19050,
+        "avg_usd": 19050,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "Pavilions in Mountain Landscape",
           "hammer_usd": 19050,
           "sale_name": "Japanese and Korean Art"
         }
@@ -46510,6 +48914,52 @@
         "top_ratio_lot": {
           "title": "Night Clouds (VI)",
           "ratio": 1.78
+        }
+      }
+    },
+    {
+      "norm_name": "AN ILLUSTRATION FROM A RASAMANJARI SERIES: PREMAGARVITA NAYIKA",
+      "display_name": "An Illustration From A Rasamanjari Series: Premagarvita Nayika",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17780,
+        "avg_usd": 17780,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "ATTRIBUTED TO GULU, NORTH INDIA, NURPUR, CIRCA 1715",
+          "hammer_usd": 17780,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "YABUUCHI SATOSHI",
+      "display_name": "Yabuuchi Satoshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17780,
+        "avg_usd": 17780,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "Usagi no men (Mask of a Rabbit)",
+          "hammer_usd": 17780,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -47720,6 +50170,98 @@
       }
     },
     {
+      "norm_name": "A GATHERING OF ASCETICS",
+      "display_name": "A Gathering Of Ascetics",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15240,
+        "avg_usd": 15240,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "SIGNED BY USTAD LA'L, INDIA, MUGHAL PERIOD, CIRCA 1590",
+          "hammer_usd": 15240,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TWO QIANGJIN ENGRAVED AND GILT-DECORATED RED-LACQUERED WOOD SUTRA COVERS",
+      "display_name": "Two Qiangjin Engraved And Gilt-Decorated Red-Lacquered Wood Sutra Covers",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15240,
+        "avg_usd": 15240,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "CHINA, YONGLE PERIOD (1403-1425)",
+          "hammer_usd": 15240,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE HANIWA EARTHENWARE SCULPTURE OF A HORSE",
+      "display_name": "A Large Haniwa Earthenware Sculpture Of A Horse",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15240,
+        "avg_usd": 15240,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "LATE KOFUN PERIOD (6TH-7TH CENTURY)",
+          "hammer_usd": 15240,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "KEISAI EISEN",
+      "display_name": "Keisai Eisen",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 15240,
+        "avg_usd": 5080,
+        "total_label": "$15k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "No. 15: Itabana",
+          "hammer_usd": 7620,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "SARA BERMAN",
       "display_name": "Sara Berman",
       "dates": "",
@@ -48610,6 +51152,29 @@
       }
     },
     {
+      "norm_name": "AN ILLUSTRATION FROM THE SHIVA PURANA: THE BATTLE WITH TARAKASURA",
+      "display_name": "An Illustration From The Shiva Purana: The Battle With Tarakasura",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 13970,
+        "avg_usd": 13970,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "NORTH INDIA, GARHWAL, CIRCA 1820",
+          "hammer_usd": 13970,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "JUDITH ROTHSCHILD",
       "display_name": "Judith Rothschild",
       "dates": "",
@@ -49287,29 +51852,6 @@
       }
     },
     {
-      "norm_name": "KEISAI EISEN",
-      "display_name": "Keisai Eisen",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 12700,
-        "avg_usd": 6350,
-        "total_label": "$13k",
-        "avg_label": "$6k",
-        "top_lot": {
-          "title": "No. 15: Itabana",
-          "hammer_usd": 7620,
-          "sale_name": "Japanese and Korean Art"
-        }
-      }
-    },
-    {
       "norm_name": "KATSUKAWA SHUNSHO",
       "display_name": "Katsukawa Shunsho",
       "dates": "",
@@ -49595,6 +52137,75 @@
       }
     },
     {
+      "norm_name": "A PICCHAVAI OF KRISHNA AND THE GOPIS",
+      "display_name": "A Picchavai Of Krishna And The Gopis",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12065,
+        "avg_usd": 12065,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "GERMANY, FOR THE INDIAN MARKET, LATE 19TH CENTURY",
+          "hammer_usd": 12065,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TAKAMATSU JIRO",
+      "display_name": "Takamatsu Jiro",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12065,
+        "avg_usd": 12065,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "Space in Two Dimensions No. 848",
+          "hammer_usd": 12065,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF A MONKEY, SHOWA PERIOD (20TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of A Monkey, Showa Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12065,
+        "avg_usd": 12065,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "SIGNED SOSUI (OUCHI SOSUI; 1911-1972)",
+          "hammer_usd": 12065,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "HORATIO GORDON ROBLEY",
       "display_name": "Horatio Gordon Robley",
       "dates": "",
@@ -49838,8 +52449,8 @@
       }
     },
     {
-      "norm_name": "A WOOD PAGODA FROM THE SET OF 'ONE MILLION PAGODAS' (HYAKUMANTO)",
-      "display_name": "A Wood Pagoda From The Set Of 'One Million Pagodas' (Hyakumanto)",
+      "norm_name": "A DOUBLE-SIDED ALBUM PAGE: TWO ILLUSTRATIONS FROM A RAGAMALA SERIES: TODI RAGINI AND GAURI RAGINI",
+      "display_name": "A Double-Sided Album Page: Two Illustrations From A Ragamala Series: Todi Ragini And Gauri Ragini",
       "dates": "",
       "nationality": "",
       "movement": "",
@@ -49854,9 +52465,32 @@
         "total_label": "$11k",
         "avg_label": "$11k",
         "top_lot": {
-          "title": "NARA PERIOD (8TH CENTURY)",
+          "title": "INDIA, MURSHIDABAD, LATE 18TH CENTURY",
           "hammer_usd": 11430,
-          "sale_name": "Japanese and Korean Art"
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A TERRACOTTA FIGURE OF BUDDHA",
+      "display_name": "A Terracotta Figure Of Buddha",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 11430,
+        "avg_usd": 11430,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "INDIA, UTTAR PRADESH, GUPTA PERIOD, CIRCA 5TH CENTURY",
+          "hammer_usd": 11430,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
         }
       }
     },
@@ -50235,29 +52869,6 @@
       }
     },
     {
-      "norm_name": "TSUKIOKA YOSHITOSHI",
-      "display_name": "Tsukioka Yoshitoshi",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 10922,
-        "avg_usd": 5461,
-        "total_label": "$11k",
-        "avg_label": "$5k",
-        "top_lot": {
-          "title": "Shimura Masazo Katsutoyo captures Yamauba alive",
-          "hammer_usd": 7620,
-          "sale_name": "Japanese and Korean Art"
-        }
-      }
-    },
-    {
       "norm_name": "ÉMILE LOUIS PICAULT",
       "display_name": "Émile Louis Picault",
       "dates": "",
@@ -50583,6 +53194,75 @@
         "avg_label": "$10k",
         "top_lot": {
           "title": "Gyoku-kashi Eimo preparing calligraphy offerings",
+          "hammer_usd": 10160,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "HASUMURA YASUKO",
+      "display_name": "Hasumura Yasuko",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10160,
+        "avg_usd": 10160,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Something Coming From Far Away, 2021",
+          "hammer_usd": 10160,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "NAGAKURA KEN'ICHI",
+      "display_name": "Nagakura Ken'Ichi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10160,
+        "avg_usd": 10160,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Wind",
+          "hammer_usd": 10160,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF WRITING TABLE (BUNDAI)",
+      "display_name": "A Set Of Writing Table (Bundai)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10160,
+        "avg_usd": 10160,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "WRITING BOX (SUZURIBAKO) AND STATIONARY BOX (RYOSHIBAKO), TA",
           "hammer_usd": 10160,
           "sale_name": "Japanese and Korean Art"
         }
@@ -51001,6 +53681,29 @@
       }
     },
     {
+      "norm_name": "A POLYCHROME WOOD CABINET",
+      "display_name": "A Polychrome Wood Cabinet",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9525,
+        "avg_usd": 9525,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "TIBET, 20TH CENTURY",
+          "hammer_usd": 9525,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
       "norm_name": "SCHOOL OF MADRID, 17TH CENTURY",
       "display_name": "School Of Madrid, 17Th Century",
       "dates": "",
@@ -51186,6 +53889,75 @@
       }
     },
     {
+      "norm_name": "A HANIWA EARTHENWARE SCULPTURE OF A WOMAN IN HAT",
+      "display_name": "A Haniwa Earthenware Sculpture Of A Woman In Hat",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8890,
+        "avg_usd": 8890,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "LATE KOFUN PERIOD (6TH-7TH CENTURY)",
+          "hammer_usd": 8890,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "SOGA SHOHAKU",
+      "display_name": "Soga Shohaku",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8890,
+        "avg_usd": 8890,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Taikobo (Jiang Ziya)",
+          "hammer_usd": 8890,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF ONI UNDER HAT, SHOWA PERIOD (20TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Oni Under Hat, Showa Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8890,
+        "avg_usd": 8890,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "SIGNED SOSUI (OUCHI SOSUI; 1911-1972)",
+          "hammer_usd": 8890,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "AFTER PAUL GAUGUIN",
       "display_name": "After Paul Gauguin",
       "dates": "",
@@ -51255,6 +54027,29 @@
           "title": "Portrait of a gentleman, bust-length, in three-quarter profi",
           "hammer_usd": 4801,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "KATO RYOZO",
+      "display_name": "Kato Ryozo",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8636,
+        "avg_usd": 8636,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Sanke kako (Summer Journey along a Mountain Path)",
+          "hammer_usd": 8636,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -51741,6 +54536,75 @@
       }
     },
     {
+      "norm_name": "MORI SOSEN",
+      "display_name": "Mori Sosen",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8255,
+        "avg_usd": 8255,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Monkeys",
+          "hammer_usd": 8255,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A ROUND LACQUER WRITING BOX (SUZURIBAKO) WITH SCATTERED FANS",
+      "display_name": "A Round Lacquer Writing Box (Suzuribako) With Scattered Fans",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8255,
+        "avg_usd": 8255,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "EDO-MEIJI PERIOD (19TH CENTURY)",
+          "hammer_usd": 8255,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF MAN WASHING A BULL, SHOWA PERIOD (20TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Man Washing A Bull, Showa Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8255,
+        "avg_usd": 8255,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "SIGNED SOSUI (OUCHI SOSUI; 1911-1972)",
+          "hammer_usd": 8255,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ITALIAN, 19TH CENTURY",
       "display_name": "Italian, 19Th Century",
       "dates": "",
@@ -51945,6 +54809,29 @@
       }
     },
     {
+      "norm_name": "A PAIR OF SOFT-METAL-INLAID SILVER VASES WITH GEESE AND REED, TAISHO PERIOD (20TH CENTURY)",
+      "display_name": "A Pair Of Soft-Metal-Inlaid Silver Vases With Geese And Reed, Taisho Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7874,
+        "avg_usd": 7874,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "ON BODY ONE SIGNED KAGAKU GA AND SEALED SHUNMIN, THE OTHER S",
+          "hammer_usd": 7874,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "FAILE (EST. 1999)",
       "display_name": "Faile (Est. 1999)",
       "dates": "",
@@ -51995,33 +54882,6 @@
       }
     },
     {
-      "norm_name": "YOSHIDA HIROSHI",
-      "display_name": "Yoshida Hiroshi",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 7700,
-        "avg_usd": 3850,
-        "total_label": "$8k",
-        "avg_label": "$4k",
-        "top_lot": {
-          "title": "Sailboats: Mist (Hansen, kiri) | Taisho period, early 20th c",
-          "hammer_usd": 5500,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Sailboats: Mist (Hansen, kiri) | Taisho period, early 20th c",
-          "ratio": 2.2
-        }
-      }
-    },
-    {
       "norm_name": "ATTRIBUTED TO BARTOLOMEO BIMBI (SETTIGNANO 1648-1730 FLORENCE)",
       "display_name": "Attributed To Bartolomeo Bimbi (Settignano 1648-1730 Florence)",
       "dates": "",
@@ -52041,6 +54901,52 @@
           "title": "Two guinea pigs eating grapes beside a ledge, with cherries,",
           "hammer_usd": 7681,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "TOSA MITSUOKI",
+      "display_name": "Tosa Mitsuoki",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7620,
+        "avg_usd": 7620,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Monju Bodhisattva (Manjushri), Gibbon and Cranes",
+          "hammer_usd": 7620,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ANONYMOUS (POSSIBLY KOREAN, 17TH CENTURY)",
+      "display_name": "Anonymous (Possibly Korean, 17Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7620,
+        "avg_usd": 7620,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Two Dragons",
+          "hammer_usd": 7620,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -52195,6 +55101,33 @@
           "title": "Élégante sur un sofa",
           "hammer_usd": 7201,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO TONG HENG",
+      "display_name": "Attributed To Tong Heng",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7085,
+        "avg_usd": 7085,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "Flowers and Birds | Qing dynasty, 18th century",
+          "hammer_usd": 7085,
+          "sale_name": "Asian Art / 5000 Years"
+        },
+        "top_ratio_lot": {
+          "title": "Flowers and Birds | Qing dynasty, 18th century",
+          "ratio": 4.72
         }
       }
     },
@@ -52496,6 +55429,29 @@
       }
     },
     {
+      "norm_name": "KOKUHO SHIMEI",
+      "display_name": "Kokuho Shimei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6985,
+        "avg_usd": 6985,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "Tiger and Bamboo",
+          "hammer_usd": 6985,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "BOLOGNESE SCHOOL, 17TH CENTURY",
       "display_name": "Bolognese School, 17Th Century",
       "dates": "",
@@ -52685,33 +55641,6 @@
       }
     },
     {
-      "norm_name": "SHINODA TOKO",
-      "display_name": "Shinoda Toko",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 6500,
-        "avg_usd": 6500,
-        "total_label": "$6k",
-        "avg_label": "$6k",
-        "top_lot": {
-          "title": "Untitled",
-          "hammer_usd": 6500,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Untitled",
-          "ratio": 0.93
-        }
-      }
-    },
-    {
       "norm_name": "THEOPHILE ALEXANDRE STEINLEN",
       "display_name": "Theophile Alexandre Steinlen",
       "dates": "",
@@ -52862,6 +55791,52 @@
       }
     },
     {
+      "norm_name": "A SILVER AND ENAMEL INCENSE BURNER AND COVER WITH KINGFISHER FINIAL",
+      "display_name": "A Silver And Enamel Incense Burner And Cover With Kingfisher Finial",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6350,
+        "avg_usd": 6350,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "MEIJI PERIOD (LATE 19TH-EARLY 20TH CENTURY)",
+          "hammer_usd": 6350,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF AN EMERGING DRAGON, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of An Emerging Dragon, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6350,
+        "avg_usd": 6350,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "SIGNED TOU",
+          "hammer_usd": 6350,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "GIACOMO DEL PO",
       "display_name": "Giacomo Del Po",
       "dates": "",
@@ -52933,6 +55908,29 @@
         "avg_label": "$6k",
         "top_lot": {
           "title": "SIGNED HEIAN YUKO KORE HORU (OKUBO YUKO)",
+          "hammer_usd": 6096,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF KURAMA TENGU AND USIHWAKAMARU IN AN EGG, SHOWA PERIOD (20TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Kurama Tengu And Usihwakamaru In An Egg, Showa Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6096,
+        "avg_usd": 6096,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "SIGNED SOSUI (OUCHI SOSUI; 1911-1972)",
           "hammer_usd": 6096,
           "sale_name": "Japanese and Korean Art"
         }
@@ -53367,6 +56365,52 @@
       }
     },
     {
+      "norm_name": "KATSUTA SHOKIN",
+      "display_name": "Katsuta Shokin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5334,
+        "avg_usd": 5334,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Black Cat and Nasturtium",
+          "hammer_usd": 5334,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A TWO-CASE INRO WITH PRAWN AND SHELLFISH, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Two-Case Inro With Prawn And Shellfish, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5334,
+        "avg_usd": 5334,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "SIGNED KANSHOSAI",
+          "hammer_usd": 5334,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "EDOUARD PIGNON",
       "display_name": "Edouard Pignon",
       "dates": "",
@@ -53648,6 +56692,75 @@
       }
     },
     {
+      "norm_name": "IMAI TOSHIMITSU",
+      "display_name": "Imai Toshimitsu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Wave",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) OF STREAM, TAISHO-SHOWA PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Lacquer Writing Box (Suzuribako) Of Stream, Taisho-Showa Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "BY KODA SHUETSU (1881-1933)",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "YANAGAWA SHIGENOBU",
+      "display_name": "Yanagawa Shigenobu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Ama no ukihashi (Floating bridge of heaven)",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALEXANDRE ISTRATI",
       "display_name": "Alexandre Istrati",
       "dates": "",
@@ -53796,6 +56909,52 @@
         "avg_label": "$5k",
         "top_lot": {
           "title": "EDO PERIOD (18TH CENTURY)",
+          "hammer_usd": 4826,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SOFT-METAL-INLAID BRONZE CUP IN SHAPE OF A LOTUS, EDO PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Soft-Metal-Inlaid Bronze Cup In Shape Of A Lotus, Edo Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4826,
+        "avg_usd": 4826,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "SIGNED IZUMI MITSUMASA WITH CURSIVE MONOGRAM (KAO)",
+          "hammer_usd": 4826,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF A BOY WEARING SHISHIMAI COSTUME, SHOWA PERIOD (20TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of A Boy Wearing Shishimai Costume, Showa Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4826,
+        "avg_usd": 4826,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "SIGNED SOKOKU TO (EGAWA SOKOKU; B. 1920)",
           "hammer_usd": 4826,
           "sale_name": "Japanese and Korean Art"
         }
@@ -54218,6 +57377,29 @@
       }
     },
     {
+      "norm_name": "UTAGAWA YOSHIIKU",
+      "display_name": "Utagawa Yoshiiku",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4445,
+        "avg_usd": 4445,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Kurabe koshi yuki no Yanagiya (Slender hips like willows in ",
+          "hammer_usd": 4445,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALINA HUBARENKO",
       "display_name": "Alina Hubarenko",
       "dates": "",
@@ -54615,6 +57797,29 @@
       }
     },
     {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF A BOAR, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of A Boar, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4064,
+        "avg_usd": 4064,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "SIGNED KUMU",
+          "hammer_usd": 4064,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "FOLLOWER OF GIROLAMO FRANCESCO MARIA MAZZOLA, IL PARMIGIANINO (PARMA 1503-1540 CASALMAGGIORE)",
       "display_name": "Follower Of Girolamo Francesco Maria Mazzola, Il Parmigianino (Parma 1503-1540 Casalmaggiore)",
       "dates": "",
@@ -54769,6 +57974,29 @@
       }
     },
     {
+      "norm_name": "UGAN (1738-1808) AND RYOKAN DAIGU",
+      "display_name": "Ugan (1738-1808) And Ryokan Daigu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3810,
+        "avg_usd": 3810,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Daruma",
+          "hammer_usd": 3810,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "LISA MILROY",
       "display_name": "Lisa Milroy",
       "dates": "",
@@ -54867,6 +58095,29 @@
         "avg_label": "$4k",
         "top_lot": {
           "title": "Chiko seisei (The lively young tiger)",
+          "hammer_usd": 3556,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH SCATTERED FANS",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Scattered Fans",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3556,
+        "avg_usd": 3556,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "EDO PERIOD (18TH CENTURY)",
           "hammer_usd": 3556,
           "sale_name": "Japanese and Korean Art"
         }
@@ -55073,6 +58324,33 @@
           "title": "The Ghost of Akugenta Taking Revenge on Nanba at the Nunobik",
           "hammer_usd": 3302,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO DONG GAO",
+      "display_name": "Attributed To Dong Gao",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3270,
+        "avg_usd": 3270,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Landscapes",
+          "hammer_usd": 3270,
+          "sale_name": "Asian Art / 5000 Years"
+        },
+        "top_ratio_lot": {
+          "title": "Landscapes",
+          "ratio": 0.44
         }
       }
     },
@@ -55290,6 +58568,75 @@
         "avg_label": "$3k",
         "top_lot": {
           "title": "Bikuni bashi secchu (Bikuni Bridge in snow)",
+          "hammer_usd": 3048,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SOFT-METAL-INLAID GILT-BRONZE TSUBA, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Soft-Metal-Inlaid Gilt-Bronze Tsuba, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3048,
+        "avg_usd": 3048,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "SIGNED ISHIGURO MASAYOSHI WITH A CURSIVE MONOGRAM (KAO) (ISH",
+          "hammer_usd": 3048,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A FOUR-CASE LACQUER INRO WITH ELEPHANT AND INSTUMENT-PLAYERS, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Four-Case Lacquer Inro With Elephant And Instument-Players, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3048,
+        "avg_usd": 3048,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "SIGNED KOMA KORYU WITH CURSIVE MONOGRAM (KAO)",
+          "hammer_usd": 3048,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A WOOD THREE-CASE INRO IN TORTOISE SHAPE, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Wood Three-Case Inro In Tortoise Shape, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3048,
+        "avg_usd": 3048,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "SIGNED SHOTO",
           "hammer_usd": 3048,
           "sale_name": "Japanese and Korean Art"
         }
@@ -55671,6 +59018,29 @@
         "avg_label": "$3k",
         "top_lot": {
           "title": "Chofu no Tamagawa (The Jewel River at Chofu)",
+          "hammer_usd": 2540,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH AUTUMN GRASSES",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Autumn Grasses",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2540,
+        "avg_usd": 2540,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "EDO PERIOD (18TH CENTURY)",
           "hammer_usd": 2540,
           "sale_name": "Japanese and Korean Art"
         }
@@ -56074,6 +59444,29 @@
       }
     },
     {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF KAMEWARI ONKO",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Kamewari Onko",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2159,
+        "avg_usd": 2159,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "EDO PERIOD (18TH-19TH CENTURY)",
+          "hammer_usd": 2159,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "MAURICE-ALBERT LOUTREUIL",
       "display_name": "Maurice-Albert Loutreuil",
       "dates": "",
@@ -56224,6 +59617,29 @@
       }
     },
     {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF BOAT, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Boat, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1905,
+        "avg_usd": 1905,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "SIGNED KAGETOSHI",
+          "hammer_usd": 1905,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "NAUM ARONSON",
       "display_name": "Naum Aronson",
       "dates": "",
@@ -56320,6 +59736,33 @@
           "title": "Seated Nude",
           "hammer_usd": 1651,
           "sale_name": "Impressionist & Modern Works on Paper Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO LUO PIN",
+      "display_name": "Attributed To Luo Pin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1635,
+        "avg_usd": 1635,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Immortal",
+          "hammer_usd": 1635,
+          "sale_name": "Asian Art / 5000 Years"
+        },
+        "top_ratio_lot": {
+          "title": "Immortal",
+          "ratio": 0.41
         }
       }
     },
@@ -56443,6 +59886,29 @@
         "top_ratio_lot": {
           "title": "Three volumes",
           "ratio": 0.61
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF A DOG, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of A Dog, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1524,
+        "avg_usd": 1524,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "SIGNED MASANAO",
+          "hammer_usd": 1524,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -56705,6 +60171,52 @@
         "top_ratio_lot": {
           "title": "An Audience watching a Nautical Performance, possibly a Fête",
           "ratio": 0.17
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF REISHI FUNGUSES, EDO PERIOD (19TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of Reishi Funguses, Edo Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1016,
+        "avg_usd": 1016,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "SIGNED MASANAO",
+          "hammer_usd": 1016,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "KIKUGAWA EIZAN",
+      "display_name": "Kikugawa Eizan",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1016,
+        "avg_usd": 1016,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "Mutsu Chidori no tamagawa (The Jewel River of plovers in Mut",
+          "hammer_usd": 1016,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -58114,29 +61626,6 @@
       }
     },
     {
-      "norm_name": "IMAI TOSHIMITSU",
-      "display_name": "Imai Toshimitsu",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 0,
-        "avg_usd": 0,
-        "total_label": "$0",
-        "avg_label": "$0",
-        "top_lot": {
-          "title": "Autumn Grass and River",
-          "hammer_usd": 0,
-          "sale_name": "Japanese and Korean Art"
-        }
-      }
-    },
-    {
       "norm_name": "A BRONZE SCULPTURE OF AMIDA NYORAI (AMITABHA)",
       "display_name": "A Bronze Sculpture Of Amida Nyorai (Amitabha)",
       "dates": "",
@@ -59536,6 +63025,1340 @@
           "title": "The Broken Jug: Allegory of Touch",
           "hammer_usd": 0,
           "sale_name": "Old Master Paintings and Sculpture Part II"
+        }
+      }
+    },
+    {
+      "norm_name": "A DOUBLE-SIDED ALBUM PAGE: A MILKMAID AND A ROYAL HUNT",
+      "display_name": "A Double-Sided Album Page: A Milkmaid And A Royal Hunt",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "INDIA, MURSHIDABAD, LATE 18TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "RANA PRATAP SINGH AT THE BATTLE OF HALDIGHATI",
+      "display_name": "Rana Pratap Singh At The Battle Of Haldighati",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "SIGNED CHOKHA, INDIA, DEVGARH, DATED 1822 CE (Samvat 1879 VS",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SANDSTONE HEAD OF A JINA",
+      "display_name": "A Sandstone Head Of A Jina",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "INDIA, POST GUPTA, CIRCA 8TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CALCITIC STONE FIGURE OF CHAMARADHARA (MALE ATTENDANT BEARING A FLY WHISK)",
+      "display_name": "A Calcitic Stone Figure Of Chamaradhara (Male Attendant Bearing A Fly Whisk)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "INDIA, SOUTHERN RAJASHATHAN (ANCIENT MEDAPATA), 10TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TWO BRONZE BELL FINIALS DEPICTING DEMONS",
+      "display_name": "Two Bronze Bell Finials Depicting Demons",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "INDONESIA, JAVA, CIRCA 12TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AN IMPERIAL PAINTING OF BUDDHA SHAKYAMUNI",
+      "display_name": "An Imperial Painting Of Buddha Shakyamuni",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "CHINA, CHENGDE, XUMI FUSHOU TEMPLE, CIRCA 1780",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT COPPER ALLOY FIGURE OF YAMA DHARMARAJA",
+      "display_name": "A Gilt Copper Alloy Figure Of Yama Dharmaraja",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "TIBET, 18TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "KAJIOKA TOSHIYUKI",
+      "display_name": "Kajioka Toshiyuki",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Aspect, 2006",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "IWASAKI ERI",
+      "display_name": "Iwasaki Eri",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Kau (Blessed Rain), 2014",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "SUDA KOKUTA",
+      "display_name": "Suda Kokuta",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Untitled",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "KONO BAIREI",
+      "display_name": "Kono Bairei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Group of Fish",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "YAMAGUCHI SOKEN",
+      "display_name": "Yamaguchi Soken",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Cranes over Breakers",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ANONYMOUS (20TH CENTURY)",
+      "display_name": "Anonymous (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Corn Harvesting",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER INCENSE BURNER WITH PLOVER, MEIJI PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Silver Incense Burner With Plover, Meiji Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "SIGNED JOMI SEI (JOMI EISUKE II; 1839-1899)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SOFT-METAL-INLAID SHIBUICHI VASE WITH HAWK FLYING OVER WAVES, MEIJI PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Soft-Metal-Inlaid Shibuichi Vase With Hawk Flying Over Waves, Meiji Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "WITH A DOUBLE-MOUNTAIN MARK (KIRYU KOSHO KAISHA) AND SEALED ",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH AUTUMN LEAVES",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Autumn Leaves",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "EDO PERIOD (18TH-19TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF LACQUER STATIONERY BOX (RYOSHIBAKO) AND WRITING BOX (SUZURIBAKO) OF PHOENIX AND HOLLYHOCK, TAISHO PERIOD (20TH CENTURY)",
+      "display_name": "A Set Of Lacquer Stationery Box (Ryoshibako) And Writing Box (Suzuribako) Of Phoenix And Hollyhock, Taisho Period (20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "BY MIKAMI YOKODO (1878-1939)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A TWO-CASE INRO IN SHAPE OF FLOWING GOURD BUD WITH A GRASSHOPPER",
+      "display_name": "A Two-Case Inro In Shape Of Flowing Gourd Bud With A Grasshopper",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "EDO PERIOD (19TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED WOOD NETSUKE MINIATURE SCULPTURE OF A HERD BOY ON A BUFFALO, EDO PERIOD (18TH CENTURY)",
+      "display_name": "A Carved Wood Netsuke Miniature Sculpture Of A Herd Boy On A Buffalo, Edo Period (18Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "SIGNED TSUJI",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A MOTHER-OF-PEARL INLAID LACQUER LOW TABLE",
+      "display_name": "A Mother-Of-Pearl Inlaid Lacquer Low Table",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (17TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE-AND-WHITE ROUND WATER DROPPER",
+      "display_name": "A Blue-And-White Round Water Dropper",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (15-16TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE PORCELAIN JAR",
+      "display_name": "A White Porcelain Jar",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (18TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE-AND-WHITE RECTANGULAR PORCELAIN WATER DROPPER",
+      "display_name": "A Blue-And-White Rectangular Porcelain Water Dropper",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "JOSEON DYNASTY (19TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "CHO YONG-IK",
+      "display_name": "Cho Yong-Ik",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Untitled",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "CHUN KWANG-YOUNG",
+      "display_name": "Chun Kwang-Young",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Untitled",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "YOON BYUNG-ROCK",
+      "display_name": "Yoon Byung-Rock",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Ga-eul hyanggi (Autumn's Fragrance), 2025",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE BLUE-AND SANCAI-GLAZED POTTERY BASIN",
+      "display_name": "A Rare Blue-And Sancai-Glazed Pottery Basin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "TANG DYNASTY (618-907)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SMALL ARCHAIC BRONZE BELLS",
+      "display_name": "Two Small Archaic Bronze Bells",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "YONGZHONG, WESTERN ZHOU DYNASTY, C. 1100-771 BC",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF MOULDED YAOZHOU CELADON 'FISH' BOWLS",
+      "display_name": "A Pair Of Moulded Yaozhou Celadon 'Fish' Bowls",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "NORTHERN SONG-JIN DYNASTY (960-1234)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE LARGE BLUE AND WHITE ‘PEONY’ JAR",
+      "display_name": "A Rare Large Blue And White ‘Peony’ Jar",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "YUAN DYNASTY (1279-1368)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE COPPER-RED DECORATED BRACKET-LOBED CUP STAND",
+      "display_name": "A Rare Copper-Red Decorated Bracket-Lobed Cup Stand",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "HONGWU PERIOD (1368-1398)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE LONGQUAN CELADON FOLIATE-RIM BOWL",
+      "display_name": "A Large Longquan Celadon Foliate-Rim Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "MING DYNASTY, 15TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE YELLOW AND GREEN-GLAZED RECTANGULAR 'DRAGON' TILE",
+      "display_name": "A Rare Yellow And Green-Glazed Rectangular 'Dragon' Tile",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "ZHENGDE-JIAJING PERIOD (1506-1566)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A FINE AND RARE PAIR OF YELLOW-ENAMELLED DISHES",
+      "display_name": "A Fine And Rare Pair Of Yellow-Enamelled Dishes",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "ZHENGDE SIX-CHARACTER MARKS IN UNDERGLAZE BLUE WITHIN DOUBLE",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A VERY RARE CARVED AND MOULDED LONGQUAN CELADON 'PEACOCK' MEIPING",
+      "display_name": "A Very Rare Carved And Moulded Longquan Celadon 'Peacock' Meiping",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "MING DYNASTY, 15TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A MAGNIFICENT POLYCHROME-ENAMELLED MODEL OF A CELESTIAL OFFICIAL",
+      "display_name": "A Magnificent Polychrome-Enamelled Model Of A Celestial Official",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "MING DYNASTY (1368-1644)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE ‘SEVEN SAGES OF THE BAMBOO GROVE’ PHOENIX-TAIL VASE",
+      "display_name": "A Blue And White ‘Seven Sages Of The Bamboo Grove’ Phoenix-Tail Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "KANGXI PERIOD (1662-1722)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE FAMILLE VERTE ‘FIGURAL’ DISH",
+      "display_name": "A Rare Famille Verte ‘Figural’ Dish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "KANGXI SIX-CHARACTER MARK IN UNDERGLAZE BLUE WITHIN A DOUBLE",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PEACHBLOOM-GLAZED WATER POT",
+      "display_name": "A Peachbloom-Glazed Water Pot",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "TAIBAI ZUN, KANGXI SIX-CHARACTER MARK IN UNDERGLAZE BLUE AND",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CLAIR-DE-LUNE GLAZED GARLIC-MOUTH VASE",
+      "display_name": "A Clair-De-Lune Glazed Garlic-Mouth Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "YONGZHENG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF ",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON-GROUND FAMILLE ROSE ‘BAJIXIANG’ CANDLESTICK",
+      "display_name": "A Celadon-Ground Famille Rose ‘Bajixiang’ Candlestick",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER SEAL MARK IN IRON RED AND OF THE PERI",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE MOULDED AND INCISED CELADON-GLAZED ‘PEONY’ BOWL",
+      "display_name": "A Large Moulded And Incised Celadon-Glazed ‘Peony’ Bowl",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "YONGZHENG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF ",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE CELADON-GLAZED SQUARE JARDINIÈRE",
+      "display_name": "A Large Celadon-Glazed Square Jardinière",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF T",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE BLUE AND WHITE 'LOTUS' HEXAGONAL VASE",
+      "display_name": "A Large Blue And White 'Lotus' Hexagonal Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "HU, QIANLONG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND ",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A FINE AND RARE BLUE AND WHITE 'POMEGRANATE' ARROW VASE",
+      "display_name": "A Fine And Rare Blue And White 'Pomegranate' Arrow Vase",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QIANLONG SIX-CHARACTER SEAL MARK IN UNDERGLAZE BLUE AND OF T",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE MARBLE FIGURE OF A STANDING MAITREYA",
+      "display_name": "A White Marble Figure Of A Standing Maitreya",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "BASE: SUI DYNASTY, DATED BY INSCRIPTION TO KAIHUANG SEVENTH ",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A VERY LARGE AND FINELY EMBROIDERED THANGKA OF AMITAYUS",
+      "display_name": "A Very Large And Finely Embroidered Thangka Of Amitayus",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY, 18TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE SILVER-INLAID BRONZE FIGURE OF GUANYIN",
+      "display_name": "A Large Silver-Inlaid Bronze Figure Of Guanyin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "LATE MING DYNASTY, 17TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC JADE ‘DRAGON’ FINIAL",
+      "display_name": "An Archaic Jade ‘Dragon’ Finial",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "EARLY WESTERN HAN DYNASTY, 3RD CENTURY BC",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RUSSET JADE FIGURE OF A BOY AND LOTUS",
+      "display_name": "A Russet Jade Figure Of A Boy And Lotus",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "SONG DYNASTY (960-1279)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A RETICULATED YELLOW JADE 'BOY WITH CELESTIAL STEMS AND TERRESTRIAL BRANCHES' PLAQUE",
+      "display_name": "A Reticulated Yellow Jade 'Boy With Celestial Stems And Terrestrial Branches' Plaque",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AN IMPORTANT AND EXTREMELY RARE TIANHUANG SEAL MADE FOR AN QI",
+      "display_name": "An Important And Extremely Rare Tianhuang Seal Made For An Qi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "EARLY QING DYNASTY, 17TH-18TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL LINGBI SCHOLAR'S ROCK",
+      "display_name": "A Small Lingbi Scholar'S Rock",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A TIANHUANG SEAL MADE FOR WU RENZHI",
+      "display_name": "A Tianhuang Seal Made For Wu Renzhi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "SIGNED ZHAO SHURU, REPUBLIC PERIOD",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED TIANHUANG 'BAMBOO' SEAL",
+      "display_name": "A Carved Tianhuang 'Bamboo' Seal",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED TIANHUANG ‘CHILONG’ SEAL",
+      "display_name": "A Carved Tianhuang ‘Chilong’ Seal",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF TEN SOAPSTONE SEALS",
+      "display_name": "A Group Of Ten Soapstone Seals",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "QING DYNASTY (1644-1911)",
+          "hammer_usd": 0,
+          "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ALFRED KUBIN",
+      "display_name": "Alfred Kubin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Die Heerschau",
+          "hammer_usd": 0,
+          "sale_name": "Radical Genius: Works on Paper from A Distinguished Private Collection"
         }
       }
     }
