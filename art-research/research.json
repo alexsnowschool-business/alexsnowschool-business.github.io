@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_lots": 8040,
-    "total_artists": 3019,
-    "median_hammer_usd": 51206,
-    "pct_above_estimate": 43.5,
+    "total_lots": 8440,
+    "total_artists": 3184,
+    "median_hammer_usd": 45875,
+    "pct_above_estimate": 41.9,
     "max_ratio": 56.8,
     "sources": [
       "Christie's",
@@ -33235,6 +33235,33 @@
       }
     },
     {
+      "norm_name": "A SMALL CELADON-GLAZED JAR AND COVER, SEAL MARK AND PERIOD OF YONGZHENG",
+      "display_name": "A Small Celadon-Glazed Jar And Cover, Seal Mark And Period Of Yongzheng",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 153600,
+        "avg_usd": 153600,
+        "total_label": "$154k",
+        "avg_label": "$154k",
+        "top_lot": {
+          "title": "清雍正 冬青釉帶蓋小水盂 《雍正年製》款",
+          "hammer_usd": 153600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清雍正 冬青釉帶蓋小水盂 《雍正年製》款",
+          "ratio": 0.17
+        }
+      }
+    },
+    {
       "norm_name": "BRUSSELS SCHOOL, CIRCA 1500",
       "display_name": "Brussels School, Circa 1500",
       "dates": "",
@@ -36870,6 +36897,33 @@
       }
     },
     {
+      "norm_name": "JOAQUIM MIR TRINXET",
+      "display_name": "Joaquim Mir Trinxet",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 109000,
+        "avg_usd": 109000,
+        "total_label": "$109k",
+        "avg_label": "$109k",
+        "top_lot": {
+          "title": "Verdant Landscape (Paisaje enmarcado por grandes árboles)",
+          "hammer_usd": 109000,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Verdant Landscape (Paisaje enmarcado por grandes árboles)",
+          "ratio": 1.09
+        }
+      }
+    },
+    {
       "norm_name": "GUILLERMO KUITCA",
       "display_name": "Guillermo Kuitca",
       "dates": "",
@@ -38155,6 +38209,33 @@
       }
     },
     {
+      "norm_name": "CONSTANTINOS VOLANAKIS",
+      "display_name": "Constantinos Volanakis",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 98100,
+        "avg_usd": 98100,
+        "total_label": "$98k",
+        "avg_label": "$98k",
+        "top_lot": {
+          "title": "The Pier",
+          "hammer_usd": 98100,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Pier",
+          "ratio": 0.98
+        }
+      }
+    },
+    {
       "norm_name": "BEATRIZ MILHAZES",
       "display_name": "Beatriz Milhazes",
       "dates": "",
@@ -39135,6 +39216,33 @@
       }
     },
     {
+      "norm_name": "GUILLAUME SEIGNAC",
+      "display_name": "Guillaume Seignac",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 90590,
+        "avg_usd": 45295,
+        "total_label": "$91k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "Odalisque",
+          "hammer_usd": 46990,
+          "sale_name": "19Th 20Th Century European Art Auction L26230"
+        },
+        "top_ratio_lot": {
+          "title": "Odalisque",
+          "ratio": 3.13
+        }
+      }
+    },
+    {
       "norm_name": "ÓSCAR DOMÍNGUEZ",
       "display_name": "Óscar Domínguez",
       "dates": "",
@@ -39727,6 +39835,33 @@
       }
     },
     {
+      "norm_name": "JEAN-BAPTISTE AUGUSTE CLÉSINGER",
+      "display_name": "Jean-Baptiste Auguste Clésinger",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 88900,
+        "avg_usd": 44450,
+        "total_label": "$89k",
+        "avg_label": "$44k",
+        "top_lot": {
+          "title": "Taureau Romain (Roman Bull)",
+          "hammer_usd": 53340,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Taureau Romain (Roman Bull)",
+          "ratio": 7.62
+        }
+      }
+    },
+    {
       "norm_name": "ANNE SEYMOUR DAMER",
       "display_name": "Anne Seymour Damer",
       "dates": "",
@@ -39996,6 +40131,33 @@
           "title": "TANG DYNASTY (618-907)",
           "hammer_usd": 85197,
           "sale_name": "Important Chinese Ceramics and Works of Art"
+        }
+      }
+    },
+    {
+      "norm_name": "GIUSEPPE BERNARDINO BISON",
+      "display_name": "Giuseppe Bernardino Bison",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 84820,
+        "avg_usd": 42410,
+        "total_label": "$85k",
+        "avg_label": "$42k",
+        "top_lot": {
+          "title": "Views of Venice",
+          "hammer_usd": 70850,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Venice, the Piazzetta di San Marco with the Doge's Palace",
+          "ratio": 0.93
         }
       }
     },
@@ -41146,6 +41308,33 @@
       }
     },
     {
+      "norm_name": "FÉLIX ZIEM",
+      "display_name": "Félix Ziem",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 77320,
+        "avg_usd": 38660,
+        "total_label": "$77k",
+        "avg_label": "$39k",
+        "top_lot": {
+          "title": "The Exit of the Bucentaure, Venice",
+          "hammer_usd": 53340,
+          "sale_name": "19Th 20Th Century European Art Auction L26230"
+        },
+        "top_ratio_lot": {
+          "title": "The Exit of the Bucentaure, Venice",
+          "ratio": 1.07
+        }
+      }
+    },
+    {
       "norm_name": "PETER HALLEY",
       "display_name": "Peter Halley",
       "dates": "",
@@ -41288,6 +41477,33 @@
           "title": "Water Towers",
           "hammer_usd": 76800,
           "sale_name": "Post-War and Contemporary Art Day Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'DRAGON' BOWL, MARK AND PERIOD OF KANGXI",
+      "display_name": "A Blue And White 'Dragon' Bowl, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 76800,
+        "avg_usd": 76800,
+        "total_label": "$77k",
+        "avg_label": "$77k",
+        "top_lot": {
+          "title": "清康熙 青花海水龍紋盌 《大清康熙年製》款",
+          "hammer_usd": 76800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花海水龍紋盌 《大清康熙年製》款",
+          "ratio": 0.77
         }
       }
     },
@@ -42011,6 +42227,33 @@
         "top_ratio_lot": {
           "title": "Gao Jianfu, Calligraphy Inscription",
           "ratio": 0.94
+        }
+      }
+    },
+    {
+      "norm_name": "JOSEPH-NOËL SYLVESTRE",
+      "display_name": "Joseph-Noël Sylvestre",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 70850,
+        "avg_usd": 70850,
+        "total_label": "$71k",
+        "avg_label": "$71k",
+        "top_lot": {
+          "title": "François Rude Working on the Arc de Triomphe",
+          "hammer_usd": 70850,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "François Rude Working on the Arc de Triomphe",
+          "ratio": 0.89
         }
       }
     },
@@ -44488,6 +44731,33 @@
       }
     },
     {
+      "norm_name": "A PAIR OF WUCAI 'FISH' CUPS, MARKS AND PERIOD OF KANGXI",
+      "display_name": "A Pair Of Wucai 'Fish' Cups, Marks And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 57600,
+        "avg_usd": 57600,
+        "total_label": "$58k",
+        "avg_label": "$58k",
+        "top_lot": {
+          "title": "清康熙 五彩山水魚藻圖鈴鐺杯一對 《大清康熙年製》款",
+          "hammer_usd": 57600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 五彩山水魚藻圖鈴鐺杯一對 《大清康熙年製》款",
+          "ratio": 0.16
+        }
+      }
+    },
+    {
       "norm_name": "A CARVED SMALL QINGBAI 'LOTUS' JAR AND COVER",
       "display_name": "A Carved Small Qingbai 'Lotus' Jar And Cover",
       "dates": "",
@@ -45380,6 +45650,60 @@
       }
     },
     {
+      "norm_name": "A YELLOW-GLAZED BOWL, MARK AND PERIOD OF ZHENGDE",
+      "display_name": "A Yellow-Glazed Bowl, Mark And Period Of Zhengde",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 53760,
+        "avg_usd": 53760,
+        "total_label": "$54k",
+        "avg_label": "$54k",
+        "top_lot": {
+          "title": "明正德 黃釉盌 《大明正德年製》款",
+          "hammer_usd": 53760,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明正德 黃釉盌 《大明正德年製》款",
+          "ratio": 0.72
+        }
+      }
+    },
+    {
+      "norm_name": "A RUSSET JADE PIG DRAGON, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Russet Jade Pig Dragon, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 53760,
+        "avg_usd": 53760,
+        "total_label": "$54k",
+        "avg_label": "$54k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 玉豬龍",
+          "hammer_usd": 53760,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 玉豬龍",
+          "ratio": 0.12
+        }
+      }
+    },
+    {
       "norm_name": "JUSTIN CAGUIAT",
       "display_name": "Justin Caguiat",
       "dates": "",
@@ -45457,33 +45781,6 @@
         "top_ratio_lot": {
           "title": "'And a neglected Looking-glass, And the Child cared nothing ",
           "ratio": 2.13
-        }
-      }
-    },
-    {
-      "norm_name": "FÉLIX ZIEM",
-      "display_name": "Félix Ziem",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 53340,
-        "avg_usd": 53340,
-        "total_label": "$53k",
-        "avg_label": "$53k",
-        "top_lot": {
-          "title": "The Exit of the Bucentaure, Venice",
-          "hammer_usd": 53340,
-          "sale_name": "19Th 20Th Century European Art Auction L26230"
-        },
-        "top_ratio_lot": {
-          "title": "The Exit of the Bucentaure, Venice",
-          "ratio": 1.07
         }
       }
     },
@@ -45807,6 +46104,33 @@
         "top_ratio_lot": {
           "title": "7 Fiori",
           "ratio": 2.06
+        }
+      }
+    },
+    {
+      "norm_name": "ANTOINE-LOUIS BARYE",
+      "display_name": "Antoine-Louis Barye",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 51435,
+        "avg_usd": 17145,
+        "total_label": "$51k",
+        "avg_label": "$17k",
+        "top_lot": {
+          "title": "Lion assis, no. 1 (Seated Lion, no. 1)",
+          "hammer_usd": 22860,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Lion assis, no. 1 (Seated Lion, no. 1)",
+          "ratio": 3.27
         }
       }
     },
@@ -46391,6 +46715,33 @@
       }
     },
     {
+      "norm_name": "BROR LINDH",
+      "display_name": "Bror Lindh",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 49050,
+        "avg_usd": 49050,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "Snow-covered fir trees",
+          "hammer_usd": 49050,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Snow-covered fir trees",
+          "ratio": 1.23
+        }
+      }
+    },
+    {
       "norm_name": "FRIEDRICH KUNATH",
       "display_name": "Friedrich Kunath",
       "dates": "",
@@ -46552,6 +46903,33 @@
           "title": "Portrait of Adam Rolland of Gask (1734-1819), seated full-le",
           "hammer_usd": 48768,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ALFRED STEVENS",
+      "display_name": "Alfred Stevens",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 48660,
+        "avg_usd": 24330,
+        "total_label": "$49k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "Emotioned",
+          "hammer_usd": 28340,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Reading hour",
+          "ratio": 1.16
         }
       }
     },
@@ -47241,33 +47619,6 @@
       }
     },
     {
-      "norm_name": "GUILLAUME SEIGNAC",
-      "display_name": "Guillaume Seignac",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 46990,
-        "avg_usd": 46990,
-        "total_label": "$47k",
-        "avg_label": "$47k",
-        "top_lot": {
-          "title": "Odalisque",
-          "hammer_usd": 46990,
-          "sale_name": "19Th 20Th Century European Art Auction L26230"
-        },
-        "top_ratio_lot": {
-          "title": "Odalisque",
-          "ratio": 3.13
-        }
-      }
-    },
-    {
       "norm_name": "SUGIMOTO HIROSHI",
       "display_name": "Sugimoto Hiroshi",
       "dates": "",
@@ -47883,6 +48234,33 @@
       }
     },
     {
+      "norm_name": "A CELADON JADE AXE, YUE, NEOLITHIC PERIOD",
+      "display_name": "A Celadon Jade Axe, Yue, Neolithic Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 44800,
+        "avg_usd": 44800,
+        "total_label": "$45k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "新石器時代 青玉鉞",
+          "hammer_usd": 44800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 青玉鉞",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "WENCESLAUS HOLLAR",
       "display_name": "Wenceslaus Hollar",
       "dates": "",
@@ -48149,6 +48527,33 @@
         "top_ratio_lot": {
           "title": "Last One Out",
           "ratio": 1.26
+        }
+      }
+    },
+    {
+      "norm_name": "JEAN-BAPTISTE GREUZE",
+      "display_name": "Jean-Baptiste Greuze",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 43600,
+        "avg_usd": 43600,
+        "total_label": "$44k",
+        "avg_label": "$44k",
+        "top_lot": {
+          "title": "Portrait of a Young Girl in Profile",
+          "hammer_usd": 43600,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of a Young Girl in Profile",
+          "ratio": 0.62
         }
       }
     },
@@ -48737,6 +49142,60 @@
         "top_ratio_lot": {
           "title": "南宋 龍泉窰青釉斗笠盞",
           "ratio": 0.16
+        }
+      }
+    },
+    {
+      "norm_name": "A RED-GLAZED VASE, YUHUCHUNPING, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Red-Glazed Vase, Yuhuchunping, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 40960,
+        "avg_usd": 40960,
+        "total_label": "$41k",
+        "avg_label": "$41k",
+        "top_lot": {
+          "title": "清乾隆 紅釉玉壺春瓶 《大清乾隆年製》款",
+          "hammer_usd": 40960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 紅釉玉壺春瓶 《大清乾隆年製》款",
+          "ratio": 0.18
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CELADON JADE 'BIRD' PIN, NEOLITHIC PERIOD, SHIJIAHE CULTURE",
+      "display_name": "A Pale Celadon Jade 'Bird' Pin, Neolithic Period, Shijiahe Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 40960,
+        "avg_usd": 40960,
+        "total_label": "$41k",
+        "avg_label": "$41k",
+        "top_lot": {
+          "title": "新石器時代 石家河文化 青白玉鳥型笄",
+          "hammer_usd": 40960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 石家河文化 青白玉鳥型笄",
+          "ratio": 0.27
         }
       }
     },
@@ -49564,6 +50023,33 @@
       }
     },
     {
+      "norm_name": "A WHITE-GLAZED 'LOTUS' VASE, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A White-Glazed 'Lotus' Vase, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 38400,
+        "avg_usd": 38400,
+        "total_label": "$38k",
+        "avg_label": "$38k",
+        "top_lot": {
+          "title": "清乾隆 白釉蓮紋雙繫瓶 《大清乾隆年製》款",
+          "hammer_usd": 38400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 白釉蓮紋雙繫瓶 《大清乾隆年製》款",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
       "norm_name": "SUZUKI HARUNOBU",
       "display_name": "Suzuki Harunobu",
       "dates": "",
@@ -50111,6 +50597,33 @@
       }
     },
     {
+      "norm_name": "A GILT-DECORATED DISH, MARK AND PERIOD OF YONGZHENG",
+      "display_name": "A Gilt-Decorated Dish, Mark And Period Of Yongzheng",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 35840,
+        "avg_usd": 35840,
+        "total_label": "$36k",
+        "avg_label": "$36k",
+        "top_lot": {
+          "title": "清雍正 金彩盤 《大清雍正年製》款",
+          "hammer_usd": 35840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清雍正 金彩盤 《大清雍正年製》款",
+          "ratio": 0.18
+        }
+      }
+    },
+    {
       "norm_name": "A BLACK LACQUER THREE-CASE INRO, JAPAN, EDO PERIOD (MID-LATE 19TH CENTURY)",
       "display_name": "A Black Lacquer Three-Case Inro, Japan, Edo Period (Mid-Late 19Th Century)",
       "dates": "",
@@ -50130,33 +50643,6 @@
           "title": "SIGNED HIDETERU",
           "hammer_usd": 35763,
           "sale_name": "Fine Asian Art"
-        }
-      }
-    },
-    {
-      "norm_name": "JEAN-BAPTISTE AUGUSTE CLÉSINGER",
-      "display_name": "Jean-Baptiste Auguste Clésinger",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 35560,
-        "avg_usd": 35560,
-        "total_label": "$36k",
-        "avg_label": "$36k",
-        "top_lot": {
-          "title": "Triomphe d'Ariane (The Triumph of Ariadne)",
-          "hammer_usd": 35560,
-          "sale_name": "19Th 20Th Century European Art Auction L26230"
-        },
-        "top_ratio_lot": {
-          "title": "Triomphe d'Ariane (The Triumph of Ariadne)",
-          "ratio": 2.37
         }
       }
     },
@@ -50696,6 +51182,33 @@
       }
     },
     {
+      "norm_name": "CORNELIS DE HEEM",
+      "display_name": "Cornelis De Heem",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 34880,
+        "avg_usd": 34880,
+        "total_label": "$35k",
+        "avg_label": "$35k",
+        "top_lot": {
+          "title": "Still life with fruits",
+          "hammer_usd": 34880,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Still life with fruits",
+          "ratio": 0.87
+        }
+      }
+    },
+    {
       "norm_name": "JAMINI ROY",
       "display_name": "Jamini Roy",
       "dates": "",
@@ -51104,6 +51617,33 @@
       }
     },
     {
+      "norm_name": "ITALIAN, 19TH CENTURY, AFTER THE ANTIQUE",
+      "display_name": "Italian, 19Th Century, After The Antique",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 33020,
+        "avg_usd": 33020,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "Pair of Busts of Antinous and Dionysus",
+          "hammer_usd": 33020,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Pair of Busts of Antinous and Dionysus",
+          "ratio": 6.6
+        }
+      }
+    },
+    {
       "norm_name": "ANITA RÉE",
       "display_name": "Anita Rée",
       "dates": "",
@@ -51150,6 +51690,60 @@
           "title": "TIBET, CIRCA 15TH CENTURY",
           "hammer_usd": 32768,
           "sale_name": "Indian, Himalayan and Southeast Asian Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ABRAHAM BISSCHOP",
+      "display_name": "Abraham Bisschop",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32700,
+        "avg_usd": 32700,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "Birds in a Park",
+          "hammer_usd": 32700,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Birds in a Park",
+          "ratio": 2.18
+        }
+      }
+    },
+    {
+      "norm_name": "JEAN-FRANÇOIS RAFFAËLLI",
+      "display_name": "Jean-François Raffaëlli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32700,
+        "avg_usd": 32700,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "Strolling along the Waterfront",
+          "hammer_usd": 32700,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Strolling along the Waterfront",
+          "ratio": 1.31
         }
       }
     },
@@ -52292,6 +52886,33 @@
       }
     },
     {
+      "norm_name": "MICHELANGELO DI PIETRO MEMBRINI",
+      "display_name": "Michelangelo Di Pietro Membrini",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30520,
+        "avg_usd": 30520,
+        "total_label": "$31k",
+        "avg_label": "$31k",
+        "top_lot": {
+          "title": "The Visitation",
+          "hammer_usd": 30520,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Visitation",
+          "ratio": 0.76
+        }
+      }
+    },
+    {
       "norm_name": "FREDERIC, LORD LEIGHTON",
       "display_name": "Frederic, Lord Leighton",
       "dates": "",
@@ -53107,6 +53728,60 @@
         "top_ratio_lot": {
           "title": "宋 青白釉獅子負瓶形香插",
           "ratio": 0.11
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'MANDARIN DUCK' 'DRAGON' BOWL, YUAN DYNASTY",
+      "display_name": "A Blue And White 'Mandarin Duck' 'Dragon' Bowl, Yuan Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 28160,
+        "avg_usd": 28160,
+        "total_label": "$28k",
+        "avg_label": "$28k",
+        "top_lot": {
+          "title": "元 青花荷塘鴛鴦圖印雲龍紋盌",
+          "hammer_usd": 28160,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元 青花荷塘鴛鴦圖印雲龍紋盌",
+          "ratio": 0.38
+        }
+      }
+    },
+    {
+      "norm_name": "AN APPLE-GREEN-GROUND FAMILLE-ROSE 'LOTUS' VASE, SEAL MARK AND PERIOD OF DAOGUANG",
+      "display_name": "An Apple-Green-Ground Famille-Rose 'Lotus' Vase, Seal Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 28160,
+        "avg_usd": 28160,
+        "total_label": "$28k",
+        "avg_label": "$28k",
+        "top_lot": {
+          "title": "清道光 蘋果綠地粉彩福壽蓮紋瓶 《大清道光年製》款",
+          "hammer_usd": 28160,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 蘋果綠地粉彩福壽蓮紋瓶 《大清道光年製》款",
+          "ratio": 0.09
         }
       }
     },
@@ -53939,6 +54614,33 @@
         "top_ratio_lot": {
           "title": "Babaza III, Philadelphia",
           "ratio": 2.74
+        }
+      }
+    },
+    {
+      "norm_name": "CORRADO GIAQUINTO",
+      "display_name": "Corrado Giaquinto",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 27250,
+        "avg_usd": 13625,
+        "total_label": "$27k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "Peace",
+          "hammer_usd": 16350,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Magnanimity",
+          "ratio": 0.87
         }
       }
     },
@@ -54900,6 +55602,60 @@
       }
     },
     {
+      "norm_name": "A RU-TYPE CELADON-GLAZED OCTANGULAR VASE, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Ru-Type Celadon-Glazed Octangular Vase, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25600,
+        "avg_usd": 25600,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "清乾隆 仿汝釉八方瓶 《大清乾隆年製》款",
+          "hammer_usd": 25600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 仿汝釉八方瓶 《大清乾隆年製》款",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A GREEN-ENAMELLED 'DRAGON' JAR, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Green-Enamelled 'Dragon' Jar, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25600,
+        "avg_usd": 25600,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "清乾隆 白地綠彩雲龍趕珠紋罐 《大清乾隆年製》款",
+          "hammer_usd": 25600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 白地綠彩雲龍趕珠紋罐 《大清乾隆年製》款",
+          "ratio": 0.21
+        }
+      }
+    },
+    {
       "norm_name": "SHINODA TOKO",
       "display_name": "Shinoda Toko",
       "dates": "",
@@ -55299,6 +56055,33 @@
         },
         "top_ratio_lot": {
           "title": "The Crucifixion",
+          "ratio": 10.16
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO ADRIAEN PIETERSZ. VAN DE VENNE",
+      "display_name": "Attributed To Adriaen Pietersz. Van De Venne",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "A candlelit tavern scene, with a couple revelling at a table",
+          "hammer_usd": 25400,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "A candlelit tavern scene, with a couple revelling at a table",
           "ratio": 10.16
         }
       }
@@ -56319,6 +57102,33 @@
       }
     },
     {
+      "norm_name": "MARTEN VAN CLEVE",
+      "display_name": "Marten Van Cleve",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23980,
+        "avg_usd": 23980,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "The Bedding Ceremony",
+          "hammer_usd": 23980,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Bedding Ceremony",
+          "ratio": 0.96
+        }
+      }
+    },
+    {
       "norm_name": "WILHELM SASNAL",
       "display_name": "Wilhelm Sasnal",
       "dates": "",
@@ -56342,6 +57152,33 @@
         "top_ratio_lot": {
           "title": "Smuggler",
           "ratio": 1.08
+        }
+      }
+    },
+    {
+      "norm_name": "ISIDORE-JULES BONHEUR",
+      "display_name": "Isidore-Jules Bonheur",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 23495,
+        "avg_usd": 11748,
+        "total_label": "$23k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "Mare and Stallion",
+          "hammer_usd": 12065,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Horse and Jockey",
+          "ratio": 2.86
         }
       }
     },
@@ -56419,6 +57256,114 @@
         "top_ratio_lot": {
           "title": "唐 邢窰白釉蓋罐",
           "ratio": 0.15
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF BLUE AND WHITE 'LOTUS' BOWLS, MARKS AND PERIOD OF KANGXI",
+      "display_name": "A Pair Of Blue And White 'Lotus' Bowls, Marks And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23040,
+        "avg_usd": 23040,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "清康熙 青花纏枝蓮紋盌 《大清康熙年製》款",
+          "hammer_usd": 23040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花纏枝蓮紋盌 《大清康熙年製》款",
+          "ratio": 0.14
+        }
+      }
+    },
+    {
+      "norm_name": "A DOUCAI 'FLOATING PETAL' CUP, QING DYNASTY, YONGZHENG PERIOD",
+      "display_name": "A Doucai 'Floating Petal' Cup, Qing Dynasty, Yongzheng Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23040,
+        "avg_usd": 23040,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "清雍正 闘彩落花流水盃 《大明成化年製》仿款",
+          "hammer_usd": 23040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清雍正 闘彩落花流水盃 《大明成化年製》仿款",
+          "ratio": 0.19
+        }
+      }
+    },
+    {
+      "norm_name": "A RUBY-GROUND FAMILLE-ROSE ‘LOTUS’ CUP, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Ruby-Ground Famille-Rose ‘Lotus’ Cup, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23040,
+        "avg_usd": 23040,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "清乾隆 胭脂紅地粉彩蕃蓮紋盃 《大清乾隆年製》款",
+          "hammer_usd": 23040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 胭脂紅地粉彩蕃蓮紋盃 《大清乾隆年製》款",
+          "ratio": 0.15
+        }
+      }
+    },
+    {
+      "norm_name": "A WUCAI ‘DRAGON AND PHOENIX’ BOWL, SEAL MARK AND PERIOD OF DAOGUANG",
+      "display_name": "A Wucai ‘Dragon And Phoenix’ Bowl, Seal Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23040,
+        "avg_usd": 23040,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "清道光 五彩龍鳳紋盌 《大清道光年製》款",
+          "hammer_usd": 23040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 五彩龍鳳紋盌 《大清道光年製》款",
+          "ratio": 0.26
         }
       }
     },
@@ -57092,6 +58037,60 @@
       }
     },
     {
+      "norm_name": "ITALIAN SCHOOL, 17TH CENTURY",
+      "display_name": "Italian School, 17Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21800,
+        "avg_usd": 21800,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "View of Palermo Cathedral",
+          "hammer_usd": 21800,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "View of Palermo Cathedral",
+          "ratio": 0.71
+        }
+      }
+    },
+    {
+      "norm_name": "A GREEN-GROUND BLUE AND WHITE 'CLOUD' BOWL, MARK AND PERIOD OF KANGXI",
+      "display_name": "A Green-Ground Blue And White 'Cloud' Bowl, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21760,
+        "avg_usd": 21760,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "清康熙 綠地青花祥雲紋盌 《大清康熙年製》款",
+          "hammer_usd": 21760,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 綠地青花祥雲紋盌 《大清康熙年製》款",
+          "ratio": 0.22
+        }
+      }
+    },
+    {
       "norm_name": "JEANNE MAMMEN",
       "display_name": "Jeanne Mammen",
       "dates": "",
@@ -57599,6 +58598,60 @@
       }
     },
     {
+      "norm_name": "AUGUSTE RAYNAUD",
+      "display_name": "Auguste Raynaud",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20710,
+        "avg_usd": 20710,
+        "total_label": "$21k",
+        "avg_label": "$21k",
+        "top_lot": {
+          "title": "Venus chastising Cupid",
+          "hammer_usd": 20710,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Venus chastising Cupid",
+          "ratio": 2.44
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED BLUE AND WHITE 'LOTUS' MONTH CUP, MARK AND PERIOD OF KANGXI",
+      "display_name": "An Inscribed Blue And White 'Lotus' Month Cup, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20480,
+        "avg_usd": 20480,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "清康熙 青花六月荷花花神盃 《大清康熙年製》款",
+          "hammer_usd": 20480,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花六月荷花花神盃 《大清康熙年製》款",
+          "ratio": 0.17
+        }
+      }
+    },
+    {
       "norm_name": "SAM MCKINNISS",
       "display_name": "Sam Mckinniss",
       "dates": "",
@@ -57649,33 +58702,6 @@
         "top_ratio_lot": {
           "title": "Mountain landscape",
           "ratio": 2.03
-        }
-      }
-    },
-    {
-      "norm_name": "ALFRED STEVENS",
-      "display_name": "Alfred Stevens",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 20320,
-        "avg_usd": 20320,
-        "total_label": "$20k",
-        "avg_label": "$20k",
-        "top_lot": {
-          "title": "Reading hour",
-          "hammer_usd": 20320,
-          "sale_name": "19Th 20Th Century European Art Auction L26230"
-        },
-        "top_ratio_lot": {
-          "title": "Reading hour",
-          "ratio": 1.16
         }
       }
     },
@@ -57957,6 +58983,33 @@
         "top_ratio_lot": {
           "title": "Untitled",
           "ratio": 0.91
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO LUCA GIORDANO",
+      "display_name": "Attributed To Luca Giordano",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19620,
+        "avg_usd": 19620,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "Christ and the Adulteress",
+          "hammer_usd": 19620,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Christ and the Adulteress",
+          "ratio": 0.78
         }
       }
     },
@@ -58295,6 +59348,87 @@
           "title": "The French '74 Hercule surrendering to H.M.S. Mars off Brest",
           "hammer_usd": 19202,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'EGRET AND LOTUS' DISH, YUAN DYNASTY",
+      "display_name": "A Blue And White 'Egret And Lotus' Dish, Yuan Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "元 青花路路連科紋花口盤",
+          "hammer_usd": 19200,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元 青花路路連科紋花口盤",
+          "ratio": 0.13
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'FLORAL' OVOID VASE, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Blue And White 'Floral' Ovoid Vase, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "清乾隆 青花花卉紋束頸尊 《大清乾隆年製》款",
+          "hammer_usd": 19200,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 青花花卉紋束頸尊 《大清乾隆年製》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A FAMILLE-ROSE 'BALSAM PEAR' BOWL, MARK AND PERIOD OF JIAQING",
+      "display_name": "A Famille-Rose 'Balsam Pear' Bowl, Mark And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "清嘉慶 粉彩過枝癩瓜紋盌 《大清嘉慶年製》款",
+          "hammer_usd": 19200,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 粉彩過枝癩瓜紋盌 《大清嘉慶年製》款",
+          "ratio": 0.15
         }
       }
     },
@@ -58684,6 +59818,33 @@
       }
     },
     {
+      "norm_name": "EDOUARD FRANÇOIS ZIER",
+      "display_name": "Edouard François Zier",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 18530,
+        "avg_usd": 18530,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "The Temptation of St. Thomas d'Aquin",
+          "hammer_usd": 18530,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Temptation of St. Thomas d'Aquin",
+          "ratio": 2.32
+        }
+      }
+    },
+    {
       "norm_name": "WILLIAM J. O'BRIEN",
       "display_name": "William J. O'Brien",
       "dates": "",
@@ -58834,6 +59995,33 @@
         "top_ratio_lot": {
           "title": "宋 越窰青釉牡丹紋溫盌",
           "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'LION' JARDINIÈRE, MARK AND PERIOD OF WANLI",
+      "display_name": "A Blue And White 'Lion' Jardinière, Mark And Period Of Wanli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17920,
+        "avg_usd": 17920,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "明萬曆 青花獅戲綉球紋缸 《大明萬曆年製》款",
+          "hammer_usd": 17920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明萬曆 青花獅戲綉球紋缸 《大明萬曆年製》款",
+          "ratio": 0.09
         }
       }
     },
@@ -59272,6 +60460,33 @@
       }
     },
     {
+      "norm_name": "LÉON TIRODE",
+      "display_name": "Léon Tirode",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17440,
+        "avg_usd": 17440,
+        "total_label": "$17k",
+        "avg_label": "$17k",
+        "top_lot": {
+          "title": "After a bath, a nude woman with flowers",
+          "hammer_usd": 17440,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "After a bath, a nude woman with flowers",
+          "ratio": 1.16
+        }
+      }
+    },
+    {
       "norm_name": "GRETA MAGNUSSON-GROSSMAN",
       "display_name": "Greta Magnusson-Grossman",
       "dates": "",
@@ -59538,6 +60753,33 @@
         "top_ratio_lot": {
           "title": "唐 鞏縣窰白釉執壺",
           "ratio": 0.14
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW-GLAZED JAR, MARK AND PERIOD OF KANGXI",
+      "display_name": "A Yellow-Glazed Jar, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 16640,
+        "avg_usd": 16640,
+        "total_label": "$17k",
+        "avg_label": "$17k",
+        "top_lot": {
+          "title": "清康熙 黃釉罐 《大清康熙年製》款",
+          "hammer_usd": 16640,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 黃釉罐 《大清康熙年製》款",
+          "ratio": 0.22
         }
       }
     },
@@ -60219,6 +61461,33 @@
       }
     },
     {
+      "norm_name": "JOSEPH BAIL",
+      "display_name": "Joseph Bail",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 15805,
+        "avg_usd": 7902,
+        "total_label": "$16k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "The Brioche",
+          "hammer_usd": 11990,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Brioche",
+          "ratio": 2.4
+        }
+      }
+    },
+    {
       "norm_name": "ÉMILE THÉODORE FRANDSEN",
       "display_name": "Émile Théodore Frandsen",
       "dates": "",
@@ -60461,6 +61730,60 @@
       }
     },
     {
+      "norm_name": "A PAIR OF RUBY-GROUND FAMILLE-ROSE 'LOTUS' CUP, SEAL MARK AND PERIOD OF JIAQING",
+      "display_name": "A Pair Of Ruby-Ground Famille-Rose 'Lotus' Cup, Seal Mark And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "清嘉慶 胭脂紫地粉彩纏枝蓮紋盃一對 《大清嘉慶年製》款",
+          "hammer_usd": 15360,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 胭脂紫地粉彩纏枝蓮紋盃一對 《大清嘉慶年製》款",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE DRAGON, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Celadon Jade Dragon, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 青玉龍",
+          "hammer_usd": 15360,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 青玉龍",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "TAL R",
       "display_name": "Tal R",
       "dates": "",
@@ -60553,6 +61876,33 @@
           "title": "SIR FRANK DICKSEE, P.R.A. (1853-1928), EDWIN BALE (1838-1923",
           "hammer_usd": 15323,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "GIOVANNI BATTISTA PITTONI",
+      "display_name": "Giovanni Battista Pittoni",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15260,
+        "avg_usd": 15260,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "The Blessing of Jacob",
+          "hammer_usd": 15260,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Blessing of Jacob",
+          "ratio": 1.02
         }
       }
     },
@@ -61558,6 +62908,60 @@
       }
     },
     {
+      "norm_name": "A FAHUA-GLAZED VASE, MEIPING, MING DYNASTY, 16TH CENTURY",
+      "display_name": "A Fahua-Glazed Vase, Meiping, Ming Dynasty, 16Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 14080,
+        "avg_usd": 14080,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "明十六世紀 琺華彩花卉紋梅瓶",
+          "hammer_usd": 14080,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明十六世紀 琺華彩花卉紋梅瓶",
+          "ratio": 0.28
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'DRAGON' BOWL, SEAL MARK AND PERIOD OF DAOGUANG",
+      "display_name": "A Blue And White 'Dragon' Bowl, Seal Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 14080,
+        "avg_usd": 14080,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "清道光 青花雲龍趕珠紋盌 《大清道光年製》款",
+          "hammer_usd": 14080,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 青花雲龍趕珠紋盌 《大清道光年製》款",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
       "norm_name": "JOAN MIRÓ | MAX ERNST",
       "display_name": "Joan Miró | Max Ernst",
       "dates": "",
@@ -61905,33 +63309,6 @@
         "top_ratio_lot": {
           "title": "The life of Samuel Johnson, 1791, 2 volumes, first edition o",
           "ratio": 1.12
-        }
-      }
-    },
-    {
-      "norm_name": "GIUSEPPE BERNARDINO BISON",
-      "display_name": "Giuseppe Bernardino Bison",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 13970,
-        "avg_usd": 13970,
-        "total_label": "$14k",
-        "avg_label": "$14k",
-        "top_lot": {
-          "title": "Venice, the Piazzetta di San Marco with the Doge's Palace",
-          "hammer_usd": 13970,
-          "sale_name": "Old Master Paintings Works On Paper Day Auction L26034"
-        },
-        "top_ratio_lot": {
-          "title": "Venice, the Piazzetta di San Marco with the Doge's Palace",
-          "ratio": 0.93
         }
       }
     },
@@ -62378,6 +63755,33 @@
         "top_ratio_lot": {
           "title": "An eagle defending its catch in the Highlands",
           "ratio": 1.91
+        }
+      }
+    },
+    {
+      "norm_name": "PIERRE-PAUL PRUD'HON",
+      "display_name": "Pierre-Paul Prud'Hon",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 13080,
+        "avg_usd": 13080,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "Study for Venus and Adonis",
+          "hammer_usd": 13080,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Study for Venus and Adonis",
+          "ratio": 0.87
         }
       }
     },
@@ -63131,6 +64535,222 @@
       }
     },
     {
+      "norm_name": "A BLUE AND WHITE 'LOTUS' STEM CUP, MARK AND PERIOD OF CHENGHUA",
+      "display_name": "A Blue And White 'Lotus' Stem Cup, Mark And Period Of Chenghua",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "明成化 青花纏枝蓮紋高足盃 《大明成化年製》款",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明成化 青花纏枝蓮紋高足盃 《大明成化年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON-GLAZED ‘DRAGON AND PHOENIX’ VASE, SEAL MARK AND PERIOD OF JIAQING",
+      "display_name": "A Celadon-Glazed ‘Dragon And Phoenix’ Vase, Seal Mark And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清嘉慶 青釉龍鳳紋瓶 《大清嘉慶年製》款",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 青釉龍鳳紋瓶 《大清嘉慶年製》款",
+          "ratio": 0.11
+        }
+      }
+    },
+    {
+      "norm_name": "A RUBY-GROUND BLUE AND WHITE 'THREE RAMS' BOWL, MARK AND PERIOD OF XIANFENG",
+      "display_name": "A Ruby-Ground Blue And White 'Three Rams' Bowl, Mark And Period Of Xianfeng",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清咸豐 外胭脂紅内青花三羊開泰盌 《大清咸豐年製》款",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清咸豐 外胭脂紅内青花三羊開泰盌 《大清咸豐年製》款",
+          "ratio": 0.11
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF FAMILLE-ROSE 'FRUIT' BOWLS, XIEZHU ZHUREN MARKS, QING DYNASTY, 19TH CENTURY - REPUBLICAN PERIOD",
+      "display_name": "A Pair Of Famille-Rose 'Fruit' Bowls, Xiezhu Zhuren Marks, Qing Dynasty, 19Th Century - Republican Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清十九世紀至民國 粉彩折枝花果紋折沿盌一對 《嶰竹主人造》款",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀至民國 粉彩折枝花果紋折沿盌一對 《嶰竹主人造》款",
+          "ratio": 0.18
+        }
+      }
+    },
+    {
+      "norm_name": "TWO YELLOW-GROUND FAMILLE-ROSE BOWLS, QING DYNASTY, 19TH CENTURY",
+      "display_name": "Two Yellow-Ground Famille-Rose Bowls, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清十九世紀 黃地粉彩盌兩件",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 黃地粉彩盌兩件",
+          "ratio": 0.17
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SANCAI-GLAZED HORSES AND MUSICIANS, TANG DYNASTY",
+      "display_name": "Two Sancai-Glazed Horses And Musicians, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "唐 三彩騎馬樂俑兩件",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "唐 三彩騎馬樂俑兩件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A STRINGS OF SEVEN JADE BEADS, NEOLITHIC PERIOD, LIANGZHU CULTURE",
+      "display_name": "A Strings Of Seven Jade Beads, Neolithic Period, Liangzhu Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "新石器時代 良渚文化 玉珠一串七件",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 良渚文化 玉珠一串七件",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "FRANÇOIS HENRI MORISSET",
+      "display_name": "François Henri Morisset",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 5,
+        "total_usd": 12753,
+        "avg_usd": 2551,
+        "total_label": "$13k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Georges Morisset with his daughters",
+          "hammer_usd": 4360,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Georges Morisset with his daughters",
+          "ratio": 1.09
+        }
+      }
+    },
+    {
       "norm_name": "THEODOR PALLADY",
       "display_name": "Theodor Pallady",
       "dates": "",
@@ -63396,6 +65016,33 @@
           "title": "Le panier de poires sur la table ronde",
           "hammer_usd": 12160,
           "sale_name": "Impressionist and Modern Art Day Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF IRON-RED-DECORATED 'DRAGON' CUPS, MARKS AND PERIOD OF GUANGXU",
+      "display_name": "A Pair Of Iron-Red-Decorated 'Dragon' Cups, Marks And Period Of Guangxu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12160,
+        "avg_usd": 12160,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "清光緒 礬紅彩雲龍紋小盃一對 《大清光緒年製》款",
+          "hammer_usd": 12160,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清光緒 礬紅彩雲龍紋小盃一對 《大清光緒年製》款",
+          "ratio": 0.14
         }
       }
     },
@@ -63939,6 +65586,33 @@
         "top_ratio_lot": {
           "title": "唐 邢窰白釉「 盈」字款罐",
           "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "THREE CALCIFIED JADE BEADS, NEOLITHIC PERIOD, LIANGZHU CULTURE",
+      "display_name": "Three Calcified Jade Beads, Neolithic Period, Liangzhu Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 11520,
+        "avg_usd": 11520,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "新石器時代 良渚文化 玉管三件",
+          "hammer_usd": 11520,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 良渚文化 玉管三件",
+          "ratio": 0.09
         }
       }
     },
@@ -64559,6 +66233,60 @@
       }
     },
     {
+      "norm_name": "A DOUCAI 'CHRYSANTHEMUM' JAR, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Doucai 'Chrysanthemum' Jar, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10880,
+        "avg_usd": 10880,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "清乾隆 闘彩團菊紋小罐 《大清乾隆年製》款",
+          "hammer_usd": 10880,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 闘彩團菊紋小罐 《大清乾隆年製》款",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'LINGZHI' THREE-SPOUTED VASE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Blue And White 'Lingzhi' Three-Spouted Vase, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10880,
+        "avg_usd": 10880,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "清十八世紀 青花靈芝紋三管瓶",
+          "hammer_usd": 10880,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青花靈芝紋三管瓶",
+          "ratio": 0.21
+        }
+      }
+    },
+    {
       "norm_name": "ÉMILE LOUIS PICAULT",
       "display_name": "Émile Louis Picault",
       "dates": "",
@@ -65097,6 +66825,114 @@
         "top_ratio_lot": {
           "title": "金 磁州窰黃綠釉花卉紋「冲」字枕",
           "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'SCHOLARS' BRUSHPOT, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Blue And White 'Scholars' Brushpot, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清康熙 青花高士圖筆筒",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花高士圖筆筒",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON-GLAZED 'BAT AND DOUBLE-GOURD' BOWL, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Celadon-Glazed 'Bat And Double-Gourd' Bowl, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清乾隆 青釉蝙蝠葫蘆紋雞心盌 《大清乾隆年製》款",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 青釉蝙蝠葫蘆紋雞心盌 《大清乾隆年製》款",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE-GROUND YELLOW-ENAMELLED 'DRAGON' BOWL, SEAL MARK AND PERIOD OF JIAQING",
+      "display_name": "A Blue-Ground Yellow-Enamelled 'Dragon' Bowl, Seal Mark And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清嘉慶 藍地黃彩雲龍紋盌 《大清嘉慶年製》",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 藍地黃彩雲龍紋盌 《大清嘉慶年製》",
+          "ratio": 0.14
+        }
+      }
+    },
+    {
+      "norm_name": "TWO BLUE-GLAZED CERAMICS, QING DYNASTY, 18TH CENTURY",
+      "display_name": "Two Blue-Glazed Ceramics, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清十八世紀 藍釉盤及爵盃",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 藍釉盤及爵盃",
+          "ratio": 0.17
         }
       }
     },
@@ -65647,6 +67483,87 @@
       }
     },
     {
+      "norm_name": "A BLUE AND WHITE 'FLOWER BASKET' DISH, MARK AND PERIOD OF WANLI",
+      "display_name": "A Blue And White 'Flower Basket' Dish, Mark And Period Of Wanli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9600,
+        "avg_usd": 9600,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "明萬曆 青花花籃紋盤 《大明萬曆年製》款",
+          "hammer_usd": 9600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明萬曆 青花花籃紋盤 《大明萬曆年製》款",
+          "ratio": 0.13
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE-GLAZED 'ELEPHANT' CONG-FORM VASE, SEAL MARK AND PERIOD OF JIAQING",
+      "display_name": "A Blue-Glazed 'Elephant' Cong-Form Vase, Seal Mark And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9600,
+        "avg_usd": 9600,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清嘉慶 藍釉象耳銜環琮式瓶 《大清嘉慶年製》款",
+          "hammer_usd": 9600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 藍釉象耳銜環琮式瓶 《大清嘉慶年製》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A STRINGS OF FIVE JADE BEADS, NEOLITHIC PERIOD, LIANGZHU CULTURE",
+      "display_name": "A Strings Of Five Jade Beads, Neolithic Period, Liangzhu Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9600,
+        "avg_usd": 9600,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "新石器時代 良渚文化 玉珠一串五件",
+          "hammer_usd": 9600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 良渚文化 玉珠一串五件",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
       "norm_name": "PAUL AÏZPIRI",
       "display_name": "Paul Aïzpiri",
       "dates": "",
@@ -65905,6 +67822,87 @@
         "top_ratio_lot": {
           "title": "宋 定窰白釉瓜棱執壺",
           "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'SCHOLARS' JARDINIÈRE, MARK AND PERIOD OF WANLI",
+      "display_name": "A Blue And White 'Scholars' Jardinière, Mark And Period Of Wanli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8960,
+        "avg_usd": 8960,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "明萬曆 青花高士圖罐 《萬曆年製》款",
+          "hammer_usd": 8960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明萬曆 青花高士圖罐 《萬曆年製》款",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A DOUCAI 'FLORAL' JARDINIÈRE STAND, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Doucai 'Floral' Jardinière Stand, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8960,
+        "avg_usd": 8960,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "清十八世紀 闘彩花卉紋花盆托",
+          "hammer_usd": 8960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 闘彩花卉紋花盆托",
+          "ratio": 0.18
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF DOUCAI 'LINGZHI' CUPS, SEAL MARKS AND PERIOD OF DAOGUANG",
+      "display_name": "A Pair Of Doucai 'Lingzhi' Cups, Seal Marks And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8960,
+        "avg_usd": 8960,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "清道光 闘彩靈芝紋小盃一對 《大清道光年製》款",
+          "hammer_usd": 8960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 闘彩靈芝紋小盃一對 《大清道光年製》款",
+          "ratio": 0.1
         }
       }
     },
@@ -66659,6 +68657,168 @@
       }
     },
     {
+      "norm_name": "A LANGYAO RED-GLAZED VASE, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Langyao Red-Glazed Vase, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清康熙 郎窰紅釉搖鈴尊",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 郎窰紅釉搖鈴尊",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A WUCAI 'DRAGON AND PHOENIX' BOWL, MARK AND PERIOD OF KANGXI",
+      "display_name": "A Wucai 'Dragon And Phoenix' Bowl, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清康熙 五彩龍鳳紋盌 《大清康熙年製》款",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 五彩龍鳳紋盌 《大清康熙年製》款",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'KUILONG' VASE, MARK AND PERIOD OF DAOGUANG",
+      "display_name": "A Blue And White 'Kuilong' Vase, Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清道光 青花夔龍紋盤口瓶 《大清道光年製》款",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 青花夔龍紋盤口瓶 《大清道光年製》款",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF DOUCAI 'BAMBOO AND LINGZHI FUNGUS' CUPS,  QING DYNASTY, JIAQING - DAOGUANG PERIOD",
+      "display_name": "A Pair Of Doucai 'Bamboo And Lingzhi Fungus' Cups,  Qing Dynasty, Jiaqing - Daoguang Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清嘉慶至道光 闘彩靈芝此君盃 一對",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶至道光 闘彩靈芝此君盃 一對",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A PINK-GROUND FAMILLE-ROSE SGRAFFIATO 'BUTTERFLY' VASE, YUHUCHUNPING, QING DYNASTY, 19TH CENTURY - 20TH CENTURY",
+      "display_name": "A Pink-Ground Famille-Rose Sgraffiato 'Butterfly' Vase, Yuhuchunping, Qing Dynasty, 19Th Century - 20Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清十九世紀至二十世紀 粉地軋道粉彩花蝶紋玉壺春瓶 《大清道光年製》仿款",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀至二十世紀 粉地軋道粉彩花蝶紋玉壺春瓶 《大清道光年製》仿款",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE OWL, SHANG DYNASTY",
+      "display_name": "A Celadon Jade Owl, Shang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "商 青玉鴞",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "商 青玉鴞",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
       "norm_name": "BRASSAI",
       "display_name": "Brassai",
       "dates": "",
@@ -67021,6 +69181,33 @@
       }
     },
     {
+      "norm_name": "AFTER ANTOINE-DENIS CHAUDET, ITALIAN, EARLY 19TH CENTURY",
+      "display_name": "After Antoine-Denis Chaudet, Italian, Early 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8255,
+        "avg_usd": 8255,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Bust of Napoleon Bonaparte",
+          "hammer_usd": 8255,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Bust of Napoleon Bonaparte",
+          "ratio": 0.97
+        }
+      }
+    },
+    {
       "norm_name": "ITALIAN, 19TH CENTURY",
       "display_name": "Italian, 19Th Century",
       "dates": "",
@@ -67044,6 +69231,33 @@
         "top_ratio_lot": {
           "title": "Column",
           "ratio": 2.54
+        }
+      }
+    },
+    {
+      "norm_name": "FRANÇOIS DE TROY",
+      "display_name": "François De Troy",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8175,
+        "avg_usd": 8175,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Signing the contract",
+          "hammer_usd": 8175,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Signing the contract",
+          "ratio": 0.65
         }
       }
     },
@@ -67624,6 +69838,33 @@
       }
     },
     {
+      "norm_name": "A PAIR OF IRON-RED 'DRAGON' DISHES, SEAL MARKS AND PERIOD OF QIANLONG",
+      "display_name": "A Pair Of Iron-Red 'Dragon' Dishes, Seal Marks And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清乾隆 礬紅彩龍紋小盤一對 《大清乾隆年製》款",
+          "hammer_usd": 7680,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 礬紅彩龍紋小盤一對 《大清乾隆年製》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "TOSA MITSUOKI",
       "display_name": "Tosa Mitsuoki",
       "dates": "",
@@ -67666,6 +69907,33 @@
           "title": "Two Dragons",
           "hammer_usd": 7620,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "WILLIAM AIKMAN",
+      "display_name": "William Aikman",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7620,
+        "avg_usd": 7620,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Portrait of Field Marshal John Campbell, 2nd Duke of Argyll ",
+          "hammer_usd": 7620,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of Field Marshal John Campbell, 2nd Duke of Argyll ",
+          "ratio": 1.09
         }
       }
     },
@@ -68116,6 +70384,87 @@
         "top_ratio_lot": {
           "title": "Ancient Ruins 遺址",
           "ratio": 0.18
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'LANDSCAPE' ROULEAU VASE, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Blue And White 'Landscape' Rouleau Vase, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7040,
+        "avg_usd": 7040,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "清康熙 青花高士山水圖棒槌瓶",
+          "hammer_usd": 7040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花高士山水圖棒槌瓶",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF RED-GLAZED DISHES, SEAL MARKS AND PERIOD OF QIANLONG",
+      "display_name": "A Pair Of Red-Glazed Dishes, Seal Marks And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7040,
+        "avg_usd": 7040,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "清乾隆 紅釉盤一對 《大清乾隆年製》款",
+          "hammer_usd": 7040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 紅釉盤一對 《大清乾隆年製》款",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE 'DRAGON' BEAD, WESTERN ZHOU DYNASTY",
+      "display_name": "A Celadon Jade 'Dragon' Bead, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7040,
+        "avg_usd": 7040,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "西周 青玉龍紋管形墜",
+          "hammer_usd": 7040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青玉龍紋管形墜",
+          "ratio": 0.05
         }
       }
     },
@@ -68636,6 +70985,60 @@
       }
     },
     {
+      "norm_name": "FOLLOWER OF NICOLAES VAN VERENDAEL",
+      "display_name": "Follower Of Nicolaes Van Verendael",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6540,
+        "avg_usd": 6540,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "Vase of Flowers",
+          "hammer_usd": 6540,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Vase of Flowers",
+          "ratio": 1.09
+        }
+      }
+    },
+    {
+      "norm_name": "FLEMISH SCHOOL, 17TH CENTURY",
+      "display_name": "Flemish School, 17Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6540,
+        "avg_usd": 6540,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "Young Hunter with a Fox Head",
+          "hammer_usd": 6540,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Young Hunter with a Fox Head",
+          "ratio": 1.31
+        }
+      }
+    },
+    {
       "norm_name": "A DING WHITE-GLAZED STEM CUP",
       "display_name": "A Ding White-Glazed Stem Cup",
       "dates": "",
@@ -69128,6 +71531,87 @@
       }
     },
     {
+      "norm_name": "A GUAN-TYPE VASE, MING DYNASTY",
+      "display_name": "A Guan-Type Vase, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "明 仿官釉貫耳瓶",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 仿官釉貫耳瓶",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CAFÉ-AU-LAIT-GLAZED OGEE BOWL, SEAL MARK AND PERIOD OF DAOGUANG",
+      "display_name": "A Pale Café-Au-Lait-Glazed Ogee Bowl, Seal Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清道光 米黃釉折腰盌 《大清道光年製》款",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 米黃釉折腰盌 《大清道光年製》款",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "TWO JADE BEADS, NEOLITHIC PERIOD",
+      "display_name": "Two Jade Beads, Neolithic Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "新石器時代 玉墜兩件",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 玉墜兩件",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "ROMAN SCHOOL, CIRCA 1590",
       "display_name": "Roman School, Circa 1590",
       "dates": "",
@@ -69328,6 +71812,87 @@
       }
     },
     {
+      "norm_name": "THREE SMALL CERAMICS, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "Three Small Ceramics, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清十八至十九世紀 瓷器三件",
+          "hammer_usd": 6144,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 瓷器三件",
+          "ratio": 0.12
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE INSCRIBED BLUE AND WHITE 'FISHING' CUPS, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "Five Inscribed Blue And White 'Fishing' Cups, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清康熙 青花垂釣圖詩文小盃五件 《若深珍藏》款",
+          "hammer_usd": 6144,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花垂釣圖詩文小盃五件 《若深珍藏》款",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF IRON-RED AND GREEN-ENAMELLED 'DRAGON AND PHOENIX' ZHADOUS, MARKS AND PERIOD OF DAOGUANG",
+      "display_name": "A Pair Of Iron-Red And Green-Enamelled 'Dragon And Phoenix' Zhadous, Marks And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清道光 礬紅綠彩團龍鳳紋渣斗一對 《大清道光年製》款",
+          "hammer_usd": 6144,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 礬紅綠彩團龍鳳紋渣斗一對 《大清道光年製》款",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
       "norm_name": "PAUL JUVENEL I (NUREMBERG 1579-1643 BRATISLAVA)",
       "display_name": "Paul Juvenel I (Nuremberg 1579-1643 Bratislava)",
       "dates": "",
@@ -69516,6 +72081,33 @@
           "title": "The Island of San Giorgio Maggiore, Venice, with the Punta d",
           "hammer_usd": 6081,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH SCHOOL, 19TH CENTURY",
+      "display_name": "French School, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5995,
+        "avg_usd": 5995,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "Young Girl with a Tambourine",
+          "hammer_usd": 5995,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Young Girl with a Tambourine",
+          "ratio": 0.71
         }
       }
     },
@@ -69939,6 +72531,87 @@
       }
     },
     {
+      "norm_name": "A BLUE AND WHITE 'DEER' VASE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Blue And White 'Deer' Vase, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八世紀 青花瑞鹿圖燈籠瓶",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青花瑞鹿圖燈籠瓶",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF YELLOW-GROUND FAMILLE-ROSE 'FLORAL' DISHES, SEAL MARKS AND PERIOD OF JIAQING",
+      "display_name": "A Pair Of Yellow-Ground Famille-Rose 'Floral' Dishes, Seal Marks And Period Of Jiaqing",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清嘉慶 黃地粉彩「萬壽無疆」盤一對 《大清嘉慶年製》款",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清嘉慶 黃地粉彩「萬壽無疆」盤一對 《大清嘉慶年製》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OD CALCIFIED JADE 'DRAGON' PENDANTS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "A Pair Od Calcified Jade 'Dragon' Pendants, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "東周戰國 玉龍紋珮一對",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 玉龍紋珮一對",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
       "norm_name": "AMÉDÉE DE LA PATELLIÈRE",
       "display_name": "Amédée De La Patellière",
       "dates": "",
@@ -70282,6 +72955,33 @@
       }
     },
     {
+      "norm_name": "FRANCESCO GIOVANI",
+      "display_name": "Francesco Giovani",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5232,
+        "avg_usd": 5232,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Portrait d'homme barbu",
+          "hammer_usd": 5232,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait d'homme barbu",
+          "ratio": 0.75
+        }
+      }
+    },
+    {
       "norm_name": "FRANZ XAVER BERGMANN",
       "display_name": "Franz Xaver Bergmann",
       "dates": "",
@@ -70592,6 +73292,141 @@
         },
         "top_ratio_lot": {
           "title": "南宋 龍泉窰青釉盌",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A COPPER-RED 'LOTUS' VASE, YUHUCHUNPING, YUAN DYNASTY",
+      "display_name": "A Copper-Red 'Lotus' Vase, Yuhuchunping, Yuan Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "元 釉裡紅蓮紋玉壺春瓶",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元 釉裡紅蓮紋玉壺春瓶",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL BLANC-DE-CHINE EWER AND COVER, MING DYNASTY",
+      "display_name": "A Small Blanc-De-Chine Ewer And Cover, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "明 德化白釉四繫硯滴",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 德化白釉四繫硯滴",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW-GROUND GRISAILLE-PAINTED 'DAYAZHAI' 'BIRD AND FLOWER' JARDINIÈRE, QING DYNASTY, GUANGXU PERIOD",
+      "display_name": "A Yellow-Ground Grisaille-Painted 'Dayazhai' 'Bird And Flower' Jardinière, Qing Dynasty, Guangxu Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清光緒 黃地墨彩花鳥紋長方倭角花盆 《大雅齋》、《永慶長春》款",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清光緒 黃地墨彩花鳥紋長方倭角花盆 《大雅齋》、《永慶長春》款",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF YELLOW-GROUND FAMILLE-ROSE 'DRAGON' BOWLS, MARKS AND PERIOD OF GUANGXU",
+      "display_name": "A Pair Of Yellow-Ground Famille-Rose 'Dragon' Bowls, Marks And Period Of Guangxu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清光緒 黃地粉彩開光龍紋盌一對 《大清光緒年製》款",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清光緒 黃地粉彩開光龍紋盌一對 《大清光緒年製》款",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "A JADE 'MASK' BEAD, CONG, NEOLITHIC PERIOD, LIANGZHU CULTURE",
+      "display_name": "A Jade 'Mask' Bead, Cong, Neolithic Period, Liangzhu Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "新石器時代良渚文化 琮形玉勒",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代良渚文化 琮形玉勒",
           "ratio": 0.04
         }
       }
@@ -70993,6 +73828,33 @@
       }
     },
     {
+      "norm_name": "FLEMISH SCHOOL, CIRCA 1500",
+      "display_name": "Flemish School, Circa 1500",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4905,
+        "avg_usd": 4905,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Saint Roch",
+          "hammer_usd": 4905,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "Saint Roch",
+          "ratio": 0.7
+        }
+      }
+    },
+    {
       "norm_name": "A QINGBAI LOBED FLOWER-FORM BOWL",
       "display_name": "A Qingbai Lobed Flower-Form Bowl",
       "dates": "",
@@ -71035,6 +73897,114 @@
           "title": "Portrait of a young girl, aged ten, in a white ruff and fur ",
           "hammer_usd": 4877,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A RETICULATED CELADON-GLAZED 'BASKET' VASE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Reticulated Celadon-Glazed 'Basket' Vase, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八世紀 青釉鏤空花籃尊",
+          "hammer_usd": 4864,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青釉鏤空花籃尊",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "TWO BLUE AND WHITE 'FLORAL' CERAMICS, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "Two Blue And White 'Floral' Ceramics, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八至十九世紀 青花花卉紋花插及水盂",
+          "hammer_usd": 4864,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 青花花卉紋花插及水盂",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE PIG-DRAGON, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Celadon Jade Pig-Dragon, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 青玉豬龍",
+          "hammer_usd": 4864,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 青玉豬龍",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CELADON JADE 'DRAGON' SLIT BEAD, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "A Pale Celadon Jade 'Dragon' Slit Bead, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "東周戰國 青白玉龍紋玦",
+          "hammer_usd": 4864,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青白玉龍紋玦",
+          "ratio": 0.07
         }
       }
     },
@@ -71250,6 +74220,33 @@
         "top_ratio_lot": {
           "title": "Le Saltimbanque",
           "ratio": 0.8
+        }
+      }
+    },
+    {
+      "norm_name": "THOMAS KITCHIN",
+      "display_name": "Thomas Kitchin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4826,
+        "avg_usd": 4826,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "A New Universal Atlas... fifth edition, London, 1801,",
+          "hammer_usd": 4826,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "A New Universal Atlas... fifth edition, London, 1801,",
+          "ratio": 0.97
         }
       }
     },
@@ -71731,6 +74728,60 @@
       }
     },
     {
+      "norm_name": "A PAIR OF BLUE AND WHITE 'LOTUS' SAUCER DISHES, MARKS AND PERIOD OF WANLI",
+      "display_name": "A Pair Of Blue And White 'Lotus' Saucer Dishes, Marks And Period Of Wanli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4480,
+        "avg_usd": 4480,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "明萬曆 青花纏枝蓮紋小盤一對 《大明萬曆年製》款",
+          "hammer_usd": 4480,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明萬曆 青花纏枝蓮紋小盤一對 《大明萬曆年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE BLADE, NEOLITHIC PERIOD",
+      "display_name": "A Celadon Jade Blade, Neolithic Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4480,
+        "avg_usd": 4480,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "新石器時代 青玉鉞",
+          "hammer_usd": 4480,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 青玉鉞",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
       "norm_name": "ARTHUR CONAN DOYLE",
       "display_name": "Arthur Conan Doyle",
       "dates": "",
@@ -71881,6 +74932,33 @@
         "top_ratio_lot": {
           "title": "La Torre di Malghera, from Vedute (Bromberg 2)",
           "ratio": 1.11
+        }
+      }
+    },
+    {
+      "norm_name": "LOUIS-LÉOPOLD BOILLY",
+      "display_name": "Louis-Léopold Boilly",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4360,
+        "avg_usd": 4360,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "The Tuileries Garden during the Restoration",
+          "hammer_usd": 4360,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Tuileries Garden during the Restoration",
+          "ratio": 0.73
         }
       }
     },
@@ -72158,6 +75236,114 @@
         "top_ratio_lot": {
           "title": "Coupe",
           "ratio": 1.52
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON-GLAZED 'LOTUS' INK PALETTE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Celadon-Glazed 'Lotus' Ink Palette, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清十八世紀 青釉蓮葉形筆覘",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青釉蓮葉形筆覘",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED FAMILLE-ROSE 'LANDSCAPE' BRUSHPOT BY ZHANG ZHITANG (1893-1971), DATED RENYIN YEAR, CORRESPONDING TO 1962",
+      "display_name": "An Inscribed Famille-Rose 'Landscape' Brushpot By Zhang Zhitang (1893-1971), Dated Renyin Year, Corresponding To 1962",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "壬寅年（1962年） 張志湯（1893 - 1971年）作粉彩山水圖筆筒 《亦陶齋》款",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "壬寅年（1962年） 張志湯（1893 - 1971年）作粉彩山水圖筆筒 《亦陶齋》款",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'LANDSCAPE' BRUSHPOT, MARK AND PERIOD OF KANGXI",
+      "display_name": "A Blue And White 'Landscape' Brushpot, Mark And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清康熙 青花山水圖筆筒 《大清康熙年製》款",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花山水圖筆筒 《大清康熙年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED IRON-RED-GROUND GILT-DECORATED AND FAMILLE-ROSE 'LANDSCAPE' TABLE SCREEN AND STAND, QING DYNASTY, 19TH CENTURY",
+      "display_name": "An Inscribed Iron-Red-Ground Gilt-Decorated And Famille-Rose 'Landscape' Table Screen And Stand, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清十九世紀 礬紅地描金山水圖詩文插屏 《乾》、《隆》、《大清乾隆年製》仿款",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 礬紅地描金山水圖詩文插屏 《乾》、《隆》、《大清乾隆年製》仿款",
+          "ratio": 0.05
         }
       }
     },
@@ -72624,6 +75810,168 @@
       }
     },
     {
+      "norm_name": "AN COPPER-RED AND UNDERGLAZE-BLUE 'BAT' BOWL, SEAL MARK AND PERIOD OF QIANLONG",
+      "display_name": "An Copper-Red And Underglaze-Blue 'Bat' Bowl, Seal Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清乾隆 青花釉裡紅洪福齊天紋盌 《大清乾隆年製》款",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 青花釉裡紅洪福齊天紋盌 《大清乾隆年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL BLUE AND WHITE 'WAVE' VASE, SHI GAN CAO TANG MARK, QING DYNASTY, QIANLONG - JIAQING PERIOD",
+      "display_name": "A Small Blue And White 'Wave' Vase, Shi Gan Cao Tang Mark, Qing Dynasty, Qianlong - Jiaqing Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清乾隆至嘉慶 青花海水紋小瓶 《斯干草堂》款",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆至嘉慶 青花海水紋小瓶 《斯干草堂》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A YIXING 'CHRYSANTHEMUM' TEAPOT, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Yixing 'Chrysanthemum' Teapot, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清康熙 宜興紫砂菊瓣式提梁壺",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 宜興紫砂菊瓣式提梁壺",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF FAMILLE-ROSE AND GILT-DECORATED 'BASKET' DISHES, SEAL MARKS AND PERIOD OF DAOGUANG",
+      "display_name": "A Pair Of Famille-Rose And Gilt-Decorated 'Basket' Dishes, Seal Marks And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清道光 粉彩描金花籃圖盤一對 《大清道光年製》款",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 粉彩描金花籃圖盤一對 《大清道光年製》款",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF YELLOW-GROUND FAMILLE-ROSE 'EIGHT DAOIST EMBLEMS' DISHES, MARKS AND PERIOD OF TONGZHI",
+      "display_name": "A Pair Of Yellow-Ground Famille-Rose 'Eight Daoist Emblems' Dishes, Marks And Period Of Tongzhi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清同治 黃地粉彩八仙賀壽紋盤一對 《大清同治年製》款",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清同治 黃地粉彩八仙賀壽紋盤一對 《大清同治年製》款",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE PALE CELADON JADE 'DRAGON' BEADS, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "Five Pale Celadon Jade 'Dragon' Beads, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周春秋 青白玉龍紋珠五件",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青白玉龍紋珠五件",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
       "norm_name": "BEEKEEPING",
       "display_name": "Beekeeping",
       "dates": "",
@@ -72940,6 +76288,33 @@
       }
     },
     {
+      "norm_name": "A PAIR BLUE AND WHITE 'FIGURE' CUPS, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Pair Blue And White 'Figure' Cups, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3584,
+        "avg_usd": 3584,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "清康熙 青花人物故事圖小盃兩件 《大明成化年製》仿款",
+          "hammer_usd": 3584,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花人物故事圖小盃兩件 《大明成化年製》仿款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
       "norm_name": "CORNELIUS VARLEY (LONDON 1781-1873)",
       "display_name": "Cornelius Varley (London 1781-1873)",
       "dates": "",
@@ -73059,6 +76434,33 @@
           "title": "EDO PERIOD (18TH CENTURY)",
           "hammer_usd": 3556,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AFTER PIERRE PARROCEL",
+      "display_name": "After Pierre Parrocel",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3556,
+        "avg_usd": 3556,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Portrait of George Keith, 10th Earl Marischal (1693–1778), h",
+          "hammer_usd": 3556,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of George Keith, 10th Earl Marischal (1693–1778), h",
+          "ratio": 0.89
         }
       }
     },
@@ -73502,6 +76904,33 @@
       }
     },
     {
+      "norm_name": "A SET OF BLUE AND WHITE 'FLOWER' BOWL AND DISH, MARKS AND PERIOD OF KANGXI",
+      "display_name": "A Set Of Blue And White 'Flower' Bowl And Dish, Marks And Period Of Kangxi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清康熙 青花花卉紋盌及盤一套 《康熙年製》款",
+          "hammer_usd": 3328,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花花卉紋盌及盤一套 《康熙年製》款",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
       "norm_name": "UTAGAWA YOSHIFUSA (ACT. 1837-1860)",
       "display_name": "Utagawa Yoshifusa (Act. 1837-1860)",
       "dates": "",
@@ -73521,6 +76950,33 @@
           "title": "The Ghost of Akugenta Taking Revenge on Nanba at the Nunobik",
           "hammer_usd": 3302,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "AFTER JEAN-ANTOINE WATTEAU",
+      "display_name": "After Jean-Antoine Watteau",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3302,
+        "avg_usd": 3302,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Garden landscape with a lady and three male figures (L'Avent",
+          "hammer_usd": 3302,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Garden landscape with a lady and three male figures (L'Avent",
+          "ratio": 1.89
         }
       }
     },
@@ -73967,6 +77423,87 @@
       }
     },
     {
+      "norm_name": "A PAIR OF FAMILLE-ROSE 'BAT AND PEACH' BOWLS, MARKS AND PERIOD OF GUANGXU",
+      "display_name": "A Pair Of Famille-Rose 'Bat And Peach' Bowls, Marks And Period Of Guangxu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清光緒 粉彩福壽雙全盌一對 《光緒年製》款",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清光緒 粉彩福壽雙全盌一對 《光緒年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SANCAI-GLAZED PILLOWS, TANG DYNASTY",
+      "display_name": "Two Sancai-Glazed Pillows, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 三彩枕兩件",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "唐 三彩枕兩件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOWISH-CELADON AND RUSSET JADE CONG, NEOLITHIC PERIOD, QIJIA CULTURE",
+      "display_name": "A Yellowish-Celadon And Russet Jade Cong, Neolithic Period, Qijia Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "新石器時代 齊家文化 青黃玉琮",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 齊家文化 青黃玉琮",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
       "norm_name": "WILLIAM FAITHORNE (CIRCA 1616-1691)",
       "display_name": "William Faithorne (Circa 1616-1691)",
       "dates": "",
@@ -74105,6 +77642,33 @@
           "title": "SIGNED SHOTO",
           "hammer_usd": 3048,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "BRITISH SCHOOL, CIRCA 1765",
+      "display_name": "British School, Circa 1765",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3048,
+        "avg_usd": 3048,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Portrait of George Drummond, 3rd Laird of Blair-Drummond (17",
+          "hammer_usd": 3048,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of George Drummond, 3rd Laird of Blair-Drummond (17",
+          "ratio": 1.22
         }
       }
     },
@@ -74444,6 +78008,87 @@
       }
     },
     {
+      "norm_name": "A WUCAI SECTIONED CIRCULAR BOX AND A BLUE AND WHITE-INLAID GILT-COPPER-ALLOY EWER, 17TH - 18TH CENTURY",
+      "display_name": "A Wucai Sectioned Circular Box And A Blue And White-Inlaid Gilt-Copper-Alloy Ewer, 17Th - 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "十七至十八世紀 五彩攢盒 及 或日本 銅鎏金嵌青花高士圖水注",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "十七至十八世紀 五彩攢盒 及 或日本 銅鎏金嵌青花高士圖水注",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE 'CHILONG' CYLINDRICAL VASES, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Blue And White 'Chilong' Cylindrical Vases, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清康熙 青花螭龍紋筒瓶",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花螭龍紋筒瓶",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "TWO WHITE JADE RINGS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Two White Jade Rings, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "東周戰國 白玉瑗兩件",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 白玉瑗兩件",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
       "norm_name": "NIKOLAI MIKHAILOVICH, GRAND DUKE",
       "display_name": "Nikolai Mikhailovich, Grand Duke",
       "dates": "",
@@ -74544,6 +78189,60 @@
           "title": "Cactus Flower",
           "hammer_usd": 2794,
           "sale_name": "Impressionist & Modern Works on Paper Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "AFTER ANTON VON MARON",
+      "display_name": "After Anton Von Maron",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2794,
+        "avg_usd": 2794,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Portrait of Cardinal František de Paula, Graf Herzan von Har",
+          "hammer_usd": 2794,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of Cardinal František de Paula, Graf Herzan von Har",
+          "ratio": 0.7
+        }
+      }
+    },
+    {
+      "norm_name": "AFTER GUILLAUME COUSTOU",
+      "display_name": "After Guillaume Coustou",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2794,
+        "avg_usd": 2794,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "The Marly Horses",
+          "hammer_usd": 2794,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "The Marly Horses",
+          "ratio": 1.12
         }
       }
     },
@@ -74859,6 +78558,249 @@
       }
     },
     {
+      "norm_name": "A COPPER-RED-GLAZED APPLE-SHAPED JAR, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Copper-Red-Glazed Apple-Shaped Jar, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十八世紀 紅釉蘋果尊",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 紅釉蘋果尊",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED YIXING TEAPOT AND COVER, QING DYNASTY, 19TH CENTURY",
+      "display_name": "An Inscribed Yixing Teapot And Cover, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 宜興紫砂蓋壺 《逸公製》、《留珮》款",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 宜興紫砂蓋壺 《逸公製》、《留珮》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A FAUX-PUDDINGSTONE-GROUND GRISAILLE-PAINTED 'LANDSCAPE' TEAPOT AND COVER, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Faux-Puddingstone-Ground Grisaille-Painted 'Landscape' Teapot And Cover, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 仿抱子石地開光墨彩山水圖蓋壺 《大清乾隆年製》仿款",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 仿抱子石地開光墨彩山水圖蓋壺 《大清乾隆年製》仿款",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON-GLAZED BLUE AND WHITE ARCHAISTIC VASE, QING DYNASTY, 17TH - 18TH CENTURY",
+      "display_name": "A Celadon-Glazed Blue And White Archaistic Vase, Qing Dynasty, 17Th - 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十七至十八世紀 青釉青花仿古貫耳壺",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十七至十八世紀 青釉青花仿古貫耳壺",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A WANGBU-STYLE BLUE AND WHITE 'BIRD' VASE, REPUBLICAN PERIOD",
+      "display_name": "A Wangbu-Style Blue And White 'Bird' Vase, Republican Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "民國 青花王步風格花鳥圖瓶 《大清雍正年製》仿款",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "民國 青花王步風格花鳥圖瓶 《大清雍正年製》仿款",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF CANTON ENAMEL YELLOW-GROUND 'FLORAL' BOWL WITH COVER AND SAUCER, QING DYNASTY, QIANLONG PERIOD",
+      "display_name": "A Set Of Canton Enamel Yellow-Ground 'Floral' Bowl With Cover And Saucer, Qing Dynasty, Qianlong Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清乾隆 銅胎廣東畫琺瑯纏枝花卉紋蓋碗及盤一套",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 銅胎廣東畫琺瑯纏枝花卉紋蓋碗及盤一套",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "TWO LONGQUAN CELADON-GLAZED 'FLOWER' VESSELS, YUAN - MING DYNASTY",
+      "display_name": "Two Longquan Celadon-Glazed 'Flower' Vessels, Yuan - Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "元至明 龍泉窰青釉劃花卉紋器兩件",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元至明 龍泉窰青釉劃花卉紋器兩件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SANCAI-GLAZED JARS, TANG DYNASTY",
+      "display_name": "Two Sancai-Glazed Jars, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 三彩小罐兩件",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "唐 三彩小罐兩件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE CELADON JADE BEADS, NEOLITHIC PERIOD, LIANGZHU CULTURE",
+      "display_name": "Five Celadon Jade Beads, Neolithic Period, Liangzhu Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "新時期文化 良渚文化 青玉珠五件",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新時期文化 良渚文化 青玉珠五件",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
       "norm_name": "FELICE GIANI",
       "display_name": "Felice Giani",
       "dates": "",
@@ -74959,6 +78901,33 @@
       }
     },
     {
+      "norm_name": "AFTER CASPAR NETSCHER",
+      "display_name": "After Caspar Netscher",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2540,
+        "avg_usd": 2540,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Portrait of Mary II, Queen of England, Scotland and Ireland ",
+          "hammer_usd": 2540,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of Mary II, Queen of England, Scotland and Ireland ",
+          "ratio": 1.02
+        }
+      }
+    },
+    {
       "norm_name": "LYUDMILA TOMOVA CLARK",
       "display_name": "Lyudmila Tomova Clark",
       "dates": "",
@@ -75055,6 +79024,33 @@
           "title": "LATE 15TH OR EARLY 16TH CENTURY, Saint Bartholomew",
           "hammer_usd": 2438,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF JADE ORNAMENTS, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Group Of Jade Ornaments, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2432,
+        "avg_usd": 2432,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 玉飾一組五件",
+          "hammer_usd": 2432,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 玉飾一組五件",
+          "ratio": 0.04
         }
       }
     },
@@ -75305,6 +79301,33 @@
       }
     },
     {
+      "norm_name": "A PINK-GROUND FAMILLE-ROSE 'LOTUS AND SHUANGXI' GOURD-SHAPED BOX AND COVER, SEAL MARK AND PERIOD OF DAOGUANG",
+      "display_name": "A Pink-Ground Famille-Rose 'Lotus And Shuangxi' Gourd-Shaped Box And Cover, Seal Mark And Period Of Daoguang",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2304,
+        "avg_usd": 2304,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清道光 粉地粉彩雙喜纏枝蓮紋葫蘆形蓋盒 《大清道光年製》款",
+          "hammer_usd": 2304,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清道光 粉地粉彩雙喜纏枝蓮紋葫蘆形蓋盒 《大清道光年製》款",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
       "norm_name": "ARTHUR CHIDLEY",
       "display_name": "Arthur Chidley",
       "dates": "",
@@ -75455,6 +79478,60 @@
         "top_ratio_lot": {
           "title": "Dessin automatique",
           "ratio": 1.43
+        }
+      }
+    },
+    {
+      "norm_name": "FERNAND TOUSSAINT",
+      "display_name": "Fernand Toussaint",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2180,
+        "avg_usd": 2180,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "The Album",
+          "hammer_usd": 2180,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Album",
+          "ratio": 0.55
+        }
+      }
+    },
+    {
+      "norm_name": "THREE JADE CONGS, NEOLITHIC PERIOD",
+      "display_name": "Three Jade Congs, Neolithic Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "新石器時代 玉琮三件",
+          "hammer_usd": 2176,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 玉琮三件",
+          "ratio": 0.03
         }
       }
     },
@@ -75859,6 +79936,33 @@
       }
     },
     {
+      "norm_name": "'THE EMPEROR’S CLOAK'",
+      "display_name": "'The Emperor’S Cloak'",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2032,
+        "avg_usd": 2032,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "A scarlet heavy weight broadcloth wool cloak, 19th century",
+          "hammer_usd": 2032,
+          "sale_name": "Noble & Private Collections including Property from the Abercairny Collection, Perthshire, and from Dinmore Manor, Herefordshire"
+        },
+        "top_ratio_lot": {
+          "title": "A scarlet heavy weight broadcloth wool cloak, 19th century",
+          "ratio": 1.63
+        }
+      }
+    },
+    {
       "norm_name": "A GROUP OF TWO JADE RINGS AND TWO AGATE RINGS",
       "display_name": "A Group Of Two Jade Rings And Two Agate Rings",
       "dates": "",
@@ -75974,6 +80078,60 @@
         "top_ratio_lot": {
           "title": "金 絞胎小罐",
           "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A TURQUOISE-GLAZED VASE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Turquoise-Glazed Vase, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清十八世紀 松石綠釉瓶",
+          "hammer_usd": 1920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 松石綠釉瓶",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE HOOF-SHAPED ORNAMENT, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Celadon Jade Hoof-Shaped Ornament, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 青玉馬蹄形器",
+          "hammer_usd": 1920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 青玉馬蹄形器",
+          "ratio": 0.02
         }
       }
     },
@@ -76205,6 +80363,141 @@
           "title": "The Judgement of Paris",
           "hammer_usd": 1760,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRÉDÉRIC-MARIUS DE BUZON",
+      "display_name": "Frédéric-Marius De Buzon",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1744,
+        "avg_usd": 1744,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "The Kabyle butcher",
+          "hammer_usd": 1744,
+          "sale_name": "Tableaux 1400 - 1900"
+        },
+        "top_ratio_lot": {
+          "title": "The Kabyle butcher",
+          "ratio": 0.35
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE FAMILLE-ROSE AND IRON-RED TRIPOD INCENSE BURNER AND COVER, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Large Famille-Rose And Iron-Red Tripod Incense Burner And Cover, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1664,
+        "avg_usd": 1664,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清十九世紀 粉彩龍紋蓋爐",
+          "hammer_usd": 1664,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 粉彩龍紋蓋爐",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A BLUE AND WHITE ARCHAISTIC 'MASK' VASE, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Blue And White Archaistic 'Mask' Vase, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1664,
+        "avg_usd": 1664,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清康熙 青花仿古獸面紋花觚",
+          "hammer_usd": 1664,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花仿古獸面紋花觚",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE HU AND A PAINTED POTTERY HU, HAN DYNASTY",
+      "display_name": "A Bronze Hu And A Painted Pottery Hu, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1664,
+        "avg_usd": 1664,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "漢 青銅雙耳蓋壺 及 彩繪陶壺",
+          "hammer_usd": 1664,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅雙耳蓋壺 及 彩繪陶壺",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN UNFINISHED CELADON JADE PIG-DRAGON, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "An Unfinished Celadon Jade Pig-Dragon, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1664,
+        "avg_usd": 1664,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 青玉半成品豬龍",
+          "hammer_usd": 1664,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 青玉半成品豬龍",
+          "ratio": 0.02
         }
       }
     },
@@ -76528,6 +80821,33 @@
       }
     },
     {
+      "norm_name": "A FAMILLE-ROSE 'FIGURES' BRUSH POT, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Famille-Rose 'Figures' Brush Pot, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1536,
+        "avg_usd": 1536,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清十九世紀 粉彩人物山水圖方勝形筆筒 《乾隆年製》仿款",
+          "hammer_usd": 1536,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 粉彩人物山水圖方勝形筆筒 《乾隆年製》仿款",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
       "norm_name": "ANTIQUARIAN BOOKS",
       "display_name": "Antiquarian Books",
       "dates": "",
@@ -76728,6 +81048,60 @@
       }
     },
     {
+      "norm_name": "A PAIR OF YELLOW-GLAZED 'DRAGON' DISHES, LATE MING DYNASTY",
+      "display_name": "A Pair Of Yellow-Glazed 'Dragon' Dishes, Late Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1408,
+        "avg_usd": 1408,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "明末 黃釉龍紋盤一對 《大明弘治年製》仿款",
+          "hammer_usd": 1408,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明末 黃釉龍紋盤一對 《大明弘治年製》仿款",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A JADE COLLARED DISC, BI, NEOLITHIC PERIOD, HONGSHAN CULTURE",
+      "display_name": "A Jade Collared Disc, Bi, Neolithic Period, Hongshan Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1408,
+        "avg_usd": 1408,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "新石器時代 紅山文化 青灰玉有領璧",
+          "hammer_usd": 1408,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 紅山文化 青灰玉有領璧",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "LESTER F. JOHNSON",
       "display_name": "Lester F. Johnson",
       "dates": "",
@@ -76778,6 +81152,33 @@
       }
     },
     {
+      "norm_name": "A BLUE AND WHITE 'BIRD AND FLOWER' VASE, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Blue And White 'Bird And Flower' Vase, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1280,
+        "avg_usd": 1280,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "清康熙 青花花鳥圖瓶",
+          "hammer_usd": 1280,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 青花花鳥圖瓶",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
       "norm_name": "UTAGAWA YOSHITORA (ACT. C. 1850-1870)",
       "display_name": "Utagawa Yoshitora (Act. C. 1850-1870)",
       "dates": "",
@@ -76824,6 +81225,33 @@
         "top_ratio_lot": {
           "title": "宋 黑釉盌",
           "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A JADE DISC, NEOLITHIC PERIOD, SHIJIAHE CULTURE",
+      "display_name": "A Jade Disc, Neolithic Period, Shijiahe Culture",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1216,
+        "avg_usd": 1216,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "新石器時代 石家河文化 玉飾",
+          "hammer_usd": 1216,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "新石器時代 石家河文化 玉飾",
+          "ratio": 0.02
         }
       }
     },
@@ -77370,6 +81798,33 @@
         },
         "top_ratio_lot": {
           "title": "金 三彩花卉紋枕",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A CALCIFIED JADE CONG, SHANG DYNASTY",
+      "display_name": "A Calcified Jade Cong, Shang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 832,
+        "avg_usd": 832,
+        "total_label": "$832",
+        "avg_label": "$832",
+        "top_lot": {
+          "title": "商 玉琮",
+          "hammer_usd": 832,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "商 玉琮",
           "ratio": 0.01
         }
       }
