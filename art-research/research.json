@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_lots": 8840,
+    "total_lots": 8957,
     "total_artists": 3379,
-    "median_hammer_usd": 40640,
-    "pct_above_estimate": 41.0,
+    "median_hammer_usd": 40320,
+    "pct_above_estimate": 41.2,
     "max_ratio": 56.8,
     "sources": [
       "Christie's",
@@ -240,6 +240,70 @@
       }
     },
     {
+      "norm_name": "ROY LICHTENSTEIN",
+      "display_name": "Roy Lichtenstein",
+      "dates": "1923–1997",
+      "nationality": "American",
+      "movement": "Pop Art · Ben-Day Dots · Comic Book",
+      "movement_id": "pop-art",
+      "bio": "Born in New York City, Lichtenstein studied at the Art Students League before WWII service interrupted his training. After Ohio State University and teaching positions, he began in the late 1950s with Abstract Expressionist-influenced work before abruptly pivoting around 1961 to comic-book imagery. Where Warhol chose celebrity and consumer goods, Lichtenstein chose commercial printing — specifically the Ben-Day dot process used in cheap colour printing, enlarged and hand-applied to canvas. The 'romance comics' series, the war comics, the brushstroke paintings that turn the AbEx gesture into a printed cliché — all probe the distance between original and reproduction. His later work systematically parsed the history of modernism: Monet's haystacks, Picasso's cubism, Art Deco, Surrealism — each rendered in his flat, dot-screened vernacular. He produced one of the most coherent and formally rigorous bodies of work in American Pop Art and commanded premium prices throughout his career.",
+      "famous_works": [
+        {
+          "title": "Whaam!",
+          "year": "1963",
+          "notes": "A diptych reproducing a panel from DC Comics' All-American Men of War. Two metres wide. Now in the Tate Modern collection — the apotheosis of the war comic source material."
+        },
+        {
+          "title": "Drowning Girl",
+          "year": "1963",
+          "notes": "A single panel from a romance comic. The woman's thought bubble — 'I don't care! I'd rather sink — than call Brad for help!' — is the complete text. One of the most debated works in Pop Art."
+        },
+        {
+          "title": "Brushstroke",
+          "year": "1965",
+          "notes": "A large brushstroke rendered in Ben-Day dots. The gesture of action painting turned into a printed cliché — the most economical critique of Abstract Expressionism ever made."
+        },
+        {
+          "title": "Reflections on Minerva",
+          "year": "1990",
+          "notes": "From the Reflections series, where printed imagery appears to reflect in glass or mirror. Meta-commentary on the relationship between image, reproduction, and surface."
+        }
+      ],
+      "lesser_known_works": [
+        {
+          "title": "Water Lily Pond with Reflections (Study)",
+          "year": "2000–2001",
+          "notes": "A late work from the Monet Haystack series — Monet's Impressionist shimmer flattened to dots and primary colours. Art history as subject matter and formal problem simultaneously."
+        },
+        {
+          "title": "Interior with Waterlilies",
+          "year": "1991",
+          "notes": "Combines domestic interior with Monet's water-lily surface. The intersection of two pictorial traditions — modernist abstraction and decorative illusionism — made explicit."
+        },
+        {
+          "title": "The Ring",
+          "year": "1962",
+          "notes": "An early work from the romance comic period. Less reproduced than Drowning Girl but structurally important — the source material still visible through the transformation."
+        }
+      ],
+      "dataset": {
+        "lot_count": 185,
+        "total_usd": 72167968,
+        "avg_usd": 392217,
+        "total_label": "$72.17M",
+        "avg_label": "$392k",
+        "top_lot": {
+          "title": "Reflections: Art",
+          "hammer_usd": 4500000,
+          "sale_name": "Contemporary Evening Auction, NY 2025"
+        },
+        "top_ratio_lot": {
+          "title": "Cover Image for Guggenheim Magazine",
+          "ratio": 9.29
+        }
+      }
+    },
+    {
       "norm_name": "JOAN MITCHELL",
       "display_name": "Joan Mitchell",
       "dates": "1925–1992",
@@ -354,70 +418,6 @@
         "top_ratio_lot": {
           "title": "Pierrot",
           "ratio": 6.4
-        }
-      }
-    },
-    {
-      "norm_name": "ROY LICHTENSTEIN",
-      "display_name": "Roy Lichtenstein",
-      "dates": "1923–1997",
-      "nationality": "American",
-      "movement": "Pop Art · Ben-Day Dots · Comic Book",
-      "movement_id": "pop-art",
-      "bio": "Born in New York City, Lichtenstein studied at the Art Students League before WWII service interrupted his training. After Ohio State University and teaching positions, he began in the late 1950s with Abstract Expressionist-influenced work before abruptly pivoting around 1961 to comic-book imagery. Where Warhol chose celebrity and consumer goods, Lichtenstein chose commercial printing — specifically the Ben-Day dot process used in cheap colour printing, enlarged and hand-applied to canvas. The 'romance comics' series, the war comics, the brushstroke paintings that turn the AbEx gesture into a printed cliché — all probe the distance between original and reproduction. His later work systematically parsed the history of modernism: Monet's haystacks, Picasso's cubism, Art Deco, Surrealism — each rendered in his flat, dot-screened vernacular. He produced one of the most coherent and formally rigorous bodies of work in American Pop Art and commanded premium prices throughout his career.",
-      "famous_works": [
-        {
-          "title": "Whaam!",
-          "year": "1963",
-          "notes": "A diptych reproducing a panel from DC Comics' All-American Men of War. Two metres wide. Now in the Tate Modern collection — the apotheosis of the war comic source material."
-        },
-        {
-          "title": "Drowning Girl",
-          "year": "1963",
-          "notes": "A single panel from a romance comic. The woman's thought bubble — 'I don't care! I'd rather sink — than call Brad for help!' — is the complete text. One of the most debated works in Pop Art."
-        },
-        {
-          "title": "Brushstroke",
-          "year": "1965",
-          "notes": "A large brushstroke rendered in Ben-Day dots. The gesture of action painting turned into a printed cliché — the most economical critique of Abstract Expressionism ever made."
-        },
-        {
-          "title": "Reflections on Minerva",
-          "year": "1990",
-          "notes": "From the Reflections series, where printed imagery appears to reflect in glass or mirror. Meta-commentary on the relationship between image, reproduction, and surface."
-        }
-      ],
-      "lesser_known_works": [
-        {
-          "title": "Water Lily Pond with Reflections (Study)",
-          "year": "2000–2001",
-          "notes": "A late work from the Monet Haystack series — Monet's Impressionist shimmer flattened to dots and primary colours. Art history as subject matter and formal problem simultaneously."
-        },
-        {
-          "title": "Interior with Waterlilies",
-          "year": "1991",
-          "notes": "Combines domestic interior with Monet's water-lily surface. The intersection of two pictorial traditions — modernist abstraction and decorative illusionism — made explicit."
-        },
-        {
-          "title": "The Ring",
-          "year": "1962",
-          "notes": "An early work from the romance comic period. Less reproduced than Drowning Girl but structurally important — the source material still visible through the transformation."
-        }
-      ],
-      "dataset": {
-        "lot_count": 69,
-        "total_usd": 66413968,
-        "avg_usd": 976676,
-        "total_label": "$66.41M",
-        "avg_label": "$977k",
-        "top_lot": {
-          "title": "Reflections: Art",
-          "hammer_usd": 4500000,
-          "sale_name": "Contemporary Evening Auction, NY 2025"
-        },
-        "top_ratio_lot": {
-          "title": "Setting Sun and Sea",
-          "ratio": 5.0
         }
       }
     },
@@ -50736,6 +50736,33 @@
       }
     },
     {
+      "norm_name": "VARIOUS ARTISTS",
+      "display_name": "Various Artists",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 36800,
+        "avg_usd": 18400,
+        "total_label": "$37k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "Les Portraits des hommes illustres françois qui sont peints ",
+          "hammer_usd": 21800,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Les Portraits des hommes illustres françois qui sont peints ",
+          "ratio": 8.72
+        }
+      }
+    },
+    {
       "norm_name": "KARL HARTUNG",
       "display_name": "Karl Hartung",
       "dates": "",
@@ -58465,33 +58492,6 @@
         "top_ratio_lot": {
           "title": "View of Palermo Cathedral",
           "ratio": 0.71
-        }
-      }
-    },
-    {
-      "norm_name": "VARIOUS ARTISTS",
-      "display_name": "Various Artists",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 21800,
-        "avg_usd": 21800,
-        "total_label": "$22k",
-        "avg_label": "$22k",
-        "top_lot": {
-          "title": "Les Portraits des hommes illustres françois qui sont peints ",
-          "hammer_usd": 21800,
-          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
-        },
-        "top_ratio_lot": {
-          "title": "Les Portraits des hommes illustres françois qui sont peints ",
-          "ratio": 8.72
         }
       }
     },
