@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total_lots": 4235,
-    "total_artists": 1532,
-    "median_hammer_usd": 95588,
+    "total_lots": 4535,
+    "total_artists": 1739,
+    "median_hammer_usd": 88200,
     "pct_above_estimate": 47.7,
     "max_ratio": 56.8,
     "sources": [
@@ -10,7 +10,7 @@
       "Ketterer Kunst",
       "Sotheby's"
     ],
-    "generated_at": "2026-12-17"
+    "generated_at": "2026-12-20"
   },
   "artists": [
     {
@@ -21704,6 +21704,29 @@
       }
     },
     {
+      "norm_name": "SIR ALFRED JAMES MUNNINGS, P.R.A., R.W.S. (MENDHAM, SUFFOLK 1878-1959 DEDHAM, ESSEX)",
+      "display_name": "Sir Alfred James Munnings, P.R.A., R.W.S. (Mendham, Suffolk 1878-1959 Dedham, Essex)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 675284,
+        "avg_usd": 337642,
+        "total_label": "$675k",
+        "avg_label": "$338k",
+        "top_lot": {
+          "title": "Brown Jack",
+          "hammer_usd": 640080,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "MILTON AVERY",
       "display_name": "Milton Avery",
       "dates": "",
@@ -22537,6 +22560,29 @@
         "top_ratio_lot": {
           "title": "\"...the event matured, accomplished in sight of all non-exis",
           "ratio": 0.73
+        }
+      }
+    },
+    {
+      "norm_name": "KATSUSHIKA HOKUSAI",
+      "display_name": "Katsushika Hokusai",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 8,
+        "total_usd": 549275,
+        "avg_usd": 78468,
+        "total_label": "$549k",
+        "avg_label": "$78k",
+        "top_lot": {
+          "title": "Standing Beauty",
+          "hammer_usd": 444500,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -24566,6 +24612,29 @@
       }
     },
     {
+      "norm_name": "LUCA GIORDANO (NAPLES 1634-1705)",
+      "display_name": "Luca Giordano (Naples 1634-1705)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 336042,
+        "avg_usd": 168021,
+        "total_label": "$336k",
+        "avg_label": "$168k",
+        "top_lot": {
+          "title": "A Philosopher",
+          "hammer_usd": 208026,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "ROSEMARIE TROCKEL",
       "display_name": "Rosemarie Trockel",
       "dates": "",
@@ -24616,6 +24685,29 @@
         "top_ratio_lot": {
           "title": "CALVAIRE",
           "ratio": 1.28
+        }
+      }
+    },
+    {
+      "norm_name": "SIR THOMAS LAWRENCE, P.R.A. (BRISTOL 1769-1830 LONDON)",
+      "display_name": "Sir Thomas Lawrence, P.R.A. (Bristol 1769-1830 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 320040,
+        "avg_usd": 320040,
+        "total_label": "$320k",
+        "avg_label": "$320k",
+        "top_lot": {
+          "title": "Portrait of Robert Stewart, 2nd Marquess of Londonderry, cal",
+          "hammer_usd": 320040,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -25268,6 +25360,29 @@
       }
     },
     {
+      "norm_name": "JEAN BAPTISTE CAMILLE COROT (PARIS 1796-1875)",
+      "display_name": "Jean Baptiste Camille Corot (Paris 1796-1875)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 288036,
+        "avg_usd": 288036,
+        "total_label": "$288k",
+        "avg_label": "$288k",
+        "top_lot": {
+          "title": "Martin au bord du lac. Un passeur barque et deux paysannes",
+          "hammer_usd": 288036,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "GEORGES BRAQUE",
       "display_name": "Georges Braque",
       "dates": "",
@@ -25912,6 +26027,29 @@
         "top_ratio_lot": {
           "title": "Purple Shadows of October (A Corner of the Barn I)",
           "ratio": 3.45
+        }
+      }
+    },
+    {
+      "norm_name": "ADOLPH VON MENZEL (BRESLAU 1815-1905 BERLIN)",
+      "display_name": "Adolph Von Menzel (Breslau 1815-1905 Berlin)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 256032,
+        "avg_usd": 256032,
+        "total_label": "$256k",
+        "avg_label": "$256k",
+        "top_lot": {
+          "title": "Kanzelpredigt in der Pfarrkirche zu Innsbruck",
+          "hammer_usd": 256032,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -27131,6 +27269,29 @@
       }
     },
     {
+      "norm_name": "RICHARD WESTALL, R.A. (HERTFORD 1765-1836 LONDON)",
+      "display_name": "Richard Westall, R.A. (Hertford 1765-1836 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 208026,
+        "avg_usd": 208026,
+        "total_label": "$208k",
+        "avg_label": "$208k",
+        "top_lot": {
+          "title": "The Grecian Marriage",
+          "hammer_usd": 208026,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "FRITZ KOENIG",
       "display_name": "Fritz Koenig",
       "dates": "",
@@ -27532,6 +27693,29 @@
         "top_ratio_lot": {
           "title": "Roy Lichtenstein, 'Masterpiece', 1962",
           "ratio": 2.0
+        }
+      }
+    },
+    {
+      "norm_name": "PAUL (JOANOVITS) JOVANOWICH (VRŠAC 1859 – 1957 VIENNA)",
+      "display_name": "Paul (Joanovits) Jovanowich (Vršac 1859 – 1957 Vienna)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 192024,
+        "avg_usd": 192024,
+        "total_label": "$192k",
+        "avg_label": "$192k",
+        "top_lot": {
+          "title": "The resting sentinel",
+          "hammer_usd": 192024,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -28670,6 +28854,29 @@
       }
     },
     {
+      "norm_name": "WILLEM VAN MIERIS (LEIDEN 1662-1747)",
+      "display_name": "Willem Van Mieris (Leiden 1662-1747)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 160020,
+        "avg_usd": 53340,
+        "total_label": "$160k",
+        "avg_label": "$53k",
+        "top_lot": {
+          "title": "The Death of Cleopatra",
+          "hammer_usd": 72009,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "ERNST YOHJI JÄGER",
       "display_name": "Ernst Yohji Jäger",
       "dates": "",
@@ -28805,6 +29012,56 @@
       }
     },
     {
+      "norm_name": "UTAGAWA HIROSHIGE",
+      "display_name": "Utagawa Hiroshige",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 32,
+        "total_usd": 157504,
+        "avg_usd": 5431,
+        "total_label": "$158k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Kameido ume yashiki (Plum estate, Kameido)",
+          "hammer_usd": 40640,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Harima Province: Maiko Beach (Harima, Maiko no hama) | Edo p",
+          "ratio": 2.4
+        }
+      }
+    },
+    {
+      "norm_name": "EDWARD SEAGO, R.W.S., R.B.A. (NORWICH 1910-1974 LONDON)",
+      "display_name": "Edward Seago, R.W.S., R.B.A. (Norwich 1910-1974 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 6,
+        "total_usd": 156500,
+        "avg_usd": 31300,
+        "total_label": "$156k",
+        "avg_label": "$31k",
+        "top_lot": {
+          "title": "Le Sacre Coeur, Montmartre",
+          "hammer_usd": 56007,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "BRUSSELS SCHOOL, CIRCA 1500",
       "display_name": "Brussels School, Circa 1500",
       "dates": "",
@@ -28909,6 +29166,29 @@
         "top_ratio_lot": {
           "title": "Coastal Motifs",
           "ratio": 2.12
+        }
+      }
+    },
+    {
+      "norm_name": "FRANCESCO GUARDI (VENICE 1712-1793)",
+      "display_name": "Francesco Guardi (Venice 1712-1793)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 152019,
+        "avg_usd": 76010,
+        "total_label": "$152k",
+        "avg_label": "$76k",
+        "top_lot": {
+          "title": "The interior courtyard of a Venetian palazzo, with two figur",
+          "hammer_usd": 120015,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -29534,6 +29814,29 @@
       }
     },
     {
+      "norm_name": "WILFRID GABRIEL DE GLEHN, R.A., N.E.A.C. (LONDON 1870-1951 STRATFORD-TONY, WILTSHIRE)",
+      "display_name": "Wilfrid Gabriel De Glehn, R.A., N.E.A.C. (London 1870-1951 Stratford-Tony, Wiltshire)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 136017,
+        "avg_usd": 136017,
+        "total_label": "$136k",
+        "avg_label": "$136k",
+        "top_lot": {
+          "title": "Summer Morning",
+          "hammer_usd": 136017,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "GOTTFRIED HELNWEIN",
       "display_name": "Gottfried Helnwein",
       "dates": "",
@@ -29831,6 +30134,29 @@
       }
     },
     {
+      "norm_name": "SIR EDWARD COLEY BURNE-JONES, BT., A.R.A., R.W.S. (BIRMINGHAM 1833-1898 LONDON)",
+      "display_name": "Sir Edward Coley Burne-Jones, Bt., A.R.A., R.W.S. (Birmingham 1833-1898 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 126416,
+        "avg_usd": 42139,
+        "total_label": "$126k",
+        "avg_label": "$42k",
+        "top_lot": {
+          "title": "Head of Philip Comyns Carr (b.1874), looking down, aged 7: s",
+          "hammer_usd": 88011,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "HENNI ALFTAN",
       "display_name": "Henni Alftan",
       "dates": "",
@@ -30043,6 +30369,29 @@
         "top_ratio_lot": {
           "title": "Untitled",
           "ratio": 2.4
+        }
+      }
+    },
+    {
+      "norm_name": "SALOMON VAN RUYSDAEL (NAARDEN 1600⁄3-1670 HAARLEM)",
+      "display_name": "Salomon Van Ruysdael (Naarden 1600⁄3-1670 Haarlem)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 120015,
+        "avg_usd": 120015,
+        "total_label": "$120k",
+        "avg_label": "$120k",
+        "top_lot": {
+          "title": "A river estuary with sailboats and fishermen pulling in nets",
+          "hammer_usd": 120015,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -30529,6 +30878,52 @@
         "top_ratio_lot": {
           "title": "Vor der Stadt",
           "ratio": 2.81
+        }
+      }
+    },
+    {
+      "norm_name": "MICHELE MARIESCHI (VENICE 1710-1743) AND STUDIO",
+      "display_name": "Michele Marieschi (Venice 1710-1743) And Studio",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 112014,
+        "avg_usd": 112014,
+        "total_label": "$112k",
+        "avg_label": "$112k",
+        "top_lot": {
+          "title": "Venice, the entrance to the Canareggio with San Geremia",
+          "hammer_usd": 112014,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "MONTAGUE DAWSON, F.R.S.A., R.S.M.A. (LONDON 1895-1973 SUSSEX)",
+      "display_name": "Montague Dawson, F.R.S.A., R.S.M.A. (London 1895-1973 Sussex)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 112014,
+        "avg_usd": 112014,
+        "total_label": "$112k",
+        "avg_label": "$112k",
+        "top_lot": {
+          "title": "Decks Awash",
+          "hammer_usd": 112014,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -31339,6 +31734,29 @@
       }
     },
     {
+      "norm_name": "FEDERICO ZANDOMENEGHI (VENICE 1841-1917 PARIS)",
+      "display_name": "Federico Zandomeneghi (Venice 1841-1917 Paris)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 104013,
+        "avg_usd": 104013,
+        "total_label": "$104k",
+        "avg_label": "$104k",
+        "top_lot": {
+          "title": "La Modiste",
+          "hammer_usd": 104013,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "KARA WALKER",
       "display_name": "Kara Walker",
       "dates": "",
@@ -31470,6 +31888,29 @@
         "top_ratio_lot": {
           "title": "Blumenstrauß (Flower Bouquet)",
           "ratio": 1.02
+        }
+      }
+    },
+    {
+      "norm_name": "INOUE YUICHI",
+      "display_name": "Inoue Yuichi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 101600,
+        "avg_usd": 101600,
+        "total_label": "$102k",
+        "avg_label": "$102k",
+        "top_lot": {
+          "title": "Shoku (To belong to, to pay attention to), 1976",
+          "hammer_usd": 101600,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -31848,6 +32289,52 @@
         "top_ratio_lot": {
           "title": "Dix-neuf petits tableaux en pile (Nineteen small paintings i",
           "ratio": 1.13
+        }
+      }
+    },
+    {
+      "norm_name": "STANISŁAW CHLEBOWSKI (POKUTYNTSI 1835 - 1884 KOWANÓWKO)",
+      "display_name": "Stanisław Chlebowski (Pokutyntsi 1835 - 1884 Kowanówko)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 96012,
+        "avg_usd": 96012,
+        "total_label": "$96k",
+        "avg_label": "$96k",
+        "top_lot": {
+          "title": "Holymen outside the Mosque at Bursa",
+          "hammer_usd": 96012,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "DOROTHEA SHARP, R.B.A., R.O.I., V.P.S.W.A. (KENT 1874-1955 LONDON)",
+      "display_name": "Dorothea Sharp, R.B.A., R.O.I., V.P.S.W.A. (Kent 1874-1955 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 96012,
+        "avg_usd": 32004,
+        "total_label": "$96k",
+        "avg_label": "$32k",
+        "top_lot": {
+          "title": "The rock pool",
+          "hammer_usd": 56007,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -32581,6 +33068,29 @@
       }
     },
     {
+      "norm_name": "FRANCESCO ZANIN (VENICE 1855-1888)",
+      "display_name": "Francesco Zanin (Venice 1855-1888)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 88011,
+        "avg_usd": 88011,
+        "total_label": "$88k",
+        "avg_label": "$88k",
+        "top_lot": {
+          "title": "La Scuola di San Marco looking towards the Chiesa dei Santi ",
+          "hammer_usd": 88011,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "MARÍA HELENA VIEIRA DA SILVA",
       "display_name": "María Helena Vieira Da Silva",
       "dates": "",
@@ -33175,6 +33685,52 @@
       }
     },
     {
+      "norm_name": "GEORGE DAWE, R.A. (LONDON 1781-1829)",
+      "display_name": "George Dawe, R.A. (London 1781-1829)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 76810,
+        "avg_usd": 76810,
+        "total_label": "$77k",
+        "avg_label": "$77k",
+        "top_lot": {
+          "title": "Portrait of Emperor Alexander I (1777-1825), small full-leng",
+          "hammer_usd": 76810,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR JOHN EVERETT MILLAIS, BT., P.R.A. (SOUTHAMPTON 1829-1896 LONDON)",
+      "display_name": "Sir John Everett Millais, Bt., P.R.A. (Southampton 1829-1896 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 76810,
+        "avg_usd": 76810,
+        "total_label": "$77k",
+        "avg_label": "$77k",
+        "top_lot": {
+          "title": "Portrait of Margaret Fuller Maitland",
+          "hammer_usd": 76810,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "AVIGDOR ARIKHA",
       "display_name": "Avigdor Arikha",
       "dates": "",
@@ -33553,6 +34109,29 @@
       }
     },
     {
+      "norm_name": "GEORGE HENRY, R.A., R.S.A., R.S.W. (IRVINE 1858-1943 GLASGOW)",
+      "display_name": "George Henry, R.A., R.S.A., R.S.W. (Irvine 1858-1943 Glasgow)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 72009,
+        "avg_usd": 72009,
+        "total_label": "$72k",
+        "avg_label": "$72k",
+        "top_lot": {
+          "title": "Spring (or 'In the bluebell wood')",
+          "hammer_usd": 72009,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "高劍父",
       "display_name": "高劍父",
       "dates": "",
@@ -33873,6 +34452,29 @@
         "top_ratio_lot": {
           "title": "Ohne Titel",
           "ratio": 2.29
+        }
+      }
+    },
+    {
+      "norm_name": "BERTHA WEGMANN (SOGLIO 1847–1926 COPENHAGEN)",
+      "display_name": "Bertha Wegmann (Soglio 1847–1926 Copenhagen)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 67208,
+        "avg_usd": 67208,
+        "total_label": "$67k",
+        "avg_label": "$67k",
+        "top_lot": {
+          "title": "Portrait of a lady",
+          "hammer_usd": 67208,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -34309,6 +34911,75 @@
       }
     },
     {
+      "norm_name": "WILLEM VAN AELST (DELFT 1627-1683 AMSTERDAM)",
+      "display_name": "Willem Van Aelst (Delft 1627-1683 Amsterdam)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 64008,
+        "avg_usd": 64008,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "A partridge, a hunting horn, hawking hoods and a gold-trimme",
+          "hammer_usd": 64008,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "EUGEN VON BLAAS (ALBANO LAZIALE 1843-1931 VENICE)",
+      "display_name": "Eugen Von Blaas (Albano Laziale 1843-1931 Venice)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 64008,
+        "avg_usd": 64008,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "Day dreaming (The red scarf)",
+          "hammer_usd": 64008,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOHN CONSTABLE, R.A. (EAST BERGHOLT 1776-1837 HAMPSTEAD)",
+      "display_name": "John Constable, R.A. (East Bergholt 1776-1837 Hampstead)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 64008,
+        "avg_usd": 64008,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "West Lodge, East Bergholt, with a hatchment",
+          "hammer_usd": 64008,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "LAWRENCE WEINER",
       "display_name": "Lawrence Weiner",
       "dates": "",
@@ -34494,6 +35165,52 @@
         "top_ratio_lot": {
           "title": "As Told in a Garden",
           "ratio": 0.64
+        }
+      }
+    },
+    {
+      "norm_name": "KAWAHARA KEIGA (1786-1860?)",
+      "display_name": "Kawahara Keiga (1786-1860?)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 63500,
+        "avg_usd": 63500,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "View of Nagasaki Harbour, 1823",
+          "hammer_usd": 63500,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A SOFT-METAL-INLAID SHIBUICHI TRIPOD INCENSE BURNER AND LID, MEIJI PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Soft-Metal-Inlaid Shibuichi Tripod Incense Burner And Lid, Meiji Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 63500,
+        "avg_usd": 63500,
+        "total_label": "$64k",
+        "avg_label": "$64k",
+        "top_lot": {
+          "title": "SIGNED ITTOSAI KANEYASU MASATOSHI (KANEYASU MASATOSHI; B. 18",
+          "hammer_usd": 63500,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -34737,6 +35454,75 @@
         "top_ratio_lot": {
           "title": "Sir Francis Dashwood At His Devotions",
           "ratio": 4.88
+        }
+      }
+    },
+    {
+      "norm_name": "EMILIAN SCHOOL",
+      "display_name": "Emilian School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 60808,
+        "avg_usd": 60808,
+        "total_label": "$61k",
+        "avg_label": "$61k",
+        "top_lot": {
+          "title": "SECOND HALF OF THE 14TH CENTURY, Christ as the Man of Sorrow",
+          "hammer_usd": 60808,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF MARCO RICCI (BELLUNO 1676-1729 VENICE)",
+      "display_name": "Circle Of Marco Ricci (Belluno 1676-1729 Venice)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 60808,
+        "avg_usd": 60808,
+        "total_label": "$61k",
+        "avg_label": "$61k",
+        "top_lot": {
+          "title": "A capriccio of Rome with the Colosseum and Pyramid, stonemas",
+          "hammer_usd": 60808,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JAMES POLLARD (LONDON 1792-1867)",
+      "display_name": "James Pollard (London 1792-1867)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 60808,
+        "avg_usd": 60808,
+        "total_label": "$61k",
+        "avg_label": "$61k",
+        "top_lot": {
+          "title": "The Finish of the Goodwood Cup, 1833, with Mr Kent's 'Rubini",
+          "hammer_usd": 60808,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -35223,6 +36009,75 @@
         "top_ratio_lot": {
           "title": "Day Tripper",
           "ratio": 1.24
+        }
+      }
+    },
+    {
+      "norm_name": "DUTCH SCHOOL",
+      "display_name": "Dutch School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 56007,
+        "avg_usd": 56007,
+        "total_label": "$56k",
+        "avg_label": "$56k",
+        "top_lot": {
+          "title": "FIRST HALF OF THE 17TH CENTURY, A rabbit and an earthenware ",
+          "hammer_usd": 56007,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JAKOB BOGDANI (PRESOV 1658-1724 FINCHLEY)",
+      "display_name": "Jakob Bogdani (Presov 1658-1724 Finchley)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 56007,
+        "avg_usd": 56007,
+        "total_label": "$56k",
+        "avg_label": "$56k",
+        "top_lot": {
+          "title": "A spaniel with a macaw, blue tit, bluejay and a bullfinch wi",
+          "hammer_usd": 56007,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ANGELICA KAUFFMAN, R.A. (CHUR, GRAUBÜNDEN 1741-1807 ROME)",
+      "display_name": "Angelica Kauffman, R.A. (Chur, Graubünden 1741-1807 Rome)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 56007,
+        "avg_usd": 56007,
+        "total_label": "$56k",
+        "avg_label": "$56k",
+        "top_lot": {
+          "title": "Penelope weeping over Ulysses's bow",
+          "hammer_usd": 56007,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -35875,6 +36730,75 @@
       }
     },
     {
+      "norm_name": "ARCANGELO DI JACOPO DEL SELLAIO (FLORENCE C. 1477⁄8-1530)",
+      "display_name": "Arcangelo Di Jacopo Del Sellaio (Florence C. 1477⁄8-1530)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 51206,
+        "avg_usd": 51206,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "Madonna and Child with Saint John the Baptist, in a landscap",
+          "hammer_usd": 51206,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "HAROLD HARVEY (PENZANCE 1874-1941 NEWLYN)",
+      "display_name": "Harold Harvey (Penzance 1874-1941 Newlyn)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 51206,
+        "avg_usd": 51206,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "Maytime",
+          "hammer_usd": 51206,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JESSICA HAYLLAR (LONDON 1858-1940 WORPLESDON, SURREY)",
+      "display_name": "Jessica Hayllar (London 1858-1940 Worplesdon, Surrey)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 51206,
+        "avg_usd": 51206,
+        "total_label": "$51k",
+        "avg_label": "$51k",
+        "top_lot": {
+          "title": "Another Gem",
+          "hammer_usd": 51206,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "JOSH SMITH",
       "display_name": "Josh Smith",
       "dates": "",
@@ -36006,6 +36930,29 @@
         "top_ratio_lot": {
           "title": "Untitled",
           "ratio": 2.0
+        }
+      }
+    },
+    {
+      "norm_name": "MARY LOUISA GOW, R.I. (LONDON 1851-1929)",
+      "display_name": "Mary Louisa Gow, R.I. (London 1851-1929)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 49606,
+        "avg_usd": 49606,
+        "total_label": "$50k",
+        "avg_label": "$50k",
+        "top_lot": {
+          "title": "The Gow Brothers, 1914",
+          "hammer_usd": 49606,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -36334,6 +37281,29 @@
       }
     },
     {
+      "norm_name": "UTAGAWA KUNIYOSHI",
+      "display_name": "Utagawa Kuniyoshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 12,
+        "total_usd": 48133,
+        "avg_usd": 4813,
+        "total_label": "$48k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Hito katamatte hito ni naru (Men come together to make a man",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "SOPHIA LOEB",
       "display_name": "Sophia Loeb",
       "dates": "",
@@ -36357,6 +37327,29 @@
         "top_ratio_lot": {
           "title": "O despertar do seu fogo ardente (The Awakening of Your Burni",
           "ratio": 8.0
+        }
+      }
+    },
+    {
+      "norm_name": "CHARLES EDWARD PERUGINI (NAPLES 1839-1918 LONDON)",
+      "display_name": "Charles Edward Perugini (Naples 1839-1918 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48006,
+        "avg_usd": 48006,
+        "total_label": "$48k",
+        "avg_label": "$48k",
+        "top_lot": {
+          "title": "Choosing a nosegay",
+          "hammer_usd": 48006,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -36519,6 +37512,29 @@
         "top_ratio_lot": {
           "title": "Der Schauspieler",
           "ratio": 1.08
+        }
+      }
+    },
+    {
+      "norm_name": "ENGLISH SCHOOL",
+      "display_name": "English School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 45766,
+        "avg_usd": 22883,
+        "total_label": "$46k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "CIRCA 1760, View of Green Park from Piccadilly, London, with",
+          "hammer_usd": 41605,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -36735,6 +37751,75 @@
         "top_ratio_lot": {
           "title": "Recto: Study for the figure in the foreground of the ‘Raft o",
           "ratio": 1.28
+        }
+      }
+    },
+    {
+      "norm_name": "DON SILVESTRO DEI GHERARDUCCI (FLORENCE 1339-1399)",
+      "display_name": "Don Silvestro Dei Gherarducci (Florence 1339-1399)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 44806,
+        "avg_usd": 44806,
+        "total_label": "$45k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "The Madonna of Humility",
+          "hammer_usd": 44806,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF MICHELANGELO MERISI DA CARAVAGGIO, CALLED CARAVAGGIO (MILAN 1571-1610 PORTO ERCOLE)",
+      "display_name": "Circle Of Michelangelo Merisi Da Caravaggio, Called Caravaggio (Milan 1571-1610 Porto Ercole)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 44806,
+        "avg_usd": 44806,
+        "total_label": "$45k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "The Denial of Saint Peter",
+          "hammer_usd": 44806,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "DAME LAURA KNIGHT, R.A., R.W.S. (LONG EATON, DERBYSHIRE 1877-1970 LONDON)",
+      "display_name": "Dame Laura Knight, R.A., R.W.S. (Long Eaton, Derbyshire 1877-1970 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 44806,
+        "avg_usd": 44806,
+        "total_label": "$45k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "View of a Cornfield: Corn Stooks",
+          "hammer_usd": 44806,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -37225,6 +38310,29 @@
       }
     },
     {
+      "norm_name": "HENRY SCOTT TUKE, R.A., R.W.S (YORK 1858-1929 CORNWALL)",
+      "display_name": "Henry Scott Tuke, R.A., R.W.S (York 1858-1929 Cornwall)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 41605,
+        "avg_usd": 41605,
+        "total_label": "$42k",
+        "avg_label": "$42k",
+        "top_lot": {
+          "title": "Keeping her off",
+          "hammer_usd": 41605,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "LOUIS MARCOUSSIS",
       "display_name": "Louis Marcoussis",
       "dates": "",
@@ -37657,6 +38765,29 @@
       }
     },
     {
+      "norm_name": "ALBERTO PASINI (BUSSETO 1826-1899 CAVORETTO)",
+      "display_name": "Alberto Pasini (Busseto 1826-1899 Cavoretto)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 38405,
+        "avg_usd": 38405,
+        "total_label": "$38k",
+        "avg_label": "$38k",
+        "top_lot": {
+          "title": "A rest outside of the Mosque",
+          "hammer_usd": 38405,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "HERMANN NITSCH",
       "display_name": "Hermann Nitsch",
       "dates": "",
@@ -37869,6 +39000,29 @@
         "top_ratio_lot": {
           "title": "Bitching",
           "ratio": 2.18
+        }
+      }
+    },
+    {
+      "norm_name": "A SUPERB SET OF A LACQUER CABINET (INRO DANSU) AND TEN INRO, EDO PERIOD (18TH - 19TH CENTURY)",
+      "display_name": "A Superb Set Of A Lacquer Cabinet (Inro Dansu) And Ten Inro, Edo Period (18Th - 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 38100,
+        "avg_usd": 38100,
+        "total_label": "$38k",
+        "avg_label": "$38k",
+        "top_lot": {
+          "title": "THE CABINET SIGNED KANSHOSAI SAKU, INRO SIGNED BY VARIOUS AR",
+          "hammer_usd": 38100,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -38301,6 +39455,29 @@
         "top_ratio_lot": {
           "title": "Christ and the Woman Taken in Adultery",
           "ratio": 1.41
+        }
+      }
+    },
+    {
+      "norm_name": "CREMONESE SCHOOL",
+      "display_name": "Cremonese School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 35204,
+        "avg_usd": 35204,
+        "total_label": "$35k",
+        "avg_label": "$35k",
+        "top_lot": {
+          "title": "16TH CENTURY, Portrait of a young lady, three-quarter-length",
+          "hammer_usd": 35204,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -38818,6 +39995,98 @@
       }
     },
     {
+      "norm_name": "GIUSTO DI GIOVANNI DE' MENABUOI (FLORENCE ?-1393 PADUA)",
+      "display_name": "Giusto Di Giovanni De' Menabuoi (Florence ?-1393 Padua)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32004,
+        "avg_usd": 32004,
+        "total_label": "$32k",
+        "avg_label": "$32k",
+        "top_lot": {
+          "title": "The Crucifixion, with Saint Anthony Abbot in the desert on t",
+          "hammer_usd": 32004,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF FRANCESCO GUARDI (VENICE 1712-1793)",
+      "display_name": "Circle Of Francesco Guardi (Venice 1712-1793)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32004,
+        "avg_usd": 32004,
+        "total_label": "$32k",
+        "avg_label": "$32k",
+        "top_lot": {
+          "title": "Venice: the Punta della Dogana with Santa Maria della Salute",
+          "hammer_usd": 32004,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JACQUES FRANÇOIS CARABAIN (AMSTERDAM 1834–1933 SCHAARBEEK)",
+      "display_name": "Jacques François Carabain (Amsterdam 1834–1933 Schaarbeek)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32004,
+        "avg_usd": 32004,
+        "total_label": "$32k",
+        "avg_label": "$32k",
+        "top_lot": {
+          "title": "La Grand Place, Brussels",
+          "hammer_usd": 32004,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "EDWIN HARRIS (BIRMINGHAM 1855-1906 CLEEVE PRIOR, WORCESTERSHIRE)",
+      "display_name": "Edwin Harris (Birmingham 1855-1906 Cleeve Prior, Worcestershire)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 32004,
+        "avg_usd": 32004,
+        "total_label": "$32k",
+        "avg_label": "$32k",
+        "top_lot": {
+          "title": "Arranging the Irises",
+          "hammer_usd": 32004,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "VICKIE VAINIONPAA",
       "display_name": "Vickie Vainionpaa",
       "dates": "",
@@ -39034,6 +40303,29 @@
       }
     },
     {
+      "norm_name": "EDWARD LEAR (LONDON 1812-1888 SAN REMO)",
+      "display_name": "Edward Lear (London 1812-1888 San Remo)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 31204,
+        "avg_usd": 15602,
+        "total_label": "$31k",
+        "avg_label": "$16k",
+        "top_lot": {
+          "title": "View of Cairo, with the Pyramids of Giza and the Sphinx in t",
+          "hammer_usd": 24003,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "MARTIN KIPPENBERGER",
       "display_name": "Martin Kippenberger",
       "dates": "",
@@ -39169,6 +40461,29 @@
       }
     },
     {
+      "norm_name": "A FINE SET OF IMPERIAL PRESENTATION LACQUER WRITING BOX (SUZURIBAKO) AND WRITING TABLE (BUNDAI), TAISHO PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Fine Set Of Imperial Presentation Lacquer Writing Box (Suzuribako) And Writing Table (Bundai), Taisho Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30480,
+        "avg_usd": 30480,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "SIGNED AKATSUKA JITOKU SAKU (AKATSUKA JITOKU;1871-1936)",
+          "hammer_usd": 30480,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ITALIAN, FLORENCE, PROBABLY 16TH CENTURY",
       "display_name": "Italian, Florence, Probably 16Th Century",
       "dates": "",
@@ -39219,6 +40534,52 @@
         "top_ratio_lot": {
           "title": "Vöröshajú lányka virágot szagol",
           "ratio": 5.07
+        }
+      }
+    },
+    {
+      "norm_name": "JACOB VAN OOST II (BRUGES 1639-1713)",
+      "display_name": "Jacob Van Oost Ii (Bruges 1639-1713)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30404,
+        "avg_usd": 30404,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "Head of a boy",
+          "hammer_usd": 30404,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CORNELIS SPRINGER (AMSTERDAM 1817-1891 HILVERSUM)",
+      "display_name": "Cornelis Springer (Amsterdam 1817-1891 Hilversum)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 30404,
+        "avg_usd": 30404,
+        "total_label": "$30k",
+        "avg_label": "$30k",
+        "top_lot": {
+          "title": "Townsfolk on a church square in Utrecht",
+          "hammer_usd": 30404,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -39462,6 +40823,56 @@
         "top_ratio_lot": {
           "title": "Stacked Smoke",
           "ratio": 1.35
+        }
+      }
+    },
+    {
+      "norm_name": "KITAGAWA UTAMARO",
+      "display_name": "Kitagawa Utamaro",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 8,
+        "total_usd": 28851,
+        "avg_usd": 4808,
+        "total_label": "$29k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Sanga no tsu bijin fuzoku kurabe (Fashion competition of bea",
+          "hammer_usd": 9525,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Abalone diver | Edo period, late 18th century",
+          "ratio": 0.36
+        }
+      }
+    },
+    {
+      "norm_name": "THOMAS WHITCOMBE (LONDON C. 1763-C. 1824 ?)",
+      "display_name": "Thomas Whitcombe (London C. 1763-C. 1824 ?)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 28804,
+        "avg_usd": 28804,
+        "total_label": "$29k",
+        "avg_label": "$29k",
+        "top_lot": {
+          "title": "The Capture of the Genoese pirate vessel 'Liguria' by H.M. B",
+          "hammer_usd": 28804,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -39952,6 +41363,29 @@
       }
     },
     {
+      "norm_name": "MARUYAMA OKYO",
+      "display_name": "Maruyama Okyo",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 27940,
+        "avg_usd": 13970,
+        "total_label": "$28k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "Ayu (Sweet fish)",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ELIE NADELMAN",
       "display_name": "Elie Nadelman",
       "dates": "",
@@ -40002,6 +41436,33 @@
         "top_ratio_lot": {
           "title": "Sans titre (L'homme à la carafe)",
           "ratio": 1.85
+        }
+      }
+    },
+    {
+      "norm_name": "SUZUKI HARUNOBU",
+      "display_name": "Suzuki Harunobu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 27600,
+        "avg_usd": 13800,
+        "total_label": "$28k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "Kagurazuki (Eleventh month)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Young couple with auspicious New Year dream symbols: Mount F",
+          "ratio": 0.88
         }
       }
     },
@@ -40137,6 +41598,29 @@
         "top_ratio_lot": {
           "title": "That watches and receives",
           "ratio": 4.19
+        }
+      }
+    },
+    {
+      "norm_name": "DAVID SHEPHERD (LONDON 1931-2017 SUSSEX)",
+      "display_name": "David Shepherd (London 1931-2017 Sussex)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 27203,
+        "avg_usd": 27203,
+        "total_label": "$27k",
+        "avg_label": "$27k",
+        "top_lot": {
+          "title": "Suspicion",
+          "hammer_usd": 27203,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -40465,6 +41949,98 @@
       }
     },
     {
+      "norm_name": "HENDRIK WILLEM SCHWEICKHARDT (HAMM 1746-1797 LONDON)",
+      "display_name": "Hendrik Willem Schweickhardt (Hamm 1746-1797 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25603,
+        "avg_usd": 25603,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "A river landscape in a storm, with sailing vessels and a row",
+          "hammer_usd": 25603,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANZ XAVER PETTER (LICHTENTAL 1791-1866 VIENNA)",
+      "display_name": "Franz Xaver Petter (Lichtental 1791-1866 Vienna)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25603,
+        "avg_usd": 25603,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "A bird of paradise, roses, tulips and other flowers in a gil",
+          "hammer_usd": 25603,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "PIETER ANDREAS RYSBRACK (PARIS 1684-1748 LONDON)",
+      "display_name": "Pieter Andreas Rysbrack (Paris 1684-1748 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25603,
+        "avg_usd": 25603,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "The allées in the gardens of Chiswick House, with a view of ",
+          "hammer_usd": 25603,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "STANHOPE ALEXANDER FORBES, R.A. (DUBLIN 1857-1947 NEWLYN)",
+      "display_name": "Stanhope Alexander Forbes, R.A. (Dublin 1857-1947 Newlyn)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25603,
+        "avg_usd": 25603,
+        "total_label": "$26k",
+        "avg_label": "$26k",
+        "top_lot": {
+          "title": "The village stream",
+          "hammer_usd": 25603,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "WOLFGANG LAIB",
       "display_name": "Wolfgang Laib",
       "dates": "",
@@ -40623,6 +42199,75 @@
         "top_ratio_lot": {
           "title": "Blancs Printaniers",
           "ratio": 1.69
+        }
+      }
+    },
+    {
+      "norm_name": "ANONYMOUS (17TH-18TH CENTURY)",
+      "display_name": "Anonymous (17Th-18Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "Fuji no Makigari from the Tale of the Soga (Soga monogatari)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED AND LACQUERED WOOD SCULPTURE OF A STANDING KANNON BOSATSU (AVALOKITESHVARA)",
+      "display_name": "A Carved And Lacquered Wood Sculpture Of A Standing Kannon Bosatsu (Avalokiteshvara)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "MUROMACHI PERIOD (15TH CENTURY)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BLACK LACQUER SCABBARD, EDO-MEIJI PERIOD (19TH CENTURY)",
+      "display_name": "A Black Lacquer Scabbard, Edo-Meiji Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25400,
+        "avg_usd": 25400,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "SIGNED ZESHIN (SHIBATA ZESHIN; 1807-1891)",
+          "hammer_usd": 25400,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -40951,6 +42596,29 @@
       }
     },
     {
+      "norm_name": "FRITS THAULOW (OSLO 1847-1906 VOLENDAM)",
+      "display_name": "Frits Thaulow (Oslo 1847-1906 Volendam)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24003,
+        "avg_usd": 24003,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "Effet de neige",
+          "hammer_usd": 24003,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "RAYMOND HAINS",
       "display_name": "Raymond Hains",
       "dates": "",
@@ -41005,33 +42673,6 @@
       }
     },
     {
-      "norm_name": "UTAGAWA HIROSHIGE",
-      "display_name": "Utagawa Hiroshige",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 9,
-        "total_usd": 23900,
-        "avg_usd": 2656,
-        "total_label": "$24k",
-        "avg_label": "$3k",
-        "top_lot": {
-          "title": "Harima Province: Maiko Beach (Harima, Maiko no hama) | Edo p",
-          "hammer_usd": 6000,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Harima Province: Maiko Beach (Harima, Maiko no hama) | Edo p",
-          "ratio": 2.4
-        }
-      }
-    },
-    {
       "norm_name": "WILHELM SASNAL",
       "display_name": "Wilhelm Sasnal",
       "dates": "",
@@ -41055,6 +42696,29 @@
         "top_ratio_lot": {
           "title": "Smuggler",
           "ratio": 1.08
+        }
+      }
+    },
+    {
+      "norm_name": "ARCHIBALD THORBURN (LASSWADE, SCOTLAND 1860-1935 HASCOMBE, SURREY)",
+      "display_name": "Archibald Thorburn (Lasswade, Scotland 1860-1935 Hascombe, Surrey)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 4,
+        "total_usd": 22882,
+        "avg_usd": 5720,
+        "total_label": "$23k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "A partridge in the snow",
+          "hammer_usd": 11201,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -41217,6 +42881,52 @@
         "top_ratio_lot": {
           "title": "Untitled, N.D.",
           "ratio": 1.51
+        }
+      }
+    },
+    {
+      "norm_name": "SEBASTIANO CONCA (GAETA 1680-1764 NAPLES)",
+      "display_name": "Sebastiano Conca (Gaeta 1680-1764 Naples)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22403,
+        "avg_usd": 22403,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "Hercules Crowned by Fame",
+          "hammer_usd": 22403,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOSEPH MALLORD WILLIAM TURNER, R.A. (LONDON 1775-1851)",
+      "display_name": "Joseph Mallord William Turner, R.A. (London 1775-1851)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 22403,
+        "avg_usd": 22403,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "Brooke House, Hackney, London: Dr Monro's private Asylum, ci",
+          "hammer_usd": 22403,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -41491,6 +43201,52 @@
       }
     },
     {
+      "norm_name": "JOHN GANTZ (LONDON (?) 1772-1853 VEPERY",
+      "display_name": "John Gantz (London (?) 1772-1853 Vepery",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20803,
+        "avg_usd": 20803,
+        "total_label": "$21k",
+        "avg_label": "$21k",
+        "top_lot": {
+          "title": "MADRAS), A Mansion at Madras with figures in the foreground",
+          "hammer_usd": 20803,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANZ VON LENBACH (SCHROBENHAUSEN 1836-1904 MUNICH)",
+      "display_name": "Franz Von Lenbach (Schrobenhausen 1836-1904 Munich)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20803,
+        "avg_usd": 20803,
+        "total_label": "$21k",
+        "avg_label": "$21k",
+        "top_lot": {
+          "title": "Portrait bust of Richard Wagner (1813-1883)",
+          "hammer_usd": 20803,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "SAM MCKINNISS",
       "display_name": "Sam Mckinniss",
       "dates": "",
@@ -41649,6 +43405,29 @@
         "top_ratio_lot": {
           "title": "Hoopla",
           "ratio": 3.39
+        }
+      }
+    },
+    {
+      "norm_name": "IPPITSUSAI BUNCHO (ACTIVE CIRCA 1765-1792)",
+      "display_name": "Ippitsusai Buncho (Active Circa 1765-1792)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 20066,
+        "avg_usd": 10033,
+        "total_label": "$20k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Actor Segawa Kikunojô II as the Snow Woman (Yuki onna), actu",
+          "hammer_usd": 16510,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -41842,6 +43621,52 @@
       }
     },
     {
+      "norm_name": "ALESSANDRO TURCHI, CALLED L'ORBETTO (VERONA 1578-1649 ROME)",
+      "display_name": "Alessandro Turchi, Called L'Orbetto (Verona 1578-1649 Rome)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19202,
+        "avg_usd": 19202,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "Allegory of the theological virtues: Faith, Hope and Charity",
+          "hammer_usd": 19202,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "THOMAS LUNY (ST EWE 1759-1837 TEIGNMOUTH)",
+      "display_name": "Thomas Luny (St Ewe 1759-1837 Teignmouth)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19202,
+        "avg_usd": 19202,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "The French '74 Hercule surrendering to H.M.S. Mars off Brest",
+          "hammer_usd": 19202,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "ENGLISH SCHOOL, 1740S",
       "display_name": "English School, 1740S",
       "dates": "",
@@ -41919,6 +43744,29 @@
         "top_ratio_lot": {
           "title": "Seated Bearded Man",
           "ratio": 2.72
+        }
+      }
+    },
+    {
+      "norm_name": "HAKUIN EKAKU",
+      "display_name": "Hakuin Ekaku",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19050,
+        "avg_usd": 19050,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "Hotei and Jurojin Playing Kemari",
+          "hammer_usd": 19050,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -42328,6 +44176,75 @@
       }
     },
     {
+      "norm_name": "CONSTANT TROYON (SЀVRES 1810-1865 PARIS)",
+      "display_name": "Constant Troyon (Sѐvres 1810-1865 Paris)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17602,
+        "avg_usd": 17602,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "Vaches sous bois",
+          "hammer_usd": 17602,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOHN ROBERT COZENS (LONDON 1752-1799)",
+      "display_name": "John Robert Cozens (London 1752-1799)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17602,
+        "avg_usd": 17602,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "In the Tyrol",
+          "hammer_usd": 17602,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SAMUEL JOHN LAMORNA BIRCH, R.A. (CHESHIRE 1869-1955 CORNWALL)",
+      "display_name": "Samuel John Lamorna Birch, R.A. (Cheshire 1869-1955 Cornwall)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17602,
+        "avg_usd": 17602,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "A bright winter morning",
+          "hammer_usd": 17602,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "GRETA MAGNUSSON-GROSSMAN",
       "display_name": "Greta Magnusson-Grossman",
       "dates": "",
@@ -42598,6 +44515,29 @@
       }
     },
     {
+      "norm_name": "AN IRON ARTICULATED SCULPTURE OF A DRAGON, EDO-MEIJI PERIOD (19TH CENTURY)",
+      "display_name": "An Iron Articulated Sculpture Of A Dragon, Edo-Meiji Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 16510,
+        "avg_usd": 16510,
+        "total_label": "$17k",
+        "avg_label": "$17k",
+        "top_lot": {
+          "title": "SIGNED MYOCHIN MUNEHARU",
+          "hammer_usd": 16510,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "FRANCESCO BALZANO",
       "display_name": "Francesco Balzano",
       "dates": "",
@@ -42756,6 +44696,29 @@
         "top_ratio_lot": {
           "title": "Casa sul mare",
           "ratio": 0.91
+        }
+      }
+    },
+    {
+      "norm_name": "GIOVANNI BATTISTA PIAZZETTA (VENICE 1682-1754)",
+      "display_name": "Giovanni Battista Piazzetta (Venice 1682-1754)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 16002,
+        "avg_usd": 16002,
+        "total_label": "$16k",
+        "avg_label": "$16k",
+        "top_lot": {
+          "title": "The Madonna and Child",
+          "hammer_usd": 16002,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -43462,6 +45425,29 @@
       }
     },
     {
+      "norm_name": "ITALO-FLEMISH SCHOOL",
+      "display_name": "Italo-Flemish School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 14402,
+        "avg_usd": 14402,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "17TH CENTURY, Sea bream, a red gurnard, red mullet, a basket",
+          "hammer_usd": 14402,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "STANISLAO LEPRI",
       "display_name": "Stanislao Lepri",
       "dates": "",
@@ -43931,7 +45917,7 @@
       "famous_works": [],
       "lesser_known_works": [],
       "dataset": {
-        "lot_count": 1,
+        "lot_count": 3,
         "total_usd": 13970,
         "avg_usd": 13970,
         "total_label": "$14k",
@@ -44002,6 +45988,52 @@
       }
     },
     {
+      "norm_name": "ANONYMOUS (17TH CENTURY)",
+      "display_name": "Anonymous (17Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 13970,
+        "avg_usd": 13970,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "Southern Barbarians Come to Trade",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE SCULPTURE OF A STANDING KANNON (BODHISATTVA)",
+      "display_name": "A Bronze Sculpture Of A Standing Kannon (Bodhisattva)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 13970,
+        "avg_usd": 13970,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "KAMAKURA-NANBOKUCHO PERIOD (14TH CENTURY)",
+          "hammer_usd": 13970,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "JUDITH ROTHSCHILD",
       "display_name": "Judith Rothschild",
       "dates": "",
@@ -44052,6 +46084,29 @@
         "top_ratio_lot": {
           "title": "Child dreams of horses",
           "ratio": 3.4
+        }
+      }
+    },
+    {
+      "norm_name": "THOMAS SOMERSCALES (HULL 1842-1927)",
+      "display_name": "Thomas Somerscales (Hull 1842-1927)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 13602,
+        "avg_usd": 13602,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "A muleteer and two oxen; a valley in the Andes",
+          "hammer_usd": 13602,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -44326,6 +46381,190 @@
       }
     },
     {
+      "norm_name": "SALOMON VAN RUYSDAEL (NAARDEM 1600⁄3-1670 HAARLEM)",
+      "display_name": "Salomon Van Ruysdael (Naardem 1600⁄3-1670 Haarlem)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "A riverbank with fishermen tending their nets and landing fi",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "PIETER CASTEELS III (ANTWERP 1684-1749 RICHMOND)",
+      "display_name": "Pieter Casteels Iii (Antwerp 1684-1749 Richmond)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "Tulips, poppies, roses, anemones and other flowers in an urn",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SICILIAN",
+      "display_name": "Sicilian",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "CIRCA 1675, A standing figure of a king, probably Charles II",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JEAN-FRANÇOIS MILLET (GRUCHY 1814-1875 BARBIZON)",
+      "display_name": "Jean-François Millet (Gruchy 1814-1875 Barbizon)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "La Dormeuse (Bergère dormant à l’ombre d’un buisson de che",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "LUIGI LOIR (DEUTSCH GORITZ 1845-1916 PARIS)",
+      "display_name": "Luigi Loir (Deutsch Goritz 1845-1916 Paris)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "The Champs Élysées, Paris",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "DANIEL GARDNER, A.R.A. (KENDAL 1750-1805 LONDON)",
+      "display_name": "Daniel Gardner, A.R.A. (Kendal 1750-1805 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "Portrait of Sarah Fane, Countess of Westmorland (née Sarah A",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "DAVID MORIER (BERN 1704⁄36-1770 LONDON) AND RICHARD BROMPTON (? 1734-1783 ST PETERSBURG)",
+      "display_name": "David Morier (Bern 1704⁄36-1770 London) And Richard Brompton (? 1734-1783 St Petersburg)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "The Riding School",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO SEYMOUR STOCKER KIRKUP (LONDON 1788-1880 ITALY)",
+      "display_name": "Attributed To Seymour Stocker Kirkup (London 1788-1880 Italy)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12802,
+        "avg_usd": 12802,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "Portrait of John Keats, bust-length",
+          "hammer_usd": 12802,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "THEODOR PALLADY",
       "display_name": "Theodor Pallady",
       "dates": "",
@@ -44376,6 +46615,52 @@
         "top_ratio_lot": {
           "title": "The Tempest",
           "ratio": 2.12
+        }
+      }
+    },
+    {
+      "norm_name": "KEISAI EISEN",
+      "display_name": "Keisai Eisen",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 12700,
+        "avg_usd": 6350,
+        "total_label": "$13k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "No. 15: Itabana",
+          "hammer_usd": 7620,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "KATSUKAWA SHUNSHO",
+      "display_name": "Katsukawa Shunsho",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 12319,
+        "avg_usd": 4106,
+        "total_label": "$12k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Sumo Wrestlers of the Eastern Group: Kurateyama Yadayu and I",
+          "hammer_usd": 5715,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -44839,6 +47124,29 @@
       }
     },
     {
+      "norm_name": "A WOOD PAGODA FROM THE SET OF 'ONE MILLION PAGODAS' (HYAKUMANTO)",
+      "display_name": "A Wood Pagoda From The Set Of 'One Million Pagodas' (Hyakumanto)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 11430,
+        "avg_usd": 11430,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "NARA PERIOD (8TH CENTURY)",
+          "hammer_usd": 11430,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ITALIAN, EARLY 19TH CENTURY",
       "display_name": "Italian, Early 19Th Century",
       "dates": "",
@@ -44889,6 +47197,29 @@
         "top_ratio_lot": {
           "title": "Patrons",
           "ratio": 1.32
+        }
+      }
+    },
+    {
+      "norm_name": "ALICE MACALLAN SWAN, A.R.W.S. (WORCESTER 1864-1939 LONDON)",
+      "display_name": "Alice Macallan Swan, A.R.W.S. (Worcester 1864-1939 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 11201,
+        "avg_usd": 11201,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "A young woman opening a jewel casket",
+          "hammer_usd": 11201,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -45119,7 +47450,7 @@
       "famous_works": [],
       "lesser_known_works": [],
       "dataset": {
-        "lot_count": 1,
+        "lot_count": 2,
         "total_usd": 11000,
         "avg_usd": 11000,
         "total_label": "$11k",
@@ -45186,6 +47517,29 @@
         "top_ratio_lot": {
           "title": "Little Tuber",
           "ratio": 0.44
+        }
+      }
+    },
+    {
+      "norm_name": "TSUKIOKA YOSHITOSHI",
+      "display_name": "Tsukioka Yoshitoshi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 10922,
+        "avg_usd": 5461,
+        "total_label": "$11k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Shimura Masazo Katsutoyo captures Yamauba alive",
+          "hammer_usd": 7620,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -45352,6 +47706,52 @@
       }
     },
     {
+      "norm_name": "EGBERT VAN HEEMSKERCK I (HAARLEM 1634-1704 LONDON)",
+      "display_name": "Egbert Van Heemskerck I (Haarlem 1634-1704 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10401,
+        "avg_usd": 10401,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "The King Drinks (recto); Figure study (verso)",
+          "hammer_usd": 10401,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "HERMANN DAVID SOLOMON CORRODI (FRASCATI 1844-1905 ROME)",
+      "display_name": "Hermann David Solomon Corrodi (Frascati 1844-1905 Rome)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10401,
+        "avg_usd": 10401,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Our Lady by the Sea, Venice",
+          "hammer_usd": 10401,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "AIMÉ-JULES DALOU",
       "display_name": "Aimé-Jules Dalou",
       "dates": "",
@@ -45402,6 +47802,52 @@
         "top_ratio_lot": {
           "title": "First edition of Liszt’s biography of Chopin, signed and ins",
           "ratio": 5.81
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL CLOISONNÉ ENAMEL VASE, MEIJI PERIOD (LATE 19TH CENTURY)",
+      "display_name": "A Small Cloisonné Enamel Vase, Meiji Period (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10160,
+        "avg_usd": 10160,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "SIGNED KYOTO NAMIKAWA (WORKSHOP OF NAMIKAWA YASUYUKI; 1845-1",
+          "hammer_usd": 10160,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TORII KIYONAGA",
+      "display_name": "Torii Kiyonaga",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10160,
+        "avg_usd": 10160,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Gyoku-kashi Eimo preparing calligraphy offerings",
+          "hammer_usd": 10160,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -45568,6 +48014,98 @@
       }
     },
     {
+      "norm_name": "STUDIO OF JAN BRUEGHEL II (ANTWERP 1601-1678)",
+      "display_name": "Studio Of Jan Brueghel Ii (Antwerp 1601-1678)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9601,
+        "avg_usd": 9601,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "The Parable of the Sower",
+          "hammer_usd": 9601,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF JACOB VAN RUISDAEL (HAARLEM 1628⁄9-1682 AMSTERDAM)",
+      "display_name": "Circle Of Jacob Van Ruisdael (Haarlem 1628⁄9-1682 Amsterdam)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9601,
+        "avg_usd": 9601,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "A wooded river landscape with shepherds reclining next to a ",
+          "hammer_usd": 9601,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR LAWRENCE ALMA-TADEMA, O.M., R.A. (DRONRIJP 1836-1912 WIESBADEN)",
+      "display_name": "Sir Lawrence Alma-Tadema, O.M., R.A. (Dronrijp 1836-1912 Wiesbaden)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9601,
+        "avg_usd": 9601,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Splashing: the bathers",
+          "hammer_usd": 9601,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "NOEL LAURA NISBET, R.I. (HARROW 1887-1956 LONDON)",
+      "display_name": "Noel Laura Nisbet, R.I. (Harrow 1887-1956 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9601,
+        "avg_usd": 9601,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "The Pipes of Pan",
+          "hammer_usd": 9601,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "PAUL AÏZPIRI",
       "display_name": "Paul Aïzpiri",
       "dates": "",
@@ -45699,6 +48237,29 @@
         "top_ratio_lot": {
           "title": "Corpus Christi",
           "ratio": 1.91
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER WATER DROPPER OF A TURTLE, EDO-MEIJI PERIOD (19TH CENTURY)",
+      "display_name": "A Silver Water Dropper Of A Turtle, Edo-Meiji Period (19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9525,
+        "avg_usd": 9525,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "SIGNED KIKUKAWA",
+          "hammer_usd": 9525,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -45865,6 +48426,29 @@
       }
     },
     {
+      "norm_name": "SHIKIBU TERUTADA (MID-16TH CENTURY)",
+      "display_name": "Shikibu Terutada (Mid-16Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8890,
+        "avg_usd": 8890,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Squirrel on a Fruiting Branch",
+          "hammer_usd": 8890,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "AFTER PAUL GAUGUIN",
       "display_name": "After Paul Gauguin",
       "dates": "",
@@ -45888,6 +48472,79 @@
         "top_ratio_lot": {
           "title": "Hina",
           "ratio": 0.88
+        }
+      }
+    },
+    {
+      "norm_name": "WORKSHOP OF FRA BARTOLOMMEO (FLORENCE 1472-1517)",
+      "display_name": "Workshop Of Fra Bartolommeo (Florence 1472-1517)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8801,
+        "avg_usd": 8801,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Madonna and Child",
+          "hammer_usd": 8801,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "WILLIAM HOARE OF BATH (EYE, SUFFOLK 1707-1792 BATH)",
+      "display_name": "William Hoare Of Bath (Eye, Suffolk 1707-1792 Bath)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 8641,
+        "avg_usd": 4320,
+        "total_label": "$9k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Portrait of a gentleman, bust-length, in three-quarter profi",
+          "hammer_usd": 4801,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "UTAGAWA KUNISADA",
+      "display_name": "Utagawa Kunisada",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 8602,
+        "avg_usd": 2867,
+        "total_label": "$9k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "An album of seventy-five woodblock prints | Edo period, 19th",
+          "hammer_usd": 4500,
+          "sale_name": "Asian Art 5000 Years Pf2657"
+        },
+        "top_ratio_lot": {
+          "title": "The actor Ichikawa Danjuro VII in the role of Takechi Samano",
+          "ratio": 0.89
         }
       }
     },
@@ -46378,6 +49035,75 @@
       }
     },
     {
+      "norm_name": "GIOVANNI LANFRANCO (PARMA 1582-1647 ROME)",
+      "display_name": "Giovanni Lanfranco (Parma 1582-1647 Rome)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8001,
+        "avg_usd": 8001,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "The head of a man: a cartoon",
+          "hammer_usd": 8001,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANCESCO ZUCCARELLI, R.A. (PITIGLIANO 1702-1788 FLORENCE)",
+      "display_name": "Francesco Zuccarelli, R.A. (Pitigliano 1702-1788 Florence)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8001,
+        "avg_usd": 8001,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Portrait of an elderly woman holding a cat",
+          "hammer_usd": 8001,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOHN FERNELEY SENIOR (THRUSSINGTON 1782-1860 MELTON MOWBRAY)",
+      "display_name": "John Ferneley Senior (Thrussington 1782-1860 Melton Mowbray)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 8001,
+        "avg_usd": 8001,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "William Bowan Jordan Wilson's grey hunter and Newfoundland s",
+          "hammer_usd": 8001,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "GÉRARD DESCHAMPS",
       "display_name": "Gérard Deschamps",
       "dates": "",
@@ -46513,6 +49239,52 @@
       }
     },
     {
+      "norm_name": "ATTRIBUTED TO BARTOLOMEO BIMBI (SETTIGNANO 1648-1730 FLORENCE)",
+      "display_name": "Attributed To Bartolomeo Bimbi (Settignano 1648-1730 Florence)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7681,
+        "avg_usd": 7681,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Two guinea pigs eating grapes beside a ledge, with cherries,",
+          "hammer_usd": 7681,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "WILLIAM CALLOW, R.W.S (GREENWICH 1812-1908 GREAT MISSENDEN)",
+      "display_name": "William Callow, R.W.S (Greenwich 1812-1908 Great Missenden)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 7521,
+        "avg_usd": 3760,
+        "total_label": "$8k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "The Rialto Bridge, Venice",
+          "hammer_usd": 5121,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "FLORENTINE SCHOOL, FIRST HALF OF THE 16TH CENTURY",
       "display_name": "Florentine School, First Half Of The 16Th Century",
       "dates": "",
@@ -46617,6 +49389,29 @@
         "top_ratio_lot": {
           "title": "Marco Zamburru",
           "ratio": 0.88
+        }
+      }
+    },
+    {
+      "norm_name": "EMIL DOEPLER (MUNICH 1855 - 1922 BERLIN)",
+      "display_name": "Emil Doepler (Munich 1855 - 1922 Berlin)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7201,
+        "avg_usd": 7201,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "Élégante sur un sofa",
+          "hammer_usd": 7201,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -47161,6 +49956,29 @@
       }
     },
     {
+      "norm_name": "STANHOPE ALEXANDER FORBES (DUBLIN 1857-1947 NEWLYN)",
+      "display_name": "Stanhope Alexander Forbes (Dublin 1857-1947 Newlyn)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 6401,
+        "avg_usd": 6401,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "Coastal scene with fishing boats",
+          "hammer_usd": 6401,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "ROMAN SCHOOL, CIRCA 1590",
       "display_name": "Roman School, Circa 1590",
       "dates": "",
@@ -47215,6 +50033,29 @@
       }
     },
     {
+      "norm_name": "ATTRIBUTED TO KATSUSHIKA HOKUSAI",
+      "display_name": "Attributed To Katsushika Hokusai",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6350,
+        "avg_usd": 6350,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "Red Fuji and Pine Tree",
+          "hammer_usd": 6350,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "GIACOMO DEL PO",
       "display_name": "Giacomo Del Po",
       "dates": "",
@@ -47265,6 +50106,52 @@
         "top_ratio_lot": {
           "title": "Reliquary",
           "ratio": 0.87
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER INCENSE BOX AND COVER OF THREE WISE MONKEYS, MEIJI PEIROD (LATE 19TH CENTURY)",
+      "display_name": "A Silver Incense Box And Cover Of Three Wise Monkeys, Meiji Peirod (Late 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6096,
+        "avg_usd": 6096,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "SIGNED HEIAN YUKO KORE HORU (OKUBO YUKO)",
+          "hammer_usd": 6096,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "MANNER OF MICHELE MARIESCHI",
+      "display_name": "Manner Of Michele Marieschi",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6081,
+        "avg_usd": 6081,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "The Island of San Giorgio Maggiore, Venice, with the Punta d",
+          "hammer_usd": 6081,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -47674,33 +50561,6 @@
       }
     },
     {
-      "norm_name": "UTAGAWA KUNISADA",
-      "display_name": "Utagawa Kunisada",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 5300,
-        "avg_usd": 2650,
-        "total_label": "$5k",
-        "avg_label": "$3k",
-        "top_lot": {
-          "title": "An album of seventy-five woodblock prints | Edo period, 19th",
-          "hammer_usd": 4500,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "The actor Ichikawa Danjuro VII in the role of Takechi Samano",
-          "ratio": 0.89
-        }
-      }
-    },
-    {
       "norm_name": "EDOUARD PIGNON",
       "display_name": "Edouard Pignon",
       "dates": "",
@@ -47778,6 +50638,29 @@
         "top_ratio_lot": {
           "title": "i) Project for a Mural No. 1ii) Project for a Mural No. 2",
           "ratio": 2.06
+        }
+      }
+    },
+    {
+      "norm_name": "PAOLO MONALDI (ROME C.1710-AFTER 1779)",
+      "display_name": "Paolo Monaldi (Rome C.1710-After 1779)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5121,
+        "avg_usd": 5121,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Villagers playing music, dancing and resting, in a wooded, m",
+          "hammer_usd": 5121,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -47890,6 +50773,75 @@
       }
     },
     {
+      "norm_name": "INOKUMA GEN'ICHIRO",
+      "display_name": "Inokuma Gen'Ichiro",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Temple, 1962",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "HISHIKAWA RYUKOKU (ACT .C. 1801-1818)",
+      "display_name": "Hishikawa Ryukoku (Act .C. 1801-1818)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Twelve Erotic Scenes",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER SMALL BOX (KOBAKO) WITH EVENING GLORY FLOWER (YUGAO)",
+      "display_name": "A Lacquer Small Box (Kobako) With Evening Glory Flower (Yugao)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5080,
+        "avg_usd": 5080,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "TAISHO PERIOD (EARLY 20TH CENUTRY)",
+          "hammer_usd": 5080,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALEXANDRE ISTRATI",
       "display_name": "Alexandre Istrati",
       "dates": "",
@@ -47998,6 +50950,75 @@
       }
     },
     {
+      "norm_name": "A SHAKUDO-INLAID SHIBUICHI SCULPTURE OF A DEER, MEIJI-TAISHO PERIOD (LATE 19TH-EARLY 20TH CENTURY)",
+      "display_name": "A Shakudo-Inlaid Shibuichi Sculpture Of A Deer, Meiji-Taisho Period (Late 19Th-Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4826,
+        "avg_usd": 4826,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "ATTRIBUTED TO YUKAWA HOZAN (B. 1878)",
+          "hammer_usd": 4826,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH DEER IN AUTUMN",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Deer In Autumn",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4826,
+        "avg_usd": 4826,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "EDO PERIOD (18TH CENTURY)",
+          "hammer_usd": 4826,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "UTAGAWA YOSHITSUYA",
+      "display_name": "Utagawa Yoshitsuya",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 4826,
+        "avg_usd": 2413,
+        "total_label": "$5k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Uto Yasukata chugiden (The tale of loyalty and righteousness",
+          "hammer_usd": 2794,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "EDDIE PEAKE",
       "display_name": "Eddie Peake",
       "dates": "",
@@ -48021,6 +51042,52 @@
         "top_ratio_lot": {
           "title": "Red Rose",
           "ratio": 0.96
+        }
+      }
+    },
+    {
+      "norm_name": "PROBABLY NEAPOLITAN",
+      "display_name": "Probably Neapolitan",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4801,
+        "avg_usd": 4801,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "LATE 17TH OR 18TH CENTURY, A pair of angels",
+          "hammer_usd": 4801,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ALBERT-PAUL-LOUIS BESNARD (PARIS 1849-1934)",
+      "display_name": "Albert-Paul-Louis Besnard (Paris 1849-1934)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4801,
+        "avg_usd": 4801,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "View of Rome with the Vittorio Emanuele II Monument in the d",
+          "hammer_usd": 4801,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -48322,6 +51389,29 @@
       }
     },
     {
+      "norm_name": "SATO TAISEI",
+      "display_name": "Sato Taisei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4445,
+        "avg_usd": 4445,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Venice",
+          "hammer_usd": 4445,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "ALINA HUBARENKO",
       "display_name": "Alina Hubarenko",
       "dates": "",
@@ -48426,6 +51516,29 @@
         "top_ratio_lot": {
           "title": "Old flower vendor",
           "ratio": 0.53
+        }
+      }
+    },
+    {
+      "norm_name": "ISAAC VAN DUYNEN (DORDRECHT 1628-1679 THE HAGUE)",
+      "display_name": "Isaac Van Duynen (Dordrecht 1628-1679 The Hague)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4161,
+        "avg_usd": 4161,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Freshwater fish, an eel and a frog, on a table",
+          "hammer_usd": 4161,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -48673,6 +51786,29 @@
       }
     },
     {
+      "norm_name": "FOLLOWER OF GIROLAMO FRANCESCO MARIA MAZZOLA, IL PARMIGIANINO (PARMA 1503-1540 CASALMAGGIORE)",
+      "display_name": "Follower Of Girolamo Francesco Maria Mazzola, Il Parmigianino (Parma 1503-1540 Casalmaggiore)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "The Adoration of the Magi",
+          "hammer_usd": 3840,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "BEEKEEPING",
       "display_name": "Beekeeping",
       "dates": "",
@@ -48781,6 +51917,29 @@
       }
     },
     {
+      "norm_name": "A CARVED WOOD SCULPTURE OF A STANDING KICHIJOTEN (SRIMAHADEVI)",
+      "display_name": "A Carved Wood Sculpture Of A Standing Kichijoten (Srimahadevi)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3810,
+        "avg_usd": 3810,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "MUROMACHI PERIOD (15TH-16TH CENTURY)",
+          "hammer_usd": 3810,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "LISA MILROY",
       "display_name": "Lisa Milroy",
       "dates": "",
@@ -48858,6 +52017,29 @@
         "top_ratio_lot": {
           "title": "The Crucifixion",
           "ratio": 1.02
+        }
+      }
+    },
+    {
+      "norm_name": "JINBO YUTAKA",
+      "display_name": "Jinbo Yutaka",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 3556,
+        "avg_usd": 3556,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Chiko seisei (The lively young tiger)",
+          "hammer_usd": 3556,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -48997,6 +52179,29 @@
       }
     },
     {
+      "norm_name": "UTAGAWA YOSHIFUSA (ACT. 1837-1860)",
+      "display_name": "Utagawa Yoshifusa (Act. 1837-1860)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3302,
+        "avg_usd": 3302,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "The Ghost of Akugenta Taking Revenge on Nanba at the Nunobik",
+          "hammer_usd": 3302,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "HELEN MARDEN",
       "display_name": "Helen Marden",
       "dates": "",
@@ -49024,6 +52229,102 @@
       }
     },
     {
+      "norm_name": "DAVID COX, SEN., O.W.S. (BIRMINGHAM 1783-1859)",
+      "display_name": "David Cox, Sen., O.W.S. (Birmingham 1783-1859)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 3200,
+        "avg_usd": 3200,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "View of Beaumaris, Anglesey, Wales",
+          "hammer_usd": 3200,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR WILLIAM BLAKE RICHMOND, R.A. (LONDON 1842-1921)",
+      "display_name": "Sir William Blake Richmond, R.A. (London 1842-1921)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3200,
+        "avg_usd": 3200,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Study of the head of a bearded man for 'An Audience in Athen",
+          "hammer_usd": 3200,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "RICHARD DOYLE (LONDON 1824-1883)",
+      "display_name": "Richard Doyle (London 1824-1883)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3200,
+        "avg_usd": 3200,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Fairies and squirrels in a forest",
+          "hammer_usd": 3200,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "YASHIMA GAKUTEI",
+      "display_name": "Yashima Gakutei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 3140,
+        "avg_usd": 1570,
+        "total_label": "$3k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Sage and tiger",
+          "hammer_usd": 2540,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Two surimono from the series Twenty-Four Japanese Paragons o",
+          "ratio": 0.67
+        }
+      }
+    },
+    {
       "norm_name": "ATTRIBUTED TO JAN PORCELLIS",
       "display_name": "Attributed To Jan Porcellis",
       "dates": "",
@@ -49047,6 +52348,52 @@
         "top_ratio_lot": {
           "title": "Figure studies, mostly men in hats",
           "ratio": 0.87
+        }
+      }
+    },
+    {
+      "norm_name": "UTAGAWA HIROSHIGE II",
+      "display_name": "Utagawa Hiroshige Ii",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3048,
+        "avg_usd": 3048,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Bikuni bashi secchu (Bikuni Bridge in snow)",
+          "hammer_usd": 3048,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "ALBERT JOSEPH MOORE, A.R.W.S. (YORK 1841-1893 LONDON)",
+      "display_name": "Albert Joseph Moore, A.R.W.S. (York 1841-1893 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3040,
+        "avg_usd": 3040,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Study for 'Battledore'",
+          "hammer_usd": 3040,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -49213,6 +52560,29 @@
       }
     },
     {
+      "norm_name": "LUDOVICO MATTIOLI (CREVALCORE 1662-1747 BOLOGNA)",
+      "display_name": "Ludovico Mattioli (Crevalcore 1662-1747 Bologna)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2720,
+        "avg_usd": 2720,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "A rocky river landscape with a distant town",
+          "hammer_usd": 2720,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "JOHANNES ITTEN",
       "display_name": "Johannes Itten",
       "dates": "",
@@ -49240,6 +52610,56 @@
       }
     },
     {
+      "norm_name": "TOTOYA HOKKEI",
+      "display_name": "Totoya Hokkei",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 2570,
+        "avg_usd": 857,
+        "total_label": "$3k",
+        "avg_label": "$857",
+        "top_lot": {
+          "title": "Ferryboat with passagers",
+          "hammer_usd": 1270,
+          "sale_name": "Japanese and Korean Art"
+        },
+        "top_ratio_lot": {
+          "title": "Lu Wang (Rosho) and Daikokuten | Edo period, 19th century",
+          "ratio": 0.64
+        }
+      }
+    },
+    {
+      "norm_name": "RICHARD PARKES BONINGTON (ARNOLD, NOTTINGHAMSHIRE 1802-1828 LONDON)",
+      "display_name": "Richard Parkes Bonington (Arnold, Nottinghamshire 1802-1828 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Fishing Boats at Anchor, Boulogne, France",
+          "hammer_usd": 2560,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "FELICE GIANI",
       "display_name": "Felice Giani",
       "dates": "",
@@ -49263,6 +52683,29 @@
         "top_ratio_lot": {
           "title": "A ceiling design with scenes from the life of Paris and the ",
           "ratio": 0.85
+        }
+      }
+    },
+    {
+      "norm_name": "UTAGAWA TOYOKUNI",
+      "display_name": "Utagawa Toyokuni",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2540,
+        "avg_usd": 2540,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Chofu no Tamagawa (The Jewel River at Chofu)",
+          "hammer_usd": 2540,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -49348,6 +52791,29 @@
       }
     },
     {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH QUAILS IN CAGE (UZURAKAGO)",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Quails In Cage (Uzurakago)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2413,
+        "avg_usd": 2413,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "EDO PERIOD (19TH CENTURY)",
+          "hammer_usd": 2413,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
       "norm_name": "LAURIE SMITH",
       "display_name": "Laurie Smith",
       "dates": "",
@@ -49371,6 +52837,29 @@
         "top_ratio_lot": {
           "title": "A Flower for a Heart (VIII)",
           "ratio": 1.37
+        }
+      }
+    },
+    {
+      "norm_name": "JAN WOUTERSZ. STAP (AMSTERDAM 1599-1643⁄49)",
+      "display_name": "Jan Woutersz. Stap (Amsterdam 1599-1643⁄49)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2400,
+        "avg_usd": 2400,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Three children in a kitchen interior",
+          "hammer_usd": 2400,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -49452,33 +52941,6 @@
         "top_ratio_lot": {
           "title": "Mercury transporting Psyche to Olympia",
           "ratio": 0.91
-        }
-      }
-    },
-    {
-      "norm_name": "SUZUKI HARUNOBU",
-      "display_name": "Suzuki Harunobu",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 2200,
-        "avg_usd": 2200,
-        "total_label": "$2k",
-        "avg_label": "$2k",
-        "top_lot": {
-          "title": "Young couple with auspicious New Year dream symbols: Mount F",
-          "hammer_usd": 2200,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Young couple with auspicious New Year dream symbols: Mount F",
-          "ratio": 0.88
         }
       }
     },
@@ -49699,6 +53161,98 @@
       }
     },
     {
+      "norm_name": "A LACQUER WRITING BOX (SUZURIBAKO) WITH OHARAME, MEIJI-TAISHO PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Lacquer Writing Box (Suzuribako) With Oharame, Meiji-Taisho Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2032,
+        "avg_usd": 2032,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "SIGNED HEIAN ZOHIKO KORE TSUKURU (NISHIMURA ZOHIKO)",
+          "hammer_usd": 2032,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF REMBRANDT HARMENSZ. VAN RIJN (LEIDEN 1606-1669 AMSTERDAM)",
+      "display_name": "Circle Of Rembrandt Harmensz. Van Rijn (Leiden 1606-1669 Amsterdam)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "The Raising of Lazarus",
+          "hammer_usd": 1920,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR DAVID WILKIE, R.A. (FIFE 1785-1841 AT SEA)",
+      "display_name": "Sir David Wilkie, R.A. (Fife 1785-1841 At Sea)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Study of Hands (recto); Study of feet for 'Grace Before Meat",
+          "hammer_usd": 1920,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOSEPH EDWARD SOUTHALL, R.W.S. (NOTTINGHAM 1861-1944 BIRMINGHAM)",
+      "display_name": "Joseph Edward Southall, R.W.S. (Nottingham 1861-1944 Birmingham)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "View of Polruan across the Fowey estuary, Cornwall",
+          "hammer_usd": 1920,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "SOUTHERN GERMAN OR AUSTRIAN, 17TH CENTURY",
       "display_name": "Southern German Or Austrian, 17Th Century",
       "dates": "",
@@ -49722,33 +53276,6 @@
         "top_ratio_lot": {
           "title": "Pair of reliefs",
           "ratio": 0.27
-        }
-      }
-    },
-    {
-      "norm_name": "KITAGAWA UTAMARO",
-      "display_name": "Kitagawa Utamaro",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 2,
-        "total_usd": 1800,
-        "avg_usd": 900,
-        "total_label": "$2k",
-        "avg_label": "$900",
-        "top_lot": {
-          "title": "Abalone diver | Edo period, late 18th century",
-          "hammer_usd": 900,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Abalone diver | Edo period, late 18th century",
-          "ratio": 0.36
         }
       }
     },
@@ -49803,6 +53330,98 @@
         "top_ratio_lot": {
           "title": "Couples conversing in the park of a country house",
           "ratio": 0.3
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF FRANCESCO DE MURA (NAPLES 1696-1782)",
+      "display_name": "Circle Of Francesco De Mura (Naples 1696-1782)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1760,
+        "avg_usd": 1760,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "The Judgement of Paris",
+          "hammer_usd": 1760,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "BACCIO DEL BIANCO (FLORENCE 1604-1656 MADRID)",
+      "display_name": "Baccio Del Bianco (Florence 1604-1656 Madrid)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1600,
+        "avg_usd": 1600,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "A dwarf addressing an elegant couple walking their dog",
+          "hammer_usd": 1600,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "THOMAS ROWLANDSON (LONDON 1756-1827)",
+      "display_name": "Thomas Rowlandson (London 1756-1827)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1600,
+        "avg_usd": 1600,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "St Rumbold's Well at Astrop, Buckinghamshire",
+          "hammer_usd": 1600,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "WILLIAM HOLMAN HUNT, O.M., R.W.S. (LONDON 1827-1910)",
+      "display_name": "William Holman Hunt, O.M., R.W.S. (London 1827-1910)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1600,
+        "avg_usd": 1600,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Study for 'The Raising of Jairus' Daughter', c.1876",
+          "hammer_usd": 1600,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
         }
       }
     },
@@ -49888,6 +53507,29 @@
       }
     },
     {
+      "norm_name": "FOLLOWER OF SALOMON VAN RUYSDAEL",
+      "display_name": "Follower Of Salomon Van Ruysdael",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1440,
+        "avg_usd": 1440,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "A dune landscape with figures and cattle on a road, a cathed",
+          "hammer_usd": 1440,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "LESTER F. JOHNSON",
       "display_name": "Lester F. Johnson",
       "dates": "",
@@ -49915,8 +53557,8 @@
       }
     },
     {
-      "norm_name": "TOTOYA HOKKEI",
-      "display_name": "Totoya Hokkei",
+      "norm_name": "UTAGAWA YOSHITORA (ACT. C. 1850-1870)",
+      "display_name": "Utagawa Yoshitora (Act. C. 1850-1870)",
       "dates": "",
       "nationality": "",
       "movement": "",
@@ -49925,19 +53567,15 @@
       "famous_works": [],
       "lesser_known_works": [],
       "dataset": {
-        "lot_count": 2,
-        "total_usd": 1300,
-        "avg_usd": 650,
+        "lot_count": 1,
+        "total_usd": 1270,
+        "avg_usd": 1270,
         "total_label": "$1k",
-        "avg_label": "$650",
+        "avg_label": "$1k",
         "top_lot": {
-          "title": "Lu Wang (Rosho) and Daikokuten | Edo period, 19th century",
-          "hammer_usd": 800,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Lu Wang (Rosho) and Daikokuten | Edo period, 19th century",
-          "ratio": 0.64
+          "title": "Goho ga tsuji adauchi no zu (The Vendetta at Goho Crossroads",
+          "hammer_usd": 1270,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     },
@@ -50212,6 +53850,29 @@
       }
     },
     {
+      "norm_name": "JOHN BYAM LISTON SHAW (CHENNAI, INDIA 1873-1919 LONDON)",
+      "display_name": "John Byam Liston Shaw (Chennai, India 1873-1919 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 800,
+        "avg_usd": 800,
+        "total_label": "$800",
+        "avg_label": "$800",
+        "top_lot": {
+          "title": "'Dead Together! All are Dead!': An illustration to 'Tristan ",
+          "hammer_usd": 800,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
       "norm_name": "ALBUM AMICORUM",
       "display_name": "Album Amicorum",
       "dates": "",
@@ -50316,33 +53977,6 @@
         "top_ratio_lot": {
           "title": "Study of Trees and Shrubs with Seated Figure; with Derelict ",
           "ratio": 0.51
-        }
-      }
-    },
-    {
-      "norm_name": "YASHIMA GAKUTEI",
-      "display_name": "Yashima Gakutei",
-      "dates": "",
-      "nationality": "",
-      "movement": "",
-      "movement_id": "contemporary",
-      "bio": "",
-      "famous_works": [],
-      "lesser_known_works": [],
-      "dataset": {
-        "lot_count": 1,
-        "total_usd": 600,
-        "avg_usd": 600,
-        "total_label": "$600",
-        "avg_label": "$600",
-        "top_lot": {
-          "title": "Two surimono from the series Twenty-Four Japanese Paragons o",
-          "hammer_usd": 600,
-          "sale_name": "Asian Art 5000 Years Pf2657"
-        },
-        "top_ratio_lot": {
-          "title": "Two surimono from the series Twenty-Four Japanese Paragons o",
-          "ratio": 0.67
         }
       }
     },
@@ -50474,6 +54108,1133 @@
           "title": "All the Boys (Profile 1)",
           "hammer_usd": 0,
           "sale_name": "Post-War and Contemporary Art Day Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "AMBROSIUS BENSON (LOMBARDY C. 1495-1550 BRUGES) AND WORKSHOP",
+      "display_name": "Ambrosius Benson (Lombardy C. 1495-1550 Bruges) And Workshop",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Lamentation",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "PROBABLY EAST NETHERLANDISH",
+      "display_name": "Probably East Netherlandish",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "LATE 15TH OR EARLY 16TH CENTURY, Saint Bartholomew",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "MASTER OF THE APOLLO AND DAPHNE LEGEND (ACTIVE FLORENCE, CIRCA 1480-1510)",
+      "display_name": "Master Of The Apollo And Daphne Legend (Active Florence, Circa 1480-1510)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Madonna and Child Enthroned with Mary Magdalene, Saints ",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "MASTER OF THE SCANDICCI LAMENTATION (ACTIVE FLORENCE, FIRST QUARTER 16TH CENTURY)",
+      "display_name": "Master Of The Scandicci Lamentation (Active Florence, First Quarter 16Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Madonna and Child seated beneath a green draped curtain",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "PIERO BONACCORSI, CALLED PERINO DEL VAGA (FLORENCE 1501-1547 ROME)",
+      "display_name": "Piero Bonaccorsi, Called Perino Del Vaga (Florence 1501-1547 Rome)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Conversion of Saint Paul",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO ALESSANDRO TIARINI (BOLOGNA 1577-1668)",
+      "display_name": "Attributed To Alessandro Tiarini (Bologna 1577-1668)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Holy Family",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ITALIAN SCHOOL",
+      "display_name": "Italian School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "17TH CENTURY, The assumption of the Virgin",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "BOLOGNESE SCHOOL",
+      "display_name": "Bolognese School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "CIRCA 1700, The Supper at Emmaus",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "NORTHERN SCHOOL",
+      "display_name": "Northern School",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "CIRCA 1600, A knight fighting a bear, with a village in the ",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "MANTUAN SCHOOL, LATE 16TH CENTURY, PORTRAIT OF MARGHERITA D'ESTE, DUCHESS OF FERRARA, NÉE GONZAGA",
+      "display_name": "Mantuan School, Late 16Th Century, Portrait Of Margherita D'Este, Duchess Of Ferrara, Née Gonzaga",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "three-quarter-length, in a white ruff and pink overdress emb",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF MARCUS GHEERAERTS II (BRUGES 1561⁄2-1635⁄6 LONDON)",
+      "display_name": "Circle Of Marcus Gheeraerts Ii (Bruges 1561⁄2-1635⁄6 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Portrait of Robert Devereux, 2nd Earl of Essex (1565-1601), ",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ENGLISH SCHOOL, 1625, PORTRAIT OF JOHN COTTON",
+      "display_name": "English School, 1625, Portrait Of John Cotton",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "of Steeple Gidding, near Huntingdon, aged 78, bust-length in",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CORNELIS JOHNSON VAN CEULEN I (LONDON 1593-1661 UTRECHT)",
+      "display_name": "Cornelis Johnson Van Ceulen I (London 1593-1661 Utrecht)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Portrait of a lady, traditionally identified as Queen Henrie",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ANGLO-DUTCH SCHOOL, 1623-25, PORTRAIT OF A YOUNG BOY, THOUGHT TO BE RALPH DELAVAL",
+      "display_name": "Anglo-Dutch School, 1623-25, Portrait Of A Young Boy, Thought To Be Ralph Delaval",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "full-length, holding redcurrants and a pear, with a monkey",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "CIRCLE OF CORNELIS VAN DER VOORT (ANTWERP 1576-1624 AMSTERDAM)",
+      "display_name": "Circle Of Cornelis Van Der Voort (Antwerp 1576-1624 Amsterdam)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Portrait of Andries Rijckaert (1569-1639), three-quarter-len",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "MICHAEL SWEERTS (BRUSSELS 1618-1664 GOA)",
+      "display_name": "Michael Sweerts (Brussels 1618-1664 Goa)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A lady sewing lace in an interior",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ISAAK SOREAU (HANAU 1604-1644⁄45 FRANKFURT)",
+      "display_name": "Isaak Soreau (Hanau 1604-1644⁄45 Frankfurt)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Tulips, peonies, roses, crown imperial, lilies, anemones, ir",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SALOMON ROMBOUTS (HAARLEM 1655-1700⁄2 ITALY)",
+      "display_name": "Salomon Rombouts (Haarlem 1655-1700⁄2 Italy)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A winter landscape with skaters and other figures near a vil",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "GIUSEPPE NUVOLONE (MILAN 1619-1703)",
+      "display_name": "Giuseppe Nuvolone (Milan 1619-1703)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Cupid disarmed by Venus",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ROMAN SCHOOL, LATE 17TH CENTURY, PORTRAIT OF AN ARCHITECT, POSSIBLY CARLO FONTANA (1634⁄38–1714)",
+      "display_name": "Roman School, Late 17Th Century, Portrait Of An Architect, Possibly Carlo Fontana (1634⁄38–1714)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "half-length, in a black cape over a white shirt, holding the",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "BARTOLOMEO GUIDOBONO (SAVONA 1654-1709 TURIN)",
+      "display_name": "Bartolomeo Guidobono (Savona 1654-1709 Turin)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Minerva and the Sciences",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANCESCO SOLIMENA (CANALE DI SERINO 1657-1747 BARRA)",
+      "display_name": "Francesco Solimena (Canale Di Serino 1657-1747 Barra)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Allegory of Spring",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO NICOLAS MARÉCHAL (PARIS 1753-1803)",
+      "display_name": "Attributed To Nicolas Maréchal (Paris 1753-1803)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A greyhound by a gothic ruin",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO FEDERICO CAMPANILI (ACTIVE SECOND HALF 19TH CENTURY)",
+      "display_name": "Attributed To Federico Campanili (Active Second Half 19Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "CIRCA 1860, A micromosaic still life with flowers",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ATTRIBUTED TO JOSEPH MOZIER (AMERICAN, 1812–1870)",
+      "display_name": "Attributed To Joseph Mozier (American, 1812–1870)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Undine",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JEAN-BAPTISTE CARPEAUX (FRENCH 1827-1875)",
+      "display_name": "Jean-Baptiste Carpeaux (French 1827-1875)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "'Le Chinois' ('The Chinese Man')",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANÇOIS-MARIUS GRANET (AIX-EN-PROVENCE 1775-1849)",
+      "display_name": "François-Marius Granet (Aix-En-Provence 1775-1849)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Three Capuchin friars in a church before a congregation",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "RAFFAELLO SORBI (FLORENCE 1844 - 1931)",
+      "display_name": "Raffaello Sorbi (Florence 1844 - 1931)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A game of Morra",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JEAN-FRANÇOIS RAFFAËLLI (PARIS 1850-1924)",
+      "display_name": "Jean-François Raffaëlli (Paris 1850-1924)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "L'inondation dans la plaine",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "ROBERT DODD (?1748-1815 LONDON)",
+      "display_name": "Robert Dodd (?1748-1815 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The East Indiaman William Pitt, in three positions off Dover",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "BENJAMIN MARSHALL (SEAGRAVE 1768-1835 LONDON)",
+      "display_name": "Benjamin Marshall (Seagrave 1768-1835 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Thomas Sebright, Huntsman to the Quorn and Lord Fitzwilliam,",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOHN WILSON CARMICHAEL (NEWCASTLE 1799-1868 SCARBOROUGH)",
+      "display_name": "John Wilson Carmichael (Newcastle 1799-1868 Scarborough)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A '74' calling for a pilot off Gibraltar with shipping beyon",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "GEORGE ROMNEY (DALTON-IN-FURNESS 1734-1802 KENDAL)",
+      "display_name": "George Romney (Dalton-In-Furness 1734-1802 Kendal)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Portrait of a lady, traditionally identified as Emma Hamilto",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "HENRY WALTON (DICKLEBURGH 1746-1813 LONDON)",
+      "display_name": "Henry Walton (Dickleburgh 1746-1813 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "A young boy, small full-length, holding a pony and hat, in a",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FREDERICK HALL (STILLINGTON, YORKSHIRE 1860-1948 NEWBURY)",
+      "display_name": "Frederick Hall (Stillington, Yorkshire 1860-1948 Newbury)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The sun's last lingering rays",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JOHN BRETT, A.R.A. (REIGATE 1831-1902 LONDON)",
+      "display_name": "John Brett, A.R.A. (Reigate 1831-1902 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Grey of the Morning",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR JOHN ALFRED ARNESBY BROWN, R.A. (NOTTINGHAM 1866-1955 HADDISCOE, NORFOLK)",
+      "display_name": "Sir John Alfred Arnesby Brown, R.A. (Nottingham 1866-1955 Haddiscoe, Norfolk)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Cross Roads",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR EDWARD JOHN POYNTER, BT., P.R.A., R.W.S. (PARIS 1836-1919 LONDON)",
+      "display_name": "Sir Edward John Poynter, Bt., P.R.A., R.W.S. (Paris 1836-1919 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Head study for 'The Cave of the Storm Nymphs'",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "JAMES (JACQUES) JOSEPH TISSOT (NANTES 1836-1902 CHENECEY-BUILLON)",
+      "display_name": "James (Jacques) Joseph Tissot (Nantes 1836-1902 Chenecey-Buillon)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Sur la Plage - Mary, Queen of Scots",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "HERBERT JAMES DRAPER (LONDON 1863-1920)",
+      "display_name": "Herbert James Draper (London 1863-1920)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Art and the Jade",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR JOSEPH NOEL PATON, R.S.A. (DUNFERMLINE 1821-1909 EDINBURGH)",
+      "display_name": "Sir Joseph Noel Paton, R.S.A. (Dunfermline 1821-1909 Edinburgh)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "The Lady of Shalott",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR EDWARD JOHN POYNTER, P.R.A., R.W.S. (PARIS 1836-1919 LONDON)",
+      "display_name": "Sir Edward John Poynter, P.R.A., R.W.S. (Paris 1836-1919 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Study of a girl's head for 'Helena and Hermia'",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "EDWARD CLIFFORD (BRISTOL 1844-1907)",
+      "display_name": "Edward Clifford (Bristol 1844-1907)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "'An Idyll', after Sir Edward Coley Burne-Jones, Bt., A.R.A.,",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "BRAKE BALDWIN (KENT 1885-1915 LONDON)",
+      "display_name": "Brake Baldwin (Kent 1885-1915 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Sewing in the Sun",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "SIR WILLIAM RUSSELL FLINT, R.A., P.R.W.S., R.S.W. (EDINBURGH 1880-1969 LONDON)",
+      "display_name": "Sir William Russell Flint, R.A., P.R.W.S., R.S.W. (Edinburgh 1880-1969 London)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Afternoon Idleness, Bamburgh",
+          "hammer_usd": 0,
+          "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "IMAI TOSHIMITSU",
+      "display_name": "Imai Toshimitsu",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Autumn Grass and River",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE SCULPTURE OF AMIDA NYORAI (AMITABHA)",
+      "display_name": "A Bronze Sculpture Of Amida Nyorai (Amitabha)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "KAMAKURA PERIOD (13TH-14TH CENTURY)",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF BAMBOO CANDLESTICKS, TAISHO-SHOWA PERIOD (EARLY 20TH CENTURY)",
+      "display_name": "A Pair Of Bamboo Candlesticks, Taisho-Showa Period (Early 20Th Century)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "EACH SIGNED TOSHOSAI (KATO TOSHOSAI; ACT. EARLY 20TH CENTURY",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "TOSHUSAI SHARAKU (ACT. 1794-95)",
+      "display_name": "Toshusai Sharaku (Act. 1794-95)",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 0,
+        "avg_usd": 0,
+        "total_label": "$0",
+        "avg_label": "$0",
+        "top_lot": {
+          "title": "Osagawa Tsuneyo (Actor Osagawa Tsuneyo II as Ippei's older s",
+          "hammer_usd": 0,
+          "sale_name": "Japanese and Korean Art"
         }
       }
     }
