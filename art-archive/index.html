@@ -113,7 +113,7 @@ input[type="search"] { width: 220px; }
 .card:hover { box-shadow: 0 6px 20px var(--shadow); transform: translateY(-2px); }
 
 .card__img {
-    width: 100%; aspect-ratio: 4/3; object-fit: cover;
+    width: 100%; aspect-ratio: 4/3; object-fit: contain;
     background: #e8e0d0; display: block;
 }
 .card__img-placeholder {
@@ -153,6 +153,17 @@ input[type="search"] { width: 220px; }
 .card__house { font-size: 10px; color: var(--text-mute); letter-spacing: .06em; text-transform: uppercase; }
 .card__date  { font-size: 10px; color: var(--text-mute); }
 
+.card__download {
+    align-self: flex-start; margin-top: 6px;
+    background: transparent; border: 1px solid var(--border); color: var(--text-mid);
+    font-family: 'Alegreya', serif; font-size: 10px; font-weight: 500;
+    letter-spacing: .1em; text-transform: uppercase;
+    padding: 6px 12px; border-radius: 2px; cursor: pointer;
+    transition: border-color .15s, color .15s;
+}
+.card__download:hover, .card__download:focus-visible { border-color: var(--gold); color: var(--text); outline: none; }
+.card__download:disabled { opacity: .6; cursor: default; }
+
 .badge {
     display: inline-block; font-size: 9px; font-weight: 500;
     letter-spacing: .08em; text-transform: uppercase;
@@ -184,6 +195,10 @@ input[type="search"] { width: 220px; }
     nav { padding: 0 1rem; }
     .nav-links a { padding: 6px 10px; }
     .stats-band, .toolbar, .grid-wrap, .result-count { padding-left: 1rem; padding-right: 1rem; }
+    .toolbar-sep { display: none; }
+    .pills { flex: 1 1 100%; }
+    select { flex: 1 1 160px; }
+    input[type="search"] { flex: 2 1 220px; width: auto; min-width: 0; }
 }
 
 @media (max-width: 600px) {
@@ -203,15 +218,23 @@ input[type="search"] { width: 220px; }
     .stats-band::-webkit-scrollbar { display: none; }
     .stat-item { flex: 0 0 auto; }
 
-    .toolbar { flex-direction: column; align-items: stretch; gap: 10px; }
+    .toolbar { gap: 10px; align-items: stretch; }
     .toolbar-sep { display: none; }
-    .pills {
-        flex-wrap: nowrap; overflow-x: auto; margin: 0 -1rem; padding: 0 1rem 2px;
-        scrollbar-width: none;
+    .pills { flex: 1 1 100%; gap: 6px; }
+    .pill { flex: 1 1 auto; text-align: center; white-space: nowrap; padding: 9px 12px; }
+    select, input[type="search"] {
+        min-width: 0; font-size: 16px; padding: 10px 12px; border-radius: 2px;
+        -webkit-appearance: none; appearance: none;
     }
-    .pills::-webkit-scrollbar { display: none; }
-    .pill { flex: 0 0 auto; white-space: nowrap; padding: 8px 14px; }
-    select, input[type="search"] { width: 100%; font-size: 16px; padding: 10px 12px; }
+    select {
+        flex: 1 1 calc(50% - 5px); padding-right: 30px;
+        background-image: linear-gradient(45deg, transparent 50%, var(--text-mid) 50%),
+                          linear-gradient(135deg, var(--text-mid) 50%, transparent 50%);
+        background-position: calc(100% - 17px) 50%, calc(100% - 12px) 50%;
+        background-size: 5px 5px, 5px 5px;
+        background-repeat: no-repeat;
+    }
+    input[type="search"] { flex: 1 1 100%; width: 100%; }
 
     .grid-wrap { padding-top: 1rem; }
     .grid { grid-template-columns: 1fr; gap: 14px; }
@@ -342,13 +365,148 @@ function renderCard(lot) {
                 </div>
                 <span class="badge ${perfClass}">${perfText}</span>
             </div>
+            <button type="button" class="card__download">Download card</button>
         </div>
     `;
+    card.querySelector(".card__download").addEventListener("click", e => {
+        e.stopPropagation();
+        downloadCard(lot, estText, e.currentTarget);
+    });
     if (lot.source_url) {
         card.style.cursor = "pointer";
         card.addEventListener("click", () => window.open(lot.source_url, "_blank"));
     }
     return card;
+}
+
+function loadImage(url) {
+    return new Promise(resolve => {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload  = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = url;
+    });
+}
+
+function wrapText(ctx, text, maxWidth, maxLines) {
+    const lines = [];
+    let line = "";
+    text.split(/\s+/).forEach(word => {
+        const test = line ? line + " " + word : word;
+        if (ctx.measureText(test).width > maxWidth && line) { lines.push(line); line = word; }
+        else line = test;
+    });
+    if (line) lines.push(line);
+    if (lines.length > maxLines) {
+        lines.length = maxLines;
+        lines[maxLines - 1] = lines[maxLines - 1].replace(/\s*\S*$/, "") + "…";
+    }
+    return lines;
+}
+
+async function downloadCard(lot, estText, btn) {
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "Preparing…";
+    await document.fonts.ready;
+
+    const css  = getComputedStyle(document.documentElement);
+    const v    = name => css.getPropertyValue(name).trim();
+    const perf = lot.sale_performance || "unknown";
+    const perfColor = { above: v("--above"), within: v("--within"), below: v("--below") }[perf] || v("--text-mute");
+
+    const S = 2, W = 360, PAD = 18, IMG_H = 270;
+    const hammer = lot.hammer_usd || lot.hammer_price;
+    const url = lot.image_urls && lot.image_urls[0];
+    const img = url ? await loadImage(url) : null;
+
+    const out = document.createElement("canvas");
+    const ctx = out.getContext("2d");
+
+    // Measure text first so the card height fits its content
+    const measure = document.createElement("canvas").getContext("2d");
+    measure.font = "400 13px 'Alegreya', serif";
+    const titleLines = wrapText(measure, lot.title || "Untitled", W - PAD * 2, 3);
+    const H = IMG_H + PAD + 26 + titleLines.length * 18 + (lot.medium ? 20 : 4) + 14 + 34 + 24 + PAD;
+
+    out.width = W * S; out.height = H * S;
+    ctx.scale(S, S);
+    ctx.textBaseline = "alphabetic";
+
+    ctx.fillStyle = v("--bg-card");
+    ctx.fillRect(0, 0, W, H);
+
+    // Image, fitted whole inside the frame
+    ctx.fillStyle = v("--bg");
+    ctx.fillRect(0, 0, W, IMG_H);
+    if (img) {
+        const k = Math.min(W / img.naturalWidth, IMG_H / img.naturalHeight);
+        const w = img.naturalWidth * k, h = img.naturalHeight * k;
+        ctx.drawImage(img, (W - w) / 2, (IMG_H - h) / 2, w, h);
+    } else {
+        ctx.fillStyle = v("--text-mute");
+        ctx.font = "italic 300 32px 'Cormorant Garamond', serif";
+        ctx.textAlign = "center";
+        ctx.fillText("✦", W / 2, IMG_H / 2 + 10);
+        ctx.textAlign = "left";
+    }
+
+    let y = IMG_H + PAD + 8;
+    ctx.fillStyle = v("--text");
+    ctx.font = "italic 400 20px 'Cormorant Garamond', serif";
+    ctx.fillText(lot.artist || "Unknown Artist", PAD, y);
+
+    y += 22;
+    ctx.fillStyle = v("--text-mid");
+    ctx.font = "400 13px 'Alegreya', serif";
+    titleLines.forEach(l => { ctx.fillText(l, PAD, y); y += 18; });
+
+    if (lot.medium) {
+        ctx.fillStyle = v("--text-mute");
+        ctx.font = "400 11px 'Alegreya', serif";
+        ctx.fillText(lot.medium, PAD, y + 2);
+        y += 20;
+    }
+
+    y += 2;
+    ctx.fillStyle = v("--border");
+    ctx.fillRect(PAD, y, W - PAD * 2, 1);
+
+    y += 30;
+    ctx.fillStyle = v("--text");
+    ctx.font = "300 24px 'Cormorant Garamond', serif";
+    ctx.fillText(fmtFull(hammer), PAD, y);
+    ctx.fillStyle = v("--text-mute");
+    ctx.font = "400 11px 'Alegreya', serif";
+    ctx.textAlign = "right";
+    ctx.fillText(estText, W - PAD, y);
+    ctx.textAlign = "left";
+
+    y += 24;
+    const meta = [lot.auction_house, lot.sale_date ? lot.sale_date.slice(0, 7) : ""].filter(Boolean).join(" · ");
+    ctx.fillStyle = v("--text-mute");
+    ctx.font = "500 10px 'Alegreya', serif";
+    ctx.fillText(meta.toUpperCase(), PAD, y);
+    ctx.fillStyle = perfColor;
+    ctx.textAlign = "right";
+    ctx.fillText((PERF_LABELS[perf] || "—").toUpperCase(), W - PAD, y);
+    ctx.textAlign = "left";
+
+    ctx.strokeStyle = v("--border");
+    ctx.lineWidth = 1;
+    ctx.strokeRect(0.5, 0.5, W - 1, H - 1);
+
+    const name = ((lot.artist || "lot") + "-" + (lot.title || "untitled"))
+        .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+    const link = document.createElement("a");
+    link.download = name + ".png";
+    link.href = out.toDataURL("image/png");
+    link.click();
+
+    btn.disabled = false;
+    btn.textContent = img || !url ? label : "Saved without image";
+    if (!img && url) setTimeout(() => { btn.textContent = label; }, 3000);
 }
 
 function applyFilters() {

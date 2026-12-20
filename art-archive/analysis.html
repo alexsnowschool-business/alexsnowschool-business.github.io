@@ -93,12 +93,21 @@ tbody tr:hover { background:#ece5d8; }
     cursor:pointer; transition:box-shadow .2s, transform .2s;
 }
 .op-card:hover { box-shadow:0 4px 16px rgba(30,21,10,.12); transform:translateY(-2px); }
-.op-card img { width:100%; aspect-ratio:4/3; object-fit:cover; background:#e8e0d0; display:block; }
+.op-card img { width:100%; aspect-ratio:4/3; object-fit:contain; background:#e8e0d0; display:block; }
 .op-card__body { padding:10px 12px 12px; }
 .op-card__artist { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:14px; line-height:1.2; }
 .op-card__title { font-size:11px; color:var(--text-mid); margin:2px 0 6px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .op-card__ratio { font-size:18px; font-family:'Cormorant Garamond',serif; color:var(--above); font-weight:400; }
 .op-card__prices { font-size:10px; color:var(--text-mute); margin-top:2px; }
+
+.card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+.card-head__text { min-width:0; }
+.dl-btn {
+    flex:0 0 auto; background:transparent; border:1px solid var(--border); color:var(--text-mid);
+    font-family:'Alegreya',serif; font-size:10px; font-weight:500; letter-spacing:.1em; text-transform:uppercase;
+    padding:6px 12px; border-radius:2px; cursor:pointer; transition:border-color .15s, color .15s;
+}
+.dl-btn:hover, .dl-btn:focus-visible { border-color:var(--gold); color:var(--text); outline:none; }
 
 .perf-bar { display:flex; height:10px; border-radius:2px; overflow:hidden; margin:8px 0; }
 .perf-bar__above  { background:var(--above); }
@@ -204,6 +213,45 @@ const ABOVE  = '#2d5a1b';
 const WITHIN = '#8a8a28';
 const BELOW  = '#7a1414';
 const PALETTE = ['#b8923a','#6b8c4a','#4a6b8c','#8c4a6b','#6b4a8c','#8c6b4a','#4a8c6b','#8c8c4a'];
+
+function downloadChart(canvas, title, sub) {
+    const css   = getComputedStyle(document.documentElement);
+    const bg    = css.getPropertyValue('--bg-card').trim();
+    const ink   = css.getPropertyValue('--text').trim();
+    const mute  = css.getPropertyValue('--text-mute').trim();
+    const rule  = css.getPropertyValue('--border').trim();
+    const scale = canvas.width / canvas.clientWidth || 1;
+    const pad   = 24 * scale;
+    const head  = 64 * scale;
+    const foot  = 28 * scale;
+
+    const out = document.createElement('canvas');
+    out.width  = canvas.width + pad * 2;
+    out.height = canvas.height + head + foot + pad;
+    const ctx = out.getContext('2d');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, out.width, out.height);
+
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = ink;
+    ctx.font = `italic 300 ${22 * scale}px 'Cormorant Garamond', serif`;
+    ctx.fillText(title, pad, pad + 20 * scale);
+    ctx.fillStyle = mute;
+    ctx.font = `400 ${10 * scale}px 'Alegreya', serif`;
+    ctx.fillText(sub.toUpperCase(), pad, pad + 40 * scale);
+    ctx.fillStyle = rule;
+    ctx.fillRect(pad, head, canvas.width, Math.max(1, scale));
+
+    ctx.drawImage(canvas, pad, head + 12 * scale);
+    ctx.fillStyle = mute;
+    ctx.font = `400 ${10 * scale}px 'Alegreya', serif`;
+    ctx.fillText('The Art Archive — Auction Results', pad, out.height - pad / 2);
+
+    const link = document.createElement('a');
+    link.download = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.png';
+    link.href = out.toDataURL('image/png');
+    link.click();
+}
 
 function buildPage(d) {
     const total = d.total_lots;
@@ -432,6 +480,26 @@ function buildPage(d) {
                 y: { grid: { display: false }, ticks: { font: { size: 11 } } },
             },
         },
+    });
+
+    // ── Downloadable charts
+    document.querySelectorAll('.card canvas').forEach(canvas => {
+        const card  = canvas.closest('.card');
+        const title = card.querySelector('.card-title');
+        const sub   = card.querySelector('.card-sub');
+        if (!title || card.querySelector('.dl-btn')) return;
+        const head = document.createElement('div');
+        head.className = 'card-head';
+        const text = document.createElement('div');
+        text.className = 'card-head__text';
+        title.before(head);
+        text.append(title, ...(sub ? [sub] : []));
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'dl-btn';
+        btn.textContent = 'Download PNG';
+        btn.addEventListener('click', () => downloadChart(canvas, title.textContent, sub ? sub.textContent : ''));
+        head.append(text, btn);
     });
 
     // ── Artist table
