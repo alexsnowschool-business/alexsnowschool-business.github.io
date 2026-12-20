@@ -1,19 +1,19 @@
 """
 Christie's sold-lot scraper — individual lot pages + next_lot_url chain.
 
-Each lot page embeds window.chrComponents.lotHeader_* with structured JSON:
-  estimate_low/high, price_realised, lot_assets (image URLs + dimensions),
-  title_primary_txt (artist), title_secondary_txt (artwork title),
-  next_lot_url / previous_lot_url for in-sale navigation.
-
-The page accordion section contains: artist, title, medium, dimensions in plain text.
+Lot pages are a Next.js app. Each page carries:
+  - JSON-LD Product: name ("ARTIST (yrs), Title"), description (medium + dimensions),
+    image, sku ("<sale>-<lot>"), offers.priceCurrency
+  - Next.js flight payload: snapshot.lotStatus / priceRealised, estimateLow,
+    auctionStartDate, sale.number, totalCount (lots in the sale)
+Closed lots expose only estimateLow (no high estimate).
 
 Strategy:
   1. Discover art Day Sales via the Christie's auction-results calendar API
      (api/discoverywebsite/auctioncalendar/auctionresults), filtering by name.
   2. Resolve the first lot ID for each sale from its landing page.
-  3. Navigate forward through the sale using next_lot_url.
-  4. Stop when next_lot_url leads outside the current sale number.
+  3. Walk forward through the sale by incrementing the lot ID (sequential in a sale).
+  4. Stop when pages fall outside the current sale number or past totalCount.
   5. Skip non-art lots (wine/jewelry/watches) via blocklist.
 """
 
@@ -216,135 +216,125 @@ async def discover_day_sales(
     return sorted(found.values(), key=lambda t: t[1])
 
 
-def _extract_navigation(body: str) -> tuple[str | None, str | None]:
-    """Always extract (next_url, sale_number) from a lot page, even for skipped lots."""
-    next_url = None
-    sale_num = None
+_FLIGHT_RE = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
+_LDJSON_RE = re.compile(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', re.DOTALL)
+_TITLE_SPLIT_RE = re.compile(r"^(.+?\([^)]*\d[^)]*\)),\s*(.+)$", re.DOTALL)
+_DIM_RE = re.compile(r"\d[\d\s/⁄½¼¾⅛⅜⅝⅞×xX.,]*\s*(?:in\.|inches|cm\.?|mm)", re.IGNORECASE)
+_MED_KEYWORDS = re.compile(
+    r"\b(oil|acrylic|watercolor|watercolour|gouache|tempera|pastel|charcoal|"
+    r"pencil|crayon|ink|bronze|marble|ceramic|terracotta|plaster|etching|"
+    r"lithograph|screenprint|woodcut|engraving|photograph|gelatin|chromogenic|"
+    r"silkscreen|canvas|paper|board|panel|linen|steel|metal|wire|wood|aluminum|"
+    r"glass|mobile|welded|cast|painted)\b",
+    re.IGNORECASE,
+)
 
-    m = re.search(r"chrComponents\.lotHeader_\w+\s*=\s*(\{.*?\})\s*;", body, re.DOTALL)
-    if m:
+
+def _flight_data(body: str) -> str:
+    """Concatenate the decoded Next.js flight (RSC) payload chunks of a page."""
+    parts = []
+    for raw in _FLIGHT_RE.findall(body):
         try:
-            header = json.loads(m.group(1))
-            lots = header.get("data", {}).get("lots", [])
-            if lots:
-                next_url = lots[0].get("next_lot_url")
+            parts.append(json.loads(raw))
         except json.JSONDecodeError:
-            pass
+            continue
+    return "".join(parts)
 
-    sale_m = re.search(r"AnalyticsDataLayer\.sale\s*=\s*(\{[^;]+\})", body)
-    if sale_m:
+
+def _json_ld_product(body: str) -> dict | None:
+    for raw in _LDJSON_RE.findall(body):
         try:
-            sale_num = json.loads(sale_m.group(1)).get("number")
+            data = json.loads(raw)
         except json.JSONDecodeError:
-            pass
+            continue
+        for node in data.get("@graph", [data]):
+            if isinstance(node, dict) and node.get("@type") == "Product":
+                return node
+    return None
 
-    return next_url, sale_num
+
+def _first(pattern: str, text: str) -> str | None:
+    m = re.search(pattern, text)
+    return m.group(1) if m else None
+
+
+def _split_medium_dims(description: str, name: str) -> tuple[str | None, str | None]:
+    """Pull (medium, dimensions) out of Christie's flat lot description string."""
+    dims_m = _DIM_RE.search(description)
+    if not dims_m:
+        return None, None
+    # Include a trailing "(10.8 x 17.8 cm.)" metric/imperial companion if present
+    tail = re.match(r"\s*\([^)]*\)", description[dims_m.end():])
+    dims_end = dims_m.end() + (tail.end() if tail else 0)
+    # Dimensions start at the first number of the run, not mid-word
+    dimensions = description[dims_m.start():dims_end].strip()
+
+    before = description[:dims_m.start()]
+    # Drop the "ARTIST (yrs) Title" prefix the description repeats
+    prefix = name.replace(",", "", 1)
+    if before.startswith(prefix):
+        before = before[len(prefix):]
+    # Signature clauses end with a parenthesised position, e.g. "(lower left)"
+    if ")" in before:
+        before = before.rsplit(")", 1)[1]
+    before = before.strip(" ,;")
+    kw = _MED_KEYWORDS.search(before)
+    medium = before[kw.start():].strip() if kw else None
+    return (medium or None), dimensions or None
 
 
 def _parse_lot_page(body: str, lot_id: str) -> dict | None:
-    """Parse a Christie's lot page HTML. Returns None if not a valid art lot."""
-
-    # ── 1. lotHeader JSON ───────────────────────────────────────────────────
-    m = re.search(r"chrComponents\.lotHeader_\w+\s*=\s*(\{.*?\})\s*;", body, re.DOTALL)
-    if not m:
+    """Parse a Christie's lot page (Next.js). Returns None if not a valid art lot."""
+    product = _json_ld_product(body)
+    if not product:
         return None
-    try:
-        header = json.loads(m.group(1))
-    except json.JSONDecodeError:
-        return None
+    flight = _flight_data(body)
 
-    lots = header.get("data", {}).get("lots", [])
-    if not lots:
-        return None
-    lot = lots[0]
+    name = (product.get("name") or "").strip()
+    split = _TITLE_SPLIT_RE.match(name)
+    if split:
+        title_artist, title_work = split.group(1).strip(), split.group(2).strip()
+    else:
+        title_artist, _, title_work = name.partition(", ")
 
-    title_artist = lot.get("title_primary_txt", "").strip()
-    title_work   = lot.get("title_secondary_txt", "").strip()
-
-    # Non-art blocklist check
     if _NON_ART_BLOCKLIST.search(title_artist) or _NON_ART_BLOCKLIST.search(title_work):
         return None
 
-    # ── 2. Sale metadata ────────────────────────────────────────────────────
-    sale_m = re.search(r"AnalyticsDataLayer\.sale\s*=\s*(\{[^;]+\})", body)
-    sale   = json.loads(sale_m.group(1)) if sale_m else {}
+    description = product.get("description") or ""
+    medium, dimensions = _split_medium_dims(description, name)
+    year_m = _YEAR_RE.findall(description[description.find(dimensions or "") + len(dimensions or ""):]) \
+        if dimensions else []
+    year_created = year_m[-1] if year_m else None
 
-    # ── 3. Accordion: medium + dimensions ──────────────────────────────────
-    # Accordion order: [artist, title, (optional inscription/signature), medium, dimensions, ...]
-    accordion_m = re.search(
-        r"class=[\"']chr-lot-section__accordion--text[\"'][^>]*>(.*?)</div>",
-        body, re.DOTALL | re.IGNORECASE,
-    )
-    medium       = None
-    dimensions   = None
-    year_created = None
-    _DIM_RE  = re.compile(r"\d[\d\s/½¼¾×xX.]+(?:cm|in\.?|inches?)", re.IGNORECASE)
-    _MED_KEYWORDS = re.compile(
-        r"\b(oil|acrylic|watercolor|watercolour|gouache|tempera|pastel|charcoal|"
-        r"pencil|crayon|ink|bronze|marble|ceramic|terracotta|plaster|etching|"
-        r"lithograph|screenprint|woodcut|engraving|photograph|gelatin|chromogenic|"
-        r"silkscreen|canvas|paper|board|panel|linen|steel|metal|wire|wood|aluminum|"
-        r"glass|mobile|welded|cast|painted)\b",
-        re.IGNORECASE,
-    )
-    _SIG_RE  = re.compile(r"^(signed|inscribed|incised|stamped|dated|numbered|titled)", re.IGNORECASE)
+    # ── Prices ──────────────────────────────────────────────────────────────
+    offers   = product.get("offers") or {}
+    currency = offers.get("priceCurrency") or "USD"
+    status   = _first(r'"lotStatus":"([^"]+)"', flight)
+    realised = _first(r'"priceRealised":(\d+(?:\.\d+)?)', flight)
+    hammer   = float(realised) if realised and status == "Sold" else None
+    est_low  = _first(r'"estimateLow":(\d+(?:\.\d+)?)', flight)
+    est_high = _first(r'"estimateHigh":(\d+(?:\.\d+)?)', flight)
 
-    if accordion_m:
-        lines = [
-            re.sub(r"<[^>]+>", "", l).strip()
-            for l in accordion_m.group(1).split("\n")
-            if re.sub(r"<[^>]+>", "", l).strip()
-        ]
-        # Skip lines 0 (artist) and 1 (title), scan rest for medium / dimensions
-        for line in lines[2:8]:
-            if not dimensions and _DIM_RE.search(line) and len(line) < 120:
-                dimensions = line
-            elif not medium and _MED_KEYWORDS.search(line) and not _SIG_RE.match(line):
-                medium = line
-            if not year_created:
-                y = _YEAR_RE.search(line)
-                if y:
-                    year_created = y.group(1)
+    # ── Sale metadata ───────────────────────────────────────────────────────
+    sale_start = _first(r'"auctionStartDate":"(\d{4}-\d{2}-\d{2})', flight)
+    sale_name = None
+    for node in _json_ld_graph(body):
+        items = (node.get("breadcrumb") or {}).get("itemListElement") or []
+        if items:
+            sale_name = items[0].get("item", {}).get("name")
+            break
 
-    # ── 4. Sale name ────────────────────────────────────────────────────────
-    sale_name_m = re.search(
-        r"class=[\"'][^\"']*medium[^\"']*[\"'][^>]*>\s*([^<]{8,80})\s*<",
-        body, re.IGNORECASE,
-    )
-    sale_name = (
-        re.sub(r"<[^>]+>", "", sale_name_m.group(1)).strip()
-        if sale_name_m else None
-    )
+    image = product.get("image")
+    if isinstance(image, list):
+        images = [i for i in image if i]
+    else:
+        images = [image] if image else []
+    # Larger rendition than the default
+    images = [re.sub(r"maxwidth=\d+", "maxwidth=1200", u) for u in images]
 
-    # ── 5. Provenance ───────────────────────────────────────────────────────
-    prov_m = re.search(
-        r"class=[\"'][^\"']*description[^\"']*[\"'][^>]*>(.*?)</div>",
-        body, re.DOTALL | re.IGNORECASE,
-    )
-    provenance = (
-        re.sub(r"<[^>]+>", "", prov_m.group(1)).strip()[:400]
-        if prov_m else None
-    )
-
-    # ── 6. Prices + currency ────────────────────────────────────────────────
-    estimate_txt = lot.get("estimate_txt", "")
-    currency     = _currency_from_txt(estimate_txt)
-    est_low      = lot.get("estimate_low")
-    est_high     = lot.get("estimate_high")
-    hammer       = lot.get("price_realised")
-
-    # ── 7. Images ───────────────────────────────────────────────────────────
-    images = [
-        a["image_url"] for a in lot.get("lot_assets", [])
-        if a.get("image_url")
-    ]
-
-    # ── 8. Clean artist name ────────────────────────────────────────────────
     artist = _ARTIST_YEAR_RE.sub("", title_artist).strip() or None
-
-    # ── 9. Sale date (best effort from HTML) ────────────────────────────────
-    date_m = re.search(r'"sale_date"\s*:\s*"(\d{4}-\d{2}-\d{2})', body)
-    sale_date = date_m.group(1) if date_m else None
+    sku = product.get("sku") or ""
+    lot_number = sku.split("-", 1)[1] if "-" in sku else _first(r'"lot":\{"number":"([^"]+)"', flight) or ""
 
     return {
         "id":              lot_id,
@@ -355,83 +345,104 @@ def _parse_lot_page(body: str, lot_id: str) -> dict | None:
         "medium_category": _medium_category(medium),
         "dimensions":      dimensions,
         "year_created":    year_created,
-        "lot_number":      lot.get("lot_id_txt", ""),
+        "lot_number":      lot_number,
         "sale_name":       sale_name,
-        "sale_date":       sale_date,
+        "sale_date":       sale_start,
         "estimate_low":    float(est_low) if est_low else None,
         "estimate_high":   float(est_high) if est_high else None,
-        "hammer_price":    float(hammer) if hammer else None,
+        "hammer_price":    hammer,
         "currency":        currency,
-        "hammer_usd":      _to_usd(float(hammer), currency) if hammer else None,
-        "provenance":      provenance,
-        "description":     f"{title_artist} — {title_work}" if title_work else title_artist,
+        "hammer_usd":      _to_usd(hammer, currency) if hammer else None,
+        "provenance":      None,
+        "description":     description[:400] or None,
         "image_urls":      images,
-        "source_url":      lot.get("url") or f"{BASE_URL}/en/lot/lot-{lot_id}",
+        "source_url":      product.get("offers", {}).get("url") or f"{BASE_URL}/en/lot/lot-{lot_id}",
     }
 
 
-async def _fetch_lot(
-    client: httpx.AsyncClient, url: str
-) -> tuple[dict | None, str | None, str | None]:
-    """Fetch a lot page and return (parsed_lot_or_None, next_url, sale_number).
+def _json_ld_graph(body: str) -> list[dict]:
+    nodes: list[dict] = []
+    for raw in _LDJSON_RE.findall(body):
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            continue
+        nodes.extend(n for n in data.get("@graph", [data]) if isinstance(n, dict))
+    return nodes
 
-    next_url and sale_number are always extracted so navigation can continue
-    even when the lot itself is skipped (non-art, parse fail, etc.).
-    """
-    lot_id = url.rstrip("/").rsplit("-", 1)[-1]
+
+def _page_context(body: str) -> tuple[str | None, int | None]:
+    """Return (sale_number, total_lot_count) from the page's Next.js payload."""
+    flight = _flight_data(body)
+    sale_num = _first(r'"sale":\{"number":"(\d+)"', flight) or _first(r'"saleNumber":"(\d+)"', flight)
+    total = _first(r'"totalCount":(\d+)', flight)
+    return sale_num, int(total) if total else None
+
+
+async def _fetch_lot(
+    client: httpx.AsyncClient, lot_id: int
+) -> tuple[dict | None, str | None, int | None, bool]:
+    """Fetch /en/lot/lot-<id>. Returns (lot_or_None, sale_number, total_lots, page_ok)."""
+    url = f"{BASE_URL}/en/lot/lot-{lot_id}"
     r = None
     for attempt in range(3):
         try:
             r = await client.get(url, timeout=20)
+            if r.status_code == 404:
+                return None, None, None, False
             r.raise_for_status()
             break
         except Exception as e:
             if attempt == 2:
                 tqdm.write(f"  fetch error {url} (giving up after 3 attempts): {e}")
-                return None, None, None
+                return None, None, None, False
             tqdm.write(f"  fetch error {url} (attempt {attempt + 1}/3): {e} — retrying")
             await asyncio.sleep(2 * (attempt + 1))
 
-    # Always extract navigation before deciding to skip
-    next_url, sale_num = _extract_navigation(r.text)
-
-    lot = _parse_lot_page(r.text, lot_id)
-    if lot:
-        lot.pop("_next_url", None)
-        lot.pop("_sale_number", None)
-
-    return lot, next_url, sale_num
+    sale_num, total = _page_context(r.text)
+    return _parse_lot_page(r.text, str(lot_id)), sale_num, total, True
 
 
 async def _scrape_sale(
     client: httpx.AsyncClient,
     conn,
-    start_url: str,
+    first_lot_id: int,
     expected_sale: str,
     max_lots: int,
     pbar,
     saved_ref: list[int],
-) -> str | None:
-    """Chain through a sale via next_lot_url. Returns the last next_url seen."""
-    url = start_url
+) -> None:
+    """Walk a sale by incrementing lot IDs (they are sequential within a sale)."""
+    lot_id = first_lot_id
     consecutive_skips = 0
+    consecutive_bad = 0
+    visited = 0
+    total_lots: int | None = None
 
-    while url and saved_ref[0] < max_lots:
-        lot_id = url.rstrip("/").rsplit("-", 1)[-1]
+    while saved_ref[0] < max_lots:
+        if total_lots is not None and visited >= total_lots + 25:
+            return
 
-        lot, next_url, sale_num = await _fetch_lot(client, url)
+        lot, sale_num, total, ok = await _fetch_lot(client, lot_id)
+        visited += 1
+        if total and total_lots is None:
+            total_lots = total
 
-        # Stop if we've crossed into a different sale
-        if sale_num and expected_sale and sale_num != expected_sale:
-            tqdm.write(f"  Sale changed: {expected_sale} → {sale_num}. Stopping.")
-            return None
+        if not ok or (sale_num and expected_sale and sale_num != expected_sale):
+            consecutive_bad += 1
+            if consecutive_bad >= 5:
+                tqdm.write(f"  5 consecutive pages outside sale {expected_sale}. Stopping.")
+                return
+            lot_id += 1
+            await asyncio.sleep(0.5)
+            continue
+        consecutive_bad = 0
 
-        # Already in DB — advance URL but count toward consecutive-existing limit
-        if lot_exists(conn, lot_id, AUCTION_HOUSE):
+        if lot_exists(conn, str(lot_id), AUCTION_HOUSE):
             consecutive_skips += 1
             if consecutive_skips > 30:
                 tqdm.write("  30 consecutive existing lots — sale likely fully scraped")
-                return None
+                return
         elif lot:
             upsert_lot(conn, lot)
             saved_ref[0] += 1
@@ -448,10 +459,8 @@ async def _scrape_sale(
             consecutive_skips += 1
             tqdm.write(f"  skipped: lot {lot_id}")
 
-        url = next_url  # always advance, even on existing/skipped lots
+        lot_id += 1
         await asyncio.sleep(0.5)
-
-    return None
 
 
 async def scrape(
@@ -476,9 +485,8 @@ async def scrape(
                     break
 
                 tqdm.write(f"\nScraping sale {sale_number}: {sale_hint}")
-                start_url = f"{BASE_URL}/en/lot/lot-{first_lot_id}"
                 await _scrape_sale(
-                    client, conn, start_url, sale_number,
+                    client, conn, int(first_lot_id), sale_number,
                     max_lots, pbar, saved_ref,
                 )
 
