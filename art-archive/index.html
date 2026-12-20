@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Art Archive — Auction Results Dataset</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Alegreya:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+SC:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
     --bg:        #f0ece4;
@@ -37,7 +37,7 @@ nav {
     padding: 0 2rem; border-bottom: 2px solid var(--gold);
 }
 .nav-brand {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--font-body);
     font-size: 20px; font-weight: 300; font-style: italic; letter-spacing: .06em;
     color: var(--gold); text-transform: uppercase;
 }
@@ -59,7 +59,7 @@ nav {
 }
 .stat-item { display: flex; flex-direction: column; align-items: center; gap: 1px; }
 .stat-val {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--font-body);
     font-size: 22px; font-weight: 300; color: var(--nav-text); line-height: 1;
 }
 .stat-lbl { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: #6b5640; }
@@ -134,14 +134,14 @@ input[type="search"] { width: 220px; }
     display: flex; align-items: center; justify-content: center;
 }
 .card__img-placeholder span {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--font-body);
     font-size: 32px; font-style: italic; color: #b0a090; font-weight: 300;
 }
 
 .card__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 
 .card__artist {
-    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-family: var(--font-body); font-style: italic;
     font-size: 16px; font-weight: 400; color: var(--text); line-height: 1.2;
 }
 .card__title {
@@ -156,7 +156,7 @@ input[type="search"] { width: 220px; }
     display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
 }
 .card__hammer {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--font-body);
     font-size: 20px; font-weight: 300; color: var(--text);
 }
 .card__estimate { font-size: 10px; color: var(--text-mute); letter-spacing: .04em; text-align: right; line-height: 1.4; }
@@ -203,7 +203,7 @@ input[type="search"] { width: 220px; }
 /* ── Empty state ── */
 .empty {
     grid-column: 1/-1; text-align: center; padding: 60px 20px;
-    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-family: var(--font-body); font-style: italic;
     font-size: 22px; color: var(--text-mute);
 }
 
@@ -275,6 +275,22 @@ input[type="search"] { width: 220px; }
     .pagination__btn { padding: 9px 14px; }
     .grid { grid-template-columns: 1fr; gap: 14px; }
 }
+
+/* ── Typography: aligned with blog.alexsnowschool.org ──
+   Alegreya for body and display figures, Alegreya SC (lowercase) for headings, Inter for small UI labels. */
+:root {
+    --font-body: 'Alegreya', Georgia, serif;
+    --font-heading: 'Alegreya SC', Georgia, serif;
+    --font-ui: 'Inter', 'Helvetica Neue', Helvetica, sans-serif;
+}
+.nav-brand { font-size: 22px; letter-spacing: .05rem; }
+.nav-links a { font-family: var(--font-body); font-size: 14px; letter-spacing: .03rem; text-transform: lowercase; }
+.stat-val { font-weight: 400; }
+.stat-lbl, .stats-toggle { font-family: var(--font-ui); }
+.nav-brand { font-family: var(--font-heading); font-style: normal; font-weight: 700; text-transform: lowercase; }
+.pill, .badge, .card__lead, select, input[type="search"], .pagination__btn, .pagination__status { font-family: var(--font-ui); }
+.card__artist { font-weight: 500; }
+.card__hammer { font-weight: 400; }
 </style>
 </head>
 <body>

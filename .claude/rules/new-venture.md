@@ -22,7 +22,7 @@ venture-name/
 
 ## II. HTML Boilerplate
 
-- Link Google Fonts: Cormorant Garamond (italic, 400/600) + Alegreya (400/500)
+- Link Google Fonts: Alegreya (400/500) + Alegreya SC (700) + Inter (400/500/600) — see design-system.md
 - Use semantic HTML5 elements (`<main>`, `<section>`, `<nav>`, `<footer>`)
 - No inline styles — all styling via `styles.css`
 
@@ -35,8 +35,9 @@ Define these tokens in `:root` before any other rules:
     --ivory: #f5f0e8;
     --slate: #3a3a3a;
     --gold: #c9a84c;
-    --font-heading: 'Cormorant Garamond', serif;
-    --font-body: 'Alegreya', serif;
+    --font-heading: 'Alegreya SC', Georgia, serif;
+    --font-body: 'Alegreya', Georgia, serif;
+    --font-ui: 'Inter', 'Helvetica Neue', Helvetica, sans-serif;
 }
 ```
 
