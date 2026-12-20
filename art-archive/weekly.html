@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Art Archive — Weekly Market</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Alegreya:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root {
+    --bg:        #f0ece4;
+    --bg-card:   #faf8f3;
+    --nav-bg:    #12100d;
+    --nav-text:  #e8dcc8;
+    --gold:      #b8923a;
+    --above:     #2d5a1b;
+    --within:    #8a8a28;
+    --below:     #7a1414;
+    --text:      #1e1710;
+    --text-mid:  #6b5640;
+    --text-mute: #a8937a;
+    --border:    #cfc0a5;
+    --grid:      #e8dfd0;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Alegreya', serif; font-weight: 400; background: var(--bg); color: var(--text); }
+
+/* ── Nav ── */
+nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--nav-bg); height: 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 2rem; border-bottom: 2px solid var(--gold);
+}
+.nav-brand {
+    font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; font-style: italic;
+    letter-spacing: .06em; color: var(--gold); text-transform: uppercase;
+}
+.nav-brand span { color: var(--nav-text); font-weight: 400; font-size: 14px; margin-left: 12px; letter-spacing: .02em; }
+.nav-links { display: flex; gap: 4px; }
+.nav-links a {
+    color: #9c8a75; text-decoration: none; font-size: 12px; font-weight: 500;
+    padding: 6px 14px; border-radius: 4px; letter-spacing: .08em; text-transform: uppercase; transition: all .15s;
+}
+.nav-links a:hover { color: var(--nav-text); }
+.nav-links a.active { color: var(--gold); border-bottom: 2px solid var(--gold); border-radius: 0; }
+
+/* ── Page ── */
+.page { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+.page__head {
+    display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 1.5rem;
+}
+.page__title { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; font-style: italic; }
+.page__note { font-size: 12px; color: var(--text-mute); letter-spacing: .03em; margin-top: 4px; }
+.page__note--section { margin: -.5rem 0 1rem; }
+
+.range { display: flex; gap: 4px; flex-wrap: wrap; }
+.range__btn {
+    padding: 6px 14px; border: 1px solid var(--border); border-radius: 2px; background: transparent;
+    color: var(--text-mid); cursor: pointer; font-family: 'Alegreya', serif; font-size: 11px; font-weight: 500;
+    letter-spacing: .06em; text-transform: uppercase; transition: border-color .15s, color .15s;
+}
+.range__btn:hover { border-color: var(--gold); color: var(--text); }
+.range__btn--active { background: var(--text); border-color: var(--text); color: var(--bg-card); }
+
+.section-label {
+    font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 300; font-style: italic;
+    margin: 2.5rem 0 1.25rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border);
+    display: flex; align-items: baseline; gap: .75rem;
+}
+.section-label__num {
+    font-size: 10px; letter-spacing: .14em; color: var(--text-mute); text-transform: uppercase;
+    font-weight: 600; font-style: normal; font-family: 'Alegreya', serif;
+}
+
+/* ── KPI tiles ── */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.kpi { background: var(--bg-card); border: 1px solid var(--border); padding: 1.2rem; }
+.kpi__label { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--text-mute); }
+.kpi__value { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; line-height: 1; margin-top: 4px; }
+.kpi__delta { font-size: 11px; margin-top: 6px; color: var(--text-mid); }
+.kpi__delta--up { color: var(--above); }
+.kpi__delta--down { color: var(--below); }
+
+/* ── Top results ── */
+.top-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.top {
+    display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border);
+    color: inherit; text-decoration: none; min-width: 0; transition: border-color .15s;
+}
+.top:hover { border-color: var(--gold); }
+.top__rank {
+    font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--gold); padding: 12px 16px 0;
+}
+.top__img { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--bg); display: block; margin-top: 10px; }
+.top__placeholder {
+    width: 100%; aspect-ratio: 4/3; background: var(--bg); margin-top: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 32px; color: var(--text-mute);
+}
+.top__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; }
+.top__artist { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; line-height: 1.2; }
+.top__title { font-size: 12px; color: var(--text-mid); line-height: 1.4; }
+.top__price { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 300; margin-top: 6px; }
+.top__meta { font-size: 10px; color: var(--text-mute); letter-spacing: .06em; text-transform: uppercase; }
+
+.week-top { margin-bottom: 2rem; }
+.week-top__head {
+    display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px;
+    padding-bottom: .5rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border);
+}
+.week-top__title { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; font-weight: 300; }
+.week-top__stats { font-size: 11px; color: var(--text-mute); letter-spacing: .06em; text-transform: uppercase; }
+.week-top .top-grid { gap: 16px; }
+.week-top .top__price { font-size: 24px; }
+
+/* ── Chart cards ── */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 1.25rem; }
+.card { background: var(--bg-card); border: 1px solid var(--border); padding: 1.5rem; min-width: 0; }
+.card--spaced { margin-bottom: 1.25rem; }
+.card__title { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 300; font-style: italic; margin-bottom: 3px; }
+.card__sub { font-size: 10px; color: var(--text-mute); margin-bottom: 1rem; letter-spacing: .06em; text-transform: uppercase; }
+.chart { position: relative; height: 280px; }
+.chart--tall { height: 320px; }
+
+/* ── Table ── */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table th {
+    text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); font-size: 9px;
+    text-transform: uppercase; letter-spacing: .1em; color: var(--text-mute); font-weight: 500; white-space: nowrap;
+}
+.table td { padding: 9px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+.table tr:last-child td { border-bottom: none; }
+.table tbody tr:hover { background: #ece5d8; }
+.table__num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.empty {
+    text-align: center; padding: 4rem 1rem; font-family: 'Cormorant Garamond', serif;
+    font-style: italic; font-size: 18px; color: var(--text-mute);
+}
+
+@media (max-width: 900px) {
+    nav { padding: 0 1rem; }
+    .nav-links a { padding: 6px 10px; }
+}
+
+@media (max-width: 700px) {
+    .grid2, .top-grid { grid-template-columns: 1fr; }
+    .page { padding: 1rem; }
+    nav {
+        height: auto; flex-direction: column; align-items: flex-start; gap: 2px; padding: .6rem 1rem 0;
+    }
+    .nav-brand span { display: none; }
+    .nav-links {
+        width: calc(100% + 2rem); margin: 0 -1rem; padding: 0 1rem;
+        overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { flex: 0 0 auto; padding: 10px 10px; }
+
+    .page__title { font-size: 26px; }
+    .section-label { font-size: 19px; margin: 2rem 0 1rem; flex-wrap: wrap; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .kpi { padding: 1rem .9rem; }
+    .kpi__value { font-size: 1.8rem; }
+    .card { padding: 1.1rem; }
+    .chart, .chart--tall { height: 250px; }
+    .table { font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-brand">The Art Archive <span>Weekly</span></div>
+    <div class="nav-links">
+        <a href="../index.html">← Portfolio</a>
+        <a href="index.html">Catalogue</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="weekly.html" class="active">Weekly</a>
+        <a href="../art-research/">Research</a>
+    </div>
+</nav>
+
+<main class="page" id="page">
+    <div class="empty">Loading weekly market data…</div>
+</main>
+
+<script>
+const GOLD   = '#b8923a';
+const ABOVE  = '#2d5a1b';
+const WITHIN = '#8a8a28';
+const BELOW  = '#7a1414';
+const GRID   = '#e8dfd0';
+
+Chart.defaults.font = { family: "'Alegreya', serif", size: 11, weight: '300' };
+Chart.defaults.color = '#6b5640';
+Chart.defaults.responsive = true;
+Chart.defaults.maintainAspectRatio = false;
+
+const RANGES = [
+    { label: '12 weeks', weeks: 12 },
+    { label: '26 weeks', weeks: 26 },
+    { label: '52 weeks', weeks: 52 },
+    { label: 'All', weeks: 0 },
+];
+
+let ALL_WEEKS = [];
+let charts = [];
+let rangeWeeks = 52;
+let datedCount = 0;
+let totalCount = 0;
+
+function fmt(n) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    if (n >= 1_000_000) return '$' + (n / 1_000_000).toFixed(1) + 'M';
+    if (n >= 1_000)     return '$' + Math.round(n / 1_000) + 'k';
+    return '$' + Math.round(n).toLocaleString();
+}
+
+function fmtFull(n) {
+    if (n === null || n === undefined || isNaN(n)) return '—';
+    return '$' + Math.round(n).toLocaleString();
+}
+
+function median(values) {
+    if (!values.length) return null;
+    const s = [...values].sort((a, b) => a - b);
+    const mid = Math.floor(s.length / 2);
+    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
+}
+
+// Monday of the ISO week containing the date, as a UTC timestamp
+function weekStart(isoDate) {
+    const d = new Date(isoDate + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+    return d.getTime();
+}
+
+function labelWeek(ts, withYear) {
+    return new Date(ts).toLocaleDateString('en-GB', {
+        day: 'numeric', month: 'short', ...(withYear ? { year: 'numeric' } : {}), timeZone: 'UTC',
+    });
+}
+
+function buildWeeks(lots) {
+    const buckets = new Map();
+    lots.forEach(lot => {
+        const date = lot.sale_date;
+        if (!date || date.length < 10) return;
+        const hammer = lot.hammer_usd || lot.hammer_price;
+        if (!hammer) return;
+        datedCount += 1;
+        const key = weekStart(date.slice(0, 10));
+        if (!buckets.has(key)) buckets.set(key, []);
+        buckets.get(key).push({ hammer, perf: lot.sale_performance, lot });
+    });
+    if (!buckets.size) return [];
+
+    // Continuous timeline: weeks with no sales appear as zero rather than being skipped
+    const keys = [...buckets.keys()].sort((a, b) => a - b);
+    const WEEK = 7 * 86400000;
+    const weeks = [];
+    for (let ts = keys[0]; ts <= keys[keys.length - 1]; ts += WEEK) {
+        const rows = buckets.get(ts) || [];
+        const hammers = rows.map(r => r.hammer);
+        const perfKnown = rows.filter(r => ['above', 'within', 'below'].includes(r.perf));
+        const share = p => perfKnown.length
+            ? perfKnown.filter(r => r.perf === p).length / perfKnown.length * 100
+            : null;
+        weeks.push({
+            ts,
+            lots: rows.length,
+            total: hammers.reduce((a, b) => a + b, 0),
+            median: median(hammers),
+            above: share('above'),
+            within: share('within'),
+            below: share('below'),
+            perfCount: perfKnown.length,
+            top: [...rows].sort((a, b) => b.hammer - a.hammer).slice(0, 3).map(r => r.lot),
+        });
+    }
+    return weeks;
+}
+
+function esc(text) {
+    return String(text ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function topCardHtml(lot, rank) {
+    const hammer = lot.hammer_usd || lot.hammer_price;
+    const img = lot.image_urls && lot.image_urls[0];
+    const picture = img
+        ? `<img class="top__img" src="${esc(img)}" alt="" loading="lazy">`
+        : '<div class="top__placeholder">✦</div>';
+    const tag = lot.source_url ? `a href="${esc(lot.source_url)}" target="_blank" rel="noopener"` : 'div';
+    const close = lot.source_url ? 'a' : 'div';
+    return `
+        <${tag} class="top">
+            <div class="top__rank">${['I', 'II', 'III'][rank]}.</div>
+            ${picture}
+            <div class="top__body">
+                <div class="top__artist">${esc(lot.artist || lot.title || 'Untitled')}</div>
+                ${lot.artist ? `<div class="top__title">${esc(lot.title || 'Untitled')}</div>` : ''}
+                <div class="top__price">${fmtFull(hammer)}</div>
+                <div class="top__meta">${esc(lot.auction_house || '')} · ${esc(lot.sale_date.slice(0, 10))}</div>
+            </div>
+        </${close}>`;
+}
+
+function topWeeksHtml(weeks) {
+    const withSales = [...weeks].reverse().filter(w => w.lots);
+    if (!withSales.length) return '<div class="empty">No sales in this range.</div>';
+    return withSales.map(w => `
+        <section class="week-top">
+            <div class="week-top__head">
+                <h3 class="week-top__title">Week commencing ${labelWeek(w.ts, true)}</h3>
+                <span class="week-top__stats">${w.lots.toLocaleString()} lot${w.lots !== 1 ? 's' : ''} · ${fmt(w.total)} total</span>
+            </div>
+            <div class="top-grid">${w.top.map((lot, i) => topCardHtml(lot, i)).join('')}</div>
+        </section>`).join('');
+}
+
+// Broken or blocked images fall back to the placeholder instead of an empty frame
+document.addEventListener('error', e => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement) || !img.classList.contains('top__img')) return;
+    const box = document.createElement('div');
+    box.className = 'top__placeholder';
+    box.textContent = '✦';
+    img.replaceWith(box);
+}, true);
+
+function visibleWeeks() {
+    return rangeWeeks ? ALL_WEEKS.slice(-rangeWeeks) : ALL_WEEKS;
+}
+
+function delta(cur, prev) {
+    if (!prev) return { text: 'no prior week', cls: '' };
+    const pct = (cur - prev) / prev * 100;
+    const arrow = pct >= 0 ? '▲' : '▼';
+    return { text: `${arrow} ${Math.abs(pct).toFixed(0)}% vs prior week`, cls: pct >= 0 ? 'kpi__delta--up' : 'kpi__delta--down' };
+}
+
+function kpiHtml(weeks) {
+    const withSales = weeks.filter(w => w.lots);
+    if (!withSales.length) return '';
+    const latest = withSales[withSales.length - 1];
+    const idx = ALL_WEEKS.indexOf(latest);
+    const prev = idx > 0 ? ALL_WEEKS[idx - 1] : null;
+    const dl = delta(latest.lots, prev && prev.lots);
+    const dv = delta(latest.total, prev && prev.total);
+    const dm = delta(latest.median, prev && prev.median);
+    const peak = withSales.reduce((a, b) => (b.total > a.total ? b : a));
+    return `
+        <div class="kpi-grid">
+            <div class="kpi"><div class="kpi__label">Latest Week</div>
+                <div class="kpi__value">${labelWeek(latest.ts, false)}</div>
+                <div class="kpi__delta">week commencing, ${new Date(latest.ts).getUTCFullYear()}</div></div>
+            <div class="kpi"><div class="kpi__label">Lots Sold</div>
+                <div class="kpi__value">${latest.lots.toLocaleString()}</div>
+                <div class="kpi__delta ${dl.cls}">${dl.text}</div></div>
+            <div class="kpi"><div class="kpi__label">Total Hammer</div>
+                <div class="kpi__value">${fmt(latest.total)}</div>
+                <div class="kpi__delta ${dv.cls}">${dv.text}</div></div>
+            <div class="kpi"><div class="kpi__label">Median Hammer</div>
+                <div class="kpi__value">${fmt(latest.median)}</div>
+                <div class="kpi__delta ${dm.cls}">${dm.text}</div></div>
+            <div class="kpi"><div class="kpi__label">Peak Week In View</div>
+                <div class="kpi__value">${fmt(peak.total)}</div>
+                <div class="kpi__delta">w/c ${labelWeek(peak.ts, true)}</div></div>
+        </div>`;
+}
+
+function destroyCharts() {
+    charts.forEach(c => c.destroy());
+    charts = [];
+}
+
+function axisOptions(extraY = {}) {
+    return {
+        x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 10 } },
+        y: { grid: { color: GRID }, beginAtZero: true, ...extraY },
+    };
+}
+
+function drawCharts(weeks) {
+    destroyCharts();
+    const labels = weeks.map(w => labelWeek(w.ts, rangeWeeks === 0 || rangeWeeks > 52));
+    const tipTitle = items => 'Week commencing ' + labelWeek(weeks[items[0].dataIndex].ts, true);
+
+    charts.push(new Chart(document.getElementById('cLots'), {
+        type: 'bar',
+        data: { labels, datasets: [{ data: weeks.map(w => w.lots), backgroundColor: GOLD, borderRadius: 2 }] },
+        options: {
+            plugins: { legend: { display: false }, tooltip: { callbacks: { title: tipTitle } } },
+            scales: axisOptions({ ticks: { precision: 0 } }),
+        },
+    }));
+
+    charts.push(new Chart(document.getElementById('cTotal'), {
+        type: 'bar',
+        data: { labels, datasets: [{ data: weeks.map(w => w.total), backgroundColor: GOLD, borderRadius: 2 }] },
+        options: {
+            plugins: {
+                legend: { display: false },
+                tooltip: { callbacks: { title: tipTitle, label: ctx => ' ' + fmtFull(ctx.parsed.y) } },
+            },
+            scales: axisOptions({ ticks: { callback: v => fmt(v) } }),
+        },
+    }));
+
+    charts.push(new Chart(document.getElementById('cMedian'), {
+        type: 'line',
+        data: {
+            labels,
+            datasets: [{
+                data: weeks.map(w => w.median),
+                borderColor: GOLD, backgroundColor: GOLD, borderWidth: 1.5,
+                pointRadius: weeks.length > 60 ? 1.5 : 3, tension: .25, spanGaps: true,
+            }],
+        },
+        options: {
+            plugins: {
+                legend: { display: false },
+                tooltip: { callbacks: { title: tipTitle, label: ctx => ' ' + fmtFull(ctx.parsed.y) } },
+            },
+            scales: axisOptions({ ticks: { callback: v => fmt(v) } }),
+        },
+    }));
+
+    const pctTip = ctx => ctx.parsed.y === null ? '' : ` ${ctx.dataset.label}: ${ctx.parsed.y.toFixed(0)}%`;
+    charts.push(new Chart(document.getElementById('cPerf'), {
+        type: 'bar',
+        data: {
+            labels,
+            datasets: [
+                { label: 'Above estimate',  data: weeks.map(w => w.above),  backgroundColor: ABOVE },
+                { label: 'Within estimate', data: weeks.map(w => w.within), backgroundColor: WITHIN },
+                { label: 'Below estimate',  data: weeks.map(w => w.below),  backgroundColor: BELOW },
+            ],
+        },
+        options: {
+            plugins: {
+                legend: { position: 'bottom', labels: { usePointStyle: true, pointStyleWidth: 8, padding: 14 } },
+                tooltip: { callbacks: { title: tipTitle, label: pctTip } },
+            },
+            scales: {
+                x: { stacked: true, grid: { display: false }, ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 10 } },
+                y: { stacked: true, max: 100, grid: { color: GRID }, ticks: { callback: v => v + '%' } },
+            },
+        },
+    }));
+}
+
+function tableHtml(weeks) {
+    const rows = [...weeks].reverse().filter(w => w.lots).map(w => `
+        <tr>
+            <td>${labelWeek(w.ts, true)}</td>
+            <td class="table__num">${w.lots.toLocaleString()}</td>
+            <td class="table__num">${fmtFull(w.total)}</td>
+            <td class="table__num">${fmtFull(w.median)}</td>
+            <td class="table__num">${w.above === null ? '—' : Math.round(w.above) + '%'}</td>
+            <td class="table__num">${w.below === null ? '—' : Math.round(w.below) + '%'}</td>
+        </tr>`).join('');
+    return `
+        <div class="table-wrap">
+            <table class="table">
+                <thead><tr>
+                    <th>Week commencing</th>
+                    <th class="table__num">Lots</th>
+                    <th class="table__num">Total hammer</th>
+                    <th class="table__num">Median hammer</th>
+                    <th class="table__num">Above est.</th>
+                    <th class="table__num">Below est.</th>
+                </tr></thead>
+                <tbody>${rows}</tbody>
+            </table>
+        </div>`;
+}
+
+function renderBody() {
+    const weeks = visibleWeeks();
+    document.getElementById('kpis').innerHTML = kpiHtml(weeks);
+    document.getElementById('topWeeks').innerHTML = topWeeksHtml(weeks);
+    document.getElementById('weekTable').innerHTML = tableHtml(weeks);
+    drawCharts(weeks);
+    document.querySelectorAll('.range__btn').forEach(b => {
+        b.classList.toggle('range__btn--active', Number(b.dataset.weeks) === rangeWeeks);
+    });
+}
+
+function buildPage() {
+    const page = document.getElementById('page');
+    if (!ALL_WEEKS.length) {
+        page.innerHTML = '<div class="empty">No lots with a full sale date yet — weekly figures appear once dated lots are scraped.</div>';
+        return;
+    }
+    const first = labelWeek(ALL_WEEKS[0].ts, true);
+    const last = labelWeek(ALL_WEEKS[ALL_WEEKS.length - 1].ts, true);
+
+    page.innerHTML = `
+        <div class="page__head">
+            <div>
+                <h1 class="page__title">Week by Week</h1>
+                <p class="page__note">
+                    ${datedCount.toLocaleString()} of ${totalCount.toLocaleString()} lots have a full sale date
+                    (${first} – ${last}). Lots with only a year or no date are not shown. Hammer prices in USD.
+                </p>
+            </div>
+            <div class="range" id="range">
+                ${RANGES.map(r => `<button type="button" class="range__btn" data-weeks="${r.weeks}">${r.label}</button>`).join('')}
+            </div>
+        </div>
+
+        <div class="section-label"><span class="section-label__num">I.</span> Latest Week</div>
+        <div id="kpis"></div>
+
+        <div class="section-label"><span class="section-label__num">II.</span> Top Sales by Week</div>
+        <p class="page__note page__note--section">The three highest hammer prices in each week, newest week first. Only lots with a full sale date are included.</p>
+        <div id="topWeeks"></div>
+
+        <div class="section-label"><span class="section-label__num">III.</span> Volume and Value</div>
+        <div class="grid2">
+            <div class="card">
+                <div class="card__title">Lots Sold per Week</div>
+                <div class="card__sub">Count of lots with a hammer price</div>
+                <div class="chart"><canvas id="cLots"></canvas></div>
+            </div>
+            <div class="card">
+                <div class="card__title">Total Hammer Value per Week</div>
+                <div class="card__sub">USD — all currencies converted</div>
+                <div class="chart"><canvas id="cTotal"></canvas></div>
+            </div>
+        </div>
+
+        <div class="section-label"><span class="section-label__num">IV.</span> Price Level</div>
+        <div class="card card--spaced">
+            <div class="card__title">Median Hammer per Week</div>
+            <div class="card__sub">USD — weeks without sales are skipped in the line</div>
+            <div class="chart"><canvas id="cMedian"></canvas></div>
+        </div>
+
+        <div class="section-label"><span class="section-label__num">V.</span> Against the Estimate</div>
+        <div class="card card--spaced">
+            <div class="card__title">Sale Performance by Week</div>
+            <div class="card__sub">Share of lots above, within and below estimate</div>
+            <div class="chart chart--tall"><canvas id="cPerf"></canvas></div>
+        </div>
+
+        <div class="section-label"><span class="section-label__num">VI.</span> Weekly Detail</div>
+        <div class="card card--spaced" id="weekTable"></div>
+    `;
+
+    document.getElementById('range').addEventListener('click', e => {
+        const btn = e.target.closest('[data-weeks]');
+        if (!btn) return;
+        rangeWeeks = Number(btn.dataset.weeks);
+        renderBody();
+    });
+    renderBody();
+}
+
+fetch('catalogue.json')
+    .then(r => r.json())
+    .then(lots => {
+        totalCount = lots.length;
+        ALL_WEEKS = buildWeeks(lots);
+        buildPage();
+    })
+    .catch(() => {
+        document.getElementById('page').innerHTML =
+            '<div class="empty">catalogue.json not found — run <code>uv run python scripts/build_art_json.py</code> to generate it.</div>';
+    });
+</script>
+</body>
+</html>

@@ -163,6 +163,24 @@ input[type="search"] { width: 220px; }
 .badge--below  { background: var(--below-lt);  color: var(--below);  border: 1px solid #dca0a0; }
 .badge--unknown { background: #ede8e0; color: var(--text-mute); border: 1px solid var(--border); }
 
+/* ── Pagination ── */
+.pagination {
+    display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+    gap: 4px; padding: .5rem 2rem 1rem;
+}
+.pagination[hidden] { display: none; }
+.pagination__btn {
+    min-width: 36px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 2px;
+    background: transparent; color: var(--text-mid); cursor: pointer;
+    font-family: 'Alegreya', serif; font-size: 12px; font-weight: 500; letter-spacing: .06em;
+    text-transform: uppercase; transition: border-color .15s, color .15s;
+}
+.pagination__btn:hover:not(:disabled) { border-color: var(--gold); color: var(--text); }
+.pagination__btn--current { background: var(--text); border-color: var(--text); color: var(--bg-card); cursor: default; }
+.pagination__btn:disabled { opacity: .4; cursor: default; }
+.pagination__gap { padding: 0 6px; color: var(--text-mute); }
+.pagination__status { display: none; padding: 0 10px; font-size: 12px; color: var(--text-mid); letter-spacing: .04em; }
+
 /* ── Footer count ── */
 .result-count {
     padding: .5rem 2rem 2rem;
@@ -183,7 +201,7 @@ input[type="search"] { width: 220px; }
 @media (max-width: 900px) {
     nav { padding: 0 1rem; }
     .nav-links a { padding: 6px 10px; }
-    .stats-band, .toolbar, .grid-wrap, .result-count { padding-left: 1rem; padding-right: 1rem; }
+    .stats-band, .toolbar, .grid-wrap, .result-count, .pagination { padding-left: 1rem; padding-right: 1rem; }
     .toolbar-sep { display: none; }
     .pills { flex: 1 1 100%; }
     select { flex: 1 1 160px; }
@@ -226,6 +244,10 @@ input[type="search"] { width: 220px; }
     input[type="search"] { flex: 1 1 100%; width: 100%; }
 
     .grid-wrap { padding-top: 1rem; }
+    .pagination { padding-left: 1rem; padding-right: 1rem; }
+    .pagination__num, .pagination__gap { display: none; }
+    .pagination__status { display: inline; }
+    .pagination__btn { padding: 9px 14px; }
     .grid { grid-template-columns: 1fr; gap: 14px; }
 }
 </style>
@@ -238,6 +260,7 @@ input[type="search"] { width: 220px; }
         <a href="../index.html">← Portfolio</a>
         <a href="index.html" class="active">Catalogue</a>
         <a href="analysis.html">Analysis</a>
+        <a href="weekly.html">Weekly</a>
         <a href="../art-research/">Research</a>
     </div>
 </nav>
@@ -301,13 +324,15 @@ input[type="search"] { width: 220px; }
 <div class="grid-wrap">
     <div class="grid" id="grid"></div>
 </div>
+<div class="pagination" id="pagination" role="navigation" aria-label="Catalogue pages" hidden></div>
 <div class="result-count" id="resultCount"></div>
 
 <script>
 const PERF_LABELS = { above: "Above Estimate", within: "Within Estimate", below: "Below Estimate", unknown: "Passed / N/A" };
 
 let ALL_LOTS = [];
-let state = { perf: "all", medium: "all", tier: "all", house: "all", q: "" };
+const PAGE_SIZE = 48;
+let state = { perf: "all", medium: "all", tier: "all", house: "all", q: "", page: 1 };
 
 function fmt(n) {
     if (!n || n <= 0) return "—";
@@ -366,6 +391,24 @@ function renderCard(lot) {
     return card;
 }
 
+// Newest auction first; lots with no date last. Within a sale, keep catalogue order.
+function sortLots(lots) {
+    const lotNo = l => parseInt(l.lot_number, 10);
+    return [...lots].sort((a, b) => {
+        const da = a.sale_date || "", db = b.sale_date || "";
+        if (da !== db) {
+            if (!da) return 1;
+            if (!db) return -1;
+            return da < db ? 1 : -1;
+        }
+        const sa = a.sale_name || "", sb = b.sale_name || "";
+        if (sa !== sb) return sa < sb ? -1 : 1;
+        const na = lotNo(a), nb = lotNo(b);
+        if (isNaN(na) || isNaN(nb)) return 0;
+        return na - nb;
+    });
+}
+
 function applyFilters() {
     const q = state.q.toLowerCase();
     return ALL_LOTS.filter(lot => {
@@ -385,10 +428,68 @@ function applyFilters() {
     });
 }
 
+function pageItems(current, total) {
+    // 1 … current-1 current current+1 … total
+    const keep = new Set([1, total, current - 1, current, current + 1]);
+    const items = [];
+    let prev = 0;
+    [...keep].filter(n => n >= 1 && n <= total).sort((a, b) => a - b).forEach(n => {
+        if (n - prev > 1) items.push("gap");
+        items.push(n);
+        prev = n;
+    });
+    return items;
+}
+
+function renderPagination(totalPages) {
+    const el = document.getElementById("pagination");
+    el.innerHTML = "";
+    el.hidden = totalPages <= 1;
+    if (totalPages <= 1) return;
+
+    const add = (label, page, opts = {}) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "pagination__btn" + (opts.cls ? " " + opts.cls : "");
+        b.textContent = label;
+        if (opts.aria) b.setAttribute("aria-label", opts.aria);
+        if (opts.current) b.setAttribute("aria-current", "page");
+        b.disabled = !!opts.disabled;
+        if (!opts.disabled && !opts.current) b.dataset.page = page;
+        el.appendChild(b);
+    };
+
+    add("Prev", state.page - 1, { disabled: state.page === 1, aria: "Previous page" });
+    const status = document.createElement("span");
+    status.className = "pagination__status";
+    status.textContent = `Page ${state.page} of ${totalPages}`;
+    el.appendChild(status);
+    pageItems(state.page, totalPages).forEach(item => {
+        if (item === "gap") {
+            const g = document.createElement("span");
+            g.className = "pagination__gap";
+            g.textContent = "…";
+            el.appendChild(g);
+        } else {
+            add(String(item), item, {
+                cls: "pagination__num" + (item === state.page ? " pagination__btn--current" : ""),
+                current: item === state.page,
+                aria: `Page ${item}`,
+            });
+        }
+    });
+    add("Next", state.page + 1, { disabled: state.page === totalPages, aria: "Next page" });
+}
+
 function render() {
     const filtered = applyFilters();
     const grid = document.getElementById("grid");
     grid.innerHTML = "";
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    state.page = Math.min(Math.max(1, state.page), totalPages);
+    const start = (state.page - 1) * PAGE_SIZE;
+    const pageLots = filtered.slice(start, start + PAGE_SIZE);
 
     if (!filtered.length) {
         const empty = document.createElement("div");
@@ -397,12 +498,15 @@ function render() {
         grid.appendChild(empty);
     } else {
         const frag = document.createDocumentFragment();
-        filtered.forEach(lot => frag.appendChild(renderCard(lot)));
+        pageLots.forEach(lot => frag.appendChild(renderCard(lot)));
         grid.appendChild(frag);
     }
 
-    document.getElementById("resultCount").textContent =
-        `${filtered.length.toLocaleString()} lot${filtered.length !== 1 ? "s" : ""} displayed`;
+    renderPagination(totalPages);
+
+    document.getElementById("resultCount").textContent = filtered.length
+        ? `Showing ${(start + 1).toLocaleString()}–${(start + pageLots.length).toLocaleString()} of ${filtered.length.toLocaleString()} lot${filtered.length !== 1 ? "s" : ""}`
+        : "0 lots displayed";
 }
 
 function initStats(lots) {
@@ -448,6 +552,7 @@ function bindControls() {
         const btn = e.target.closest("[data-perf]");
         if (!btn) return;
         state.perf = btn.dataset.perf;
+        state.page = 1;
         document.querySelectorAll("[data-perf]").forEach(b => {
             b.className = "pill" + (b === btn ? " active" : "");
         });
@@ -458,6 +563,7 @@ function bindControls() {
         const btn = e.target.closest("[data-medium]");
         if (!btn) return;
         state.medium = btn.dataset.medium;
+        state.page = 1;
         document.querySelectorAll("[data-medium]").forEach(b => {
             b.className = "pill" + (b === btn ? " active" : "");
         });
@@ -466,12 +572,23 @@ function bindControls() {
 
     document.getElementById("tierSelect").addEventListener("change", e => {
         state.tier = e.target.value;
+        state.page = 1;
         render();
     });
 
     document.getElementById("houseSelect").addEventListener("change", e => {
         state.house = e.target.value;
+        state.page = 1;
         render();
+    });
+
+    document.getElementById("pagination").addEventListener("click", e => {
+        const btn = e.target.closest("[data-page]");
+        if (!btn) return;
+        state.page = Number(btn.dataset.page);
+        render();
+        const top = document.querySelector(".toolbar").getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: Math.max(0, top - 70), behavior: "smooth" });
     });
 
     let searchTimer;
@@ -479,6 +596,7 @@ function bindControls() {
         clearTimeout(searchTimer);
         searchTimer = setTimeout(() => {
             state.q = e.target.value.trim();
+            state.page = 1;
             render();
         }, 200);
     });
@@ -487,7 +605,7 @@ function bindControls() {
 fetch("catalogue.json")
     .then(r => r.json())
     .then(lots => {
-        ALL_LOTS = lots;
+        ALL_LOTS = sortLots(lots);
         initStats(lots);
         bindControls();
         const presetArtist = new URLSearchParams(location.search).get('artist');
