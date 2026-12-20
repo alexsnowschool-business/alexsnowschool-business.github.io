@@ -473,15 +473,35 @@ function sortLots(lots) {
     });
 }
 
-// "Hans  Hofmann" and "HANS HOFMANN" are the same artist
+// The artist field also holds object descriptions ("A GILT COPPER FIGURE OF …") and
+// attributions ("School of …", "After …"). Those are not artist names, so they are left
+// out of the dropdown. Biographical brackets — "(B. 1932)", "(Antwerp 1581-1642)" — are
+// stripped so "GERHARD RICHTER (B. 1932)" and "Gerhard Richter" are one artist.
+const OBJECT_WORDS = /\b(vase|bowl|dish|figures?|steles?|stelae|jar|plate|cup|box|panel|sword|scabbard|dynasty|period|ewer|bottle|vessel|buddha|bodhisattva|tsuba|screen|scroll|album|tray|censer|jade|porcelain|ceramic|gilt|lacquer|carved|carving|glazed|enamel|thangka|charger|pair of|set of|group of|head of|body of|copper|bronze|blackstone|schist|ink on|oil on|watercolou?r|manuscript|lot of)\b/i;
+const ATTRIBUTION = /\b(school|circle of|followers?|manner of|style of|studio of|workshop of|after|attributed|formerly known|imitator|copyist|unknown|anonymous|master of|the master|several|various|collection)\b/i;
+
+function cleanArtistName(raw) {
+    let n = (raw || "").replace(/\s+/g, " ").trim();
+    if (!n) return "";
+    n = n.replace(/\s+(and|&)\s+(studio|workshop|assistants?)\b.*$/i, "");
+    n = n.replace(/\s*\([^()]*\)/g, "").replace(/\s+/g, " ").replace(/[\s,;]+$/, "").trim();
+    if (!n || n.length > 60) return "";
+    if (/^(a|an)\s/i.test(n)) return "";
+    if (/\d/.test(n) || /[()]/.test(n)) return "";
+    if (n.split(" ").length > 6) return "";
+    if (OBJECT_WORDS.test(n) || ATTRIBUTION.test(n)) return "";
+    if (!/\p{L}/u.test(n)) return "";
+    return n;
+}
+
 function artistKey(name) {
-    return (name || "").replace(/\s+/g, " ").trim().toLowerCase();
+    return cleanArtistName(name).toLowerCase();
 }
 
 function buildArtistList(lots) {
     const variants = new Map();   // key -> Map(display variant -> count)
     lots.forEach(lot => {
-        const display = (lot.artist || "").replace(/\s+/g, " ").trim();
+        const display = cleanArtistName(lot.artist);
         if (!display) return;
         const key = display.toLowerCase();
         if (!variants.has(key)) variants.set(key, new Map());
