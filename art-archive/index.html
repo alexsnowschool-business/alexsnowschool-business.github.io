@@ -105,6 +105,7 @@ select, input[type="search"] {
 }
 select:focus, input[type="search"]:focus { border-color: var(--gold); }
 input[type="search"] { width: 220px; }
+#artistInput { width: 200px; }
 
 /* ── Grid ── */
 .grid-wrap { padding: 1.5rem 2rem; }
@@ -228,6 +229,7 @@ input[type="search"] { width: 220px; }
     .pills { flex: 1 1 100%; }
     select { flex: 1 1 160px; }
     input[type="search"] { flex: 2 1 220px; width: auto; min-width: 0; }
+    #artistInput { flex: 1 1 220px; width: auto; }
 }
 
 @media (max-width: 600px) {
@@ -267,6 +269,7 @@ input[type="search"] { width: 220px; }
         background-repeat: no-repeat;
     }
     input[type="search"] { flex: 1 1 100%; width: 100%; }
+    #artistInput { flex: 1 1 100%; width: 100%; }
 
     .grid-wrap { padding-top: 1rem; }
     .pagination { padding-left: 1rem; padding-right: 1rem; }
@@ -363,6 +366,10 @@ input[type="search"] { width: 220px; }
         <option value="all">All Houses</option>
     </select>
 
+    <!-- Artist: type to narrow the list, or open it and pick -->
+    <input type="search" id="artistInput" list="artistList" placeholder="Select an artist…" autocomplete="off" aria-label="Filter by artist">
+    <datalist id="artistList"></datalist>
+
     <!-- Search -->
     <input type="search" id="searchInput" placeholder="Search artist or title…">
 </div>
@@ -378,7 +385,8 @@ const PERF_LABELS = { above: "Above Estimate", within: "Within Estimate", below:
 
 let ALL_LOTS = [];
 const PAGE_SIZE = 48;
-let state = { perf: "all", medium: "all", tier: "all", house: "all", q: "", page: 1 };
+let state = { perf: "all", medium: "all", tier: "all", house: "all", artist: "", q: "", page: 1 };
+let ARTISTS = new Map();   // normalised key -> display name
 
 function fmt(n) {
     if (!n || n <= 0) return "—";
@@ -465,12 +473,51 @@ function sortLots(lots) {
     });
 }
 
+// "Hans  Hofmann" and "HANS HOFMANN" are the same artist
+function artistKey(name) {
+    return (name || "").replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function buildArtistList(lots) {
+    const variants = new Map();   // key -> Map(display variant -> count)
+    lots.forEach(lot => {
+        const display = (lot.artist || "").replace(/\s+/g, " ").trim();
+        if (!display) return;
+        const key = display.toLowerCase();
+        if (!variants.has(key)) variants.set(key, new Map());
+        const v = variants.get(key);
+        v.set(display, (v.get(display) || 0) + 1);
+    });
+
+    ARTISTS = new Map();
+    variants.forEach((v, key) => {
+        // Prefer the most common spelling, and a mixed-case one over ALL CAPS
+        const best = [...v.entries()].sort((a, b) => {
+            const capsA = a[0] === a[0].toUpperCase(), capsB = b[0] === b[0].toUpperCase();
+            return capsA - capsB || b[1] - a[1];
+        })[0][0];
+        ARTISTS.set(key, best);
+    });
+
+    const list = document.getElementById("artistList");
+    const frag = document.createDocumentFragment();
+    [...ARTISTS.values()]
+        .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }))
+        .forEach(name => {
+            const opt = document.createElement("option");
+            opt.value = name;
+            frag.appendChild(opt);
+        });
+    list.appendChild(frag);
+}
+
 function applyFilters() {
     const q = state.q.toLowerCase();
     return ALL_LOTS.filter(lot => {
         if (state.perf !== "all" && lot.sale_performance !== state.perf) return false;
         if (state.medium !== "all" && lot.medium_category !== state.medium) return false;
         if (state.house !== "all" && lot.auction_house !== state.house) return false;
+        if (state.artist && artistKey(lot.artist) !== state.artist) return false;
         if (state.tier !== "all") {
             const [lo, hi] = state.tier.split("-").map(Number);
             const h = lot.hammer_usd || lot.hammer_price || 0;
@@ -647,6 +694,30 @@ function bindControls() {
         window.scrollTo({ top: Math.max(0, top - 70), behavior: "smooth" });
     });
 
+    const artistInput = document.getElementById("artistInput");
+    artistInput.addEventListener("input", () => {
+        const key = artistKey(artistInput.value);
+        if (!key && state.artist) {
+            state.artist = "";
+        } else if (ARTISTS.has(key)) {
+            state.artist = key;
+        } else {
+            return;   // still typing — keep the current filter until a name is chosen
+        }
+        state.page = 1;
+        render();
+    });
+    artistInput.addEventListener("change", () => {
+        // Leaving the box with text that is not an artist in the list clears it
+        const key = artistKey(artistInput.value);
+        if (key && !ARTISTS.has(key)) {
+            artistInput.value = "";
+            if (state.artist) { state.artist = ""; state.page = 1; render(); }
+        } else if (key) {
+            artistInput.value = ARTISTS.get(key);
+        }
+    });
+
     let searchTimer;
     document.getElementById("searchInput").addEventListener("input", e => {
         clearTimeout(searchTimer);
@@ -663,6 +734,7 @@ fetch("catalogue.json")
     .then(lots => {
         ALL_LOTS = sortLots(lots);
         initStats(lots);
+        buildArtistList(lots);
         bindControls();
         const presetArtist = new URLSearchParams(location.search).get('artist');
         if (presetArtist) {
