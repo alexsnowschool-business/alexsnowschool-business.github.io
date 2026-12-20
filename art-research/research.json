@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total_lots": 8440,
-    "total_artists": 3184,
-    "median_hammer_usd": 45875,
-    "pct_above_estimate": 41.9,
+    "total_lots": 8840,
+    "total_artists": 3379,
+    "median_hammer_usd": 40640,
+    "pct_above_estimate": 41.0,
     "max_ratio": 56.8,
     "sources": [
       "Christie's",
@@ -42258,6 +42258,33 @@
       }
     },
     {
+      "norm_name": "A GOLD EWER AND A PAIR OF GOLD CUPS, SOUTHERN SONG DYNASTY",
+      "display_name": "A Gold Ewer And A Pair Of Gold Cups, Southern Song Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 70400,
+        "avg_usd": 70400,
+        "total_label": "$70k",
+        "avg_label": "$70k",
+        "top_lot": {
+          "title": "南宋 金執壺一件及花口盞一對",
+          "hammer_usd": 70400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "南宋 金執壺一件及花口盞一對",
+          "ratio": 0.2
+        }
+      }
+    },
+    {
       "norm_name": "VIGGO BOESEN",
       "display_name": "Viggo Boesen",
       "dates": "",
@@ -46984,6 +47011,87 @@
       }
     },
     {
+      "norm_name": "AN INSCRIBED ARCHAIC BRONZE RITUAL FOOD VESSEL, DING, WESTERN ZHOU DYNASTY",
+      "display_name": "An Inscribed Archaic Bronze Ritual Food Vessel, Ding, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48640,
+        "avg_usd": 48640,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "西周 青銅有銘鼎",
+          "hammer_usd": 48640,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅有銘鼎",
+          "ratio": 0.22
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED BRONZE RITUAL FOOD VESSEL AND COVER, DING,  3RD YEAR OF GANLU, CORRESPONDING TO 51 BC, WESTERN HAN DYNASTY",
+      "display_name": "An Inscribed Bronze Ritual Food Vessel And Cover, Ding,  3Rd Year Of Ganlu, Corresponding To 51 Bc, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48640,
+        "avg_usd": 48640,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "西漢甘露三年（公元前51年） 青銅南郊竹宮蓋鼎",
+          "hammer_usd": 48640,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢甘露三年（公元前51年） 青銅南郊竹宮蓋鼎",
+          "ratio": 0.41
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED BRONZE BUDDHIST VOTIVE STELE, SIXTEEN KINGDOMS",
+      "display_name": "An Inscribed Bronze Buddhist Votive Stele, Sixteen Kingdoms",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 48640,
+        "avg_usd": 48640,
+        "total_label": "$49k",
+        "avg_label": "$49k",
+        "top_lot": {
+          "title": "十六國 銅有銘佛造像碑",
+          "hammer_usd": 48640,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "十六國 銅有銘佛造像碑",
+          "ratio": 0.41
+        }
+      }
+    },
+    {
       "norm_name": "GHADA AMER",
       "display_name": "Ghada Amer",
       "dates": "",
@@ -48261,6 +48369,33 @@
       }
     },
     {
+      "norm_name": "AN ARCHAIC BRONZE BELL, WESTERN ZHOU DYNASTY",
+      "display_name": "An Archaic Bronze Bell, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 44800,
+        "avg_usd": 44800,
+        "total_label": "$45k",
+        "avg_label": "$45k",
+        "top_lot": {
+          "title": "西周 青銅鐘",
+          "hammer_usd": 44800,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅鐘",
+          "ratio": 0.2
+        }
+      }
+    },
+    {
       "norm_name": "WENCESLAUS HOLLAR",
       "display_name": "Wenceslaus Hollar",
       "dates": "",
@@ -49119,6 +49254,33 @@
       }
     },
     {
+      "norm_name": "JACQUES ANDROUET DU CERCEAU",
+      "display_name": "Jacques Androuet Du Cerceau",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 41420,
+        "avg_usd": 41420,
+        "total_label": "$41k",
+        "avg_label": "$41k",
+        "top_lot": {
+          "title": "Les plus excellents batiments de France (16 Prints)",
+          "hammer_usd": 41420,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Les plus excellents batiments de France (16 Prints)",
+          "ratio": 5.92
+        }
+      }
+    },
+    {
       "norm_name": "A LONGQUAN CELADON-GLAZED CONICAL BOWL, SOUTHERN SONG DYNASTY",
       "display_name": "A Longquan Celadon-Glazed Conical Bowl, Southern Song Dynasty",
       "dates": "",
@@ -49643,6 +49805,33 @@
       }
     },
     {
+      "norm_name": "MAYA TALL POLYCHROME VESSEL",
+      "display_name": "Maya Tall Polychrome Vessel",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 40000,
+        "avg_usd": 40000,
+        "total_label": "$40k",
+        "avg_label": "$40k",
+        "top_lot": {
+          "title": "Late Classic, circa AD 550 - 950",
+          "hammer_usd": 40000,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Late Classic, circa AD 550 - 950",
+          "ratio": 1.6
+        }
+      }
+    },
+    {
       "norm_name": "DAVID ROBERTS, R.A.",
       "display_name": "David Roberts, R.A.",
       "dates": "",
@@ -50127,6 +50316,33 @@
         "top_ratio_lot": {
           "title": "Untitled",
           "ratio": 2.18
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH SCHOOL, 17TH CENTURY",
+      "display_name": "French School, 17Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 38150,
+        "avg_usd": 38150,
+        "total_label": "$38k",
+        "avg_label": "$38k",
+        "top_lot": {
+          "title": "Study of a right hand",
+          "hammer_usd": 38150,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Study of a right hand",
+          "ratio": 12.72
         }
       }
     },
@@ -50620,6 +50836,33 @@
         "top_ratio_lot": {
           "title": "清雍正 金彩盤 《大清雍正年製》款",
           "ratio": 0.18
+        }
+      }
+    },
+    {
+      "norm_name": "TEN GOLD BELT ORNAMENTS, YUAN DYNASTY",
+      "display_name": "Ten Gold Belt Ornaments, Yuan Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 35840,
+        "avg_usd": 35840,
+        "total_label": "$36k",
+        "avg_label": "$36k",
+        "top_lot": {
+          "title": "元 金菊花紋帶飾一套九件 及 金荔枝紋鉈尾一件",
+          "hammer_usd": 35840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元 金菊花紋帶飾一套九件 及 金荔枝紋鉈尾一件",
+          "ratio": 0.12
         }
       }
     },
@@ -51440,6 +51683,33 @@
         "top_ratio_lot": {
           "title": "金至元 鈞窰天藍釉大盤",
           "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A CARVED CINNABAR LACQUER 'BAJIXIANG' ZHADOU, MARK AND PERIOD OF QIANLONG",
+      "display_name": "A Carved Cinnabar Lacquer 'Bajixiang' Zhadou, Mark And Period Of Qianlong",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 33280,
+        "avg_usd": 33280,
+        "total_label": "$33k",
+        "avg_label": "$33k",
+        "top_lot": {
+          "title": "清乾隆 剔紅蓮紋八吉祥渣斗 《乾隆年製》款",
+          "hammer_usd": 33280,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清乾隆 剔紅蓮紋八吉祥渣斗 《乾隆年製》款",
+          "ratio": 0.06
         }
       }
     },
@@ -52432,6 +52702,33 @@
           "title": "La jeune marchande de fleurs",
           "hammer_usd": 32000,
           "sale_name": "Impressionist and Modern Art Day Sale"
+        }
+      }
+    },
+    {
+      "norm_name": "HOPI DOLL",
+      "display_name": "Hopi Doll",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 3,
+        "total_usd": 32000,
+        "avg_usd": 10667,
+        "total_label": "$32k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "Depicting Sio Hemis",
+          "hammer_usd": 14000,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Depicting Koona Katsina",
+          "ratio": 2.5
         }
       }
     },
@@ -56141,6 +56438,60 @@
       }
     },
     {
+      "norm_name": "NAYARIT BULBOUS FIGURE, LAGUNILLAS TYPE B",
+      "display_name": "Nayarit Bulbous Figure, Lagunillas Type B",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25000,
+        "avg_usd": 25000,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "Protoclassic, circa 100 BC - AD 250",
+          "hammer_usd": 25000,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Protoclassic, circa 100 BC - AD 250",
+          "ratio": 5.0
+        }
+      }
+    },
+    {
+      "norm_name": "NAYARIT SEATED FIGURE, IXTLÁN DEL RIO STYLE",
+      "display_name": "Nayarit Seated Figure, Ixtlán Del Rio Style",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 25000,
+        "avg_usd": 25000,
+        "total_label": "$25k",
+        "avg_label": "$25k",
+        "top_lot": {
+          "title": "Protoclassic, circa 100 BC - AD 250",
+          "hammer_usd": 25000,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Protoclassic, circa 100 BC - AD 250",
+          "ratio": 5.0
+        }
+      }
+    },
+    {
       "norm_name": "A SMALL WHITE JADE CARVING OF A RAM",
       "display_name": "A Small White Jade Carving Of A Ram",
       "dates": "",
@@ -56605,6 +56956,33 @@
         "top_ratio_lot": {
           "title": "唐 邢窰白釉熏爐",
           "ratio": 0.61
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF WHITE JADE 'BAT AND PEACH' BOXES AND COVERS, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A Pair Of White Jade 'Bat And Peach' Boxes And Covers, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 24320,
+        "avg_usd": 24320,
+        "total_label": "$24k",
+        "avg_label": "$24k",
+        "top_lot": {
+          "title": "清十八至十九世紀 白玉福壽紋蓋盒一對",
+          "hammer_usd": 24320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 白玉福壽紋蓋盒一對",
+          "ratio": 0.24
         }
       }
     },
@@ -57368,6 +57746,33 @@
       }
     },
     {
+      "norm_name": "A LARGE GILT-BRONZE FIGURE OF AVALOKITESHVARA, MING DYNASTY, 16TH - 17TH CENTURY",
+      "display_name": "A Large Gilt-Bronze Figure Of Avalokiteshvara, Ming Dynasty, 16Th - 17Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 23040,
+        "avg_usd": 23040,
+        "total_label": "$23k",
+        "avg_label": "$23k",
+        "top_lot": {
+          "title": "明十六至十七世紀 鎏金銅觀音菩薩坐像",
+          "hammer_usd": 23040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明十六至十七世紀 鎏金銅觀音菩薩坐像",
+          "ratio": 0.12
+        }
+      }
+    },
+    {
       "norm_name": "A COPPER ALLOY FIGURE OF MAITREYA",
       "display_name": "A Copper Alloy Figure Of Maitreya",
       "dates": "",
@@ -58064,6 +58469,33 @@
       }
     },
     {
+      "norm_name": "VARIOUS ARTISTS",
+      "display_name": "Various Artists",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 21800,
+        "avg_usd": 21800,
+        "total_label": "$22k",
+        "avg_label": "$22k",
+        "top_lot": {
+          "title": "Les Portraits des hommes illustres françois qui sont peints ",
+          "hammer_usd": 21800,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Les Portraits des hommes illustres françois qui sont peints ",
+          "ratio": 8.72
+        }
+      }
+    },
+    {
       "norm_name": "A GREEN-GROUND BLUE AND WHITE 'CLOUD' BOWL, MARK AND PERIOD OF KANGXI",
       "display_name": "A Green-Ground Blue And White 'Cloud' Bowl, Mark And Period Of Kangxi",
       "dates": "",
@@ -58648,6 +59080,60 @@
         "top_ratio_lot": {
           "title": "清康熙 青花六月荷花花神盃 《大清康熙年製》款",
           "ratio": 0.17
+        }
+      }
+    },
+    {
+      "norm_name": "A ZITAN TABLE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Zitan Table, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20480,
+        "avg_usd": 20480,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "清十八世紀 紫檀桌",
+          "hammer_usd": 20480,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 紫檀桌",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED ARCHAIC BRONZE RITUAL FOOD VESSEL, GUI, WESTERN ZHOU DYNASTY",
+      "display_name": "An Inscribed Archaic Bronze Ritual Food Vessel, Gui, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 20480,
+        "avg_usd": 20480,
+        "total_label": "$20k",
+        "avg_label": "$20k",
+        "top_lot": {
+          "title": "西周 青銅仲殷父簋",
+          "hammer_usd": 20480,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅仲殷父簋",
+          "ratio": 0.08
         }
       }
     },
@@ -59433,6 +59919,87 @@
       }
     },
     {
+      "norm_name": "A JADEITE 'DRAGON AND PHOENIX' VASE AND COVER, QING DYNASTY, 19TH - 20TH CENTURY",
+      "display_name": "A Jadeite 'Dragon And Phoenix' Vase And Cover, Qing Dynasty, 19Th - 20Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "清十九至二十世紀 翠玉龍鳳紋提樑蓋瓶",
+          "hammer_usd": 19200,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九至二十世紀 翠玉龍鳳紋提樑蓋瓶",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "NINE PEARL-INSET GOLD FILIGREE 'PHOENIX' HAIRPINS, QING DYNASTY, 18TH CENTURY",
+      "display_name": "Nine Pearl-Inset Gold Filigree 'Phoenix' Hairpins, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "清十八世紀 金纍絲嵌珍珠鳳鳥冠飾九件",
+          "hammer_usd": 19200,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 金纍絲嵌珍珠鳳鳥冠飾九件",
+          "ratio": 0.13
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED ARCHAIC BRONZE RITUAL STEAMER, YAN, WESTERN ZHOU DYNASTY",
+      "display_name": "An Inscribed Archaic Bronze Ritual Steamer, Yan, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 19200,
+        "avg_usd": 19200,
+        "total_label": "$19k",
+        "avg_label": "$19k",
+        "top_lot": {
+          "title": "西周 青銅獸面紋叔牢甗",
+          "hammer_usd": 19200,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅獸面紋叔牢甗",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "ENGLISH SCHOOL, 1740S",
       "display_name": "English School, 1740S",
       "dates": "",
@@ -60022,6 +60589,60 @@
         "top_ratio_lot": {
           "title": "明萬曆 青花獅戲綉球紋缸 《大明萬曆年製》款",
           "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED WHITE JADE SEAL, HAN DYNASTY",
+      "display_name": "An Inscribed White Jade Seal, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17920,
+        "avg_usd": 17920,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "漢 白玉印",
+          "hammer_usd": 17920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉印",
+          "ratio": 0.28
+        }
+      }
+    },
+    {
+      "norm_name": "A CORAL-AND-HARDSTONE-INLAID GILT-BRONZE 'MYTHICAL BEAST' WEIGHT, MING DYNASTY",
+      "display_name": "A Coral-And-Hardstone-Inlaid Gilt-Bronze 'Mythical Beast' Weight, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 17920,
+        "avg_usd": 17920,
+        "total_label": "$18k",
+        "avg_label": "$18k",
+        "top_lot": {
+          "title": "明 銅鎏金嵌百寶瑞獸鎮",
+          "hammer_usd": 17920,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "明 銅鎏金嵌百寶瑞獸鎮",
+          "ratio": 0.15
         }
       }
     },
@@ -60780,6 +61401,33 @@
         "top_ratio_lot": {
           "title": "清康熙 黃釉罐 《大清康熙年製》款",
           "ratio": 0.22
+        }
+      }
+    },
+    {
+      "norm_name": "EIGHTEEN JADEITE LUOHANS, 20TH CENTURY",
+      "display_name": "Eighteen Jadeite Luohans, 20Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 16640,
+        "avg_usd": 16640,
+        "total_label": "$17k",
+        "avg_label": "$17k",
+        "top_lot": {
+          "title": "二十世紀 翠玉十八羅漢",
+          "hammer_usd": 16640,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "二十世紀 翠玉十八羅漢",
+          "ratio": 0.11
         }
       }
     },
@@ -61784,6 +62432,114 @@
       }
     },
     {
+      "norm_name": "A WHITE 'HORSE AND MONKEY' GROUP, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A White 'Horse And Monkey' Group, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "清十八至十九世紀 白玉馬上封侯",
+          "hammer_usd": 15360,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 白玉馬上封侯",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF SMALL JADEITE VASES AND COVERS, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Pair Of Small Jadeite Vases And Covers, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "清十九世紀 翠玉龍首活環小瓶一對",
+          "hammer_usd": 15360,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 翠玉龍首活環小瓶一對",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED  YING SCHOLAR ROCK",
+      "display_name": "An Inscribed  Ying Scholar Rock",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": " 黃賓虹舊藏英石擺件 《石來齋藏》《石芝蘭室主人藏》",
+          "hammer_usd": 15360,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": " 黃賓虹舊藏英石擺件 《石來齋藏》《石芝蘭室主人藏》",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC SILVER AND GOLD INLAID BRONZE 'WARRIOR' LAMP, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "An Archaic Silver And Gold Inlaid Bronze 'Warrior' Lamp, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15360,
+        "avg_usd": 15360,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "東周戰國 錯金銀青銅銀首武士擎燈",
+          "hammer_usd": 15360,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 錯金銀青銅銀首武士擎燈",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
       "norm_name": "TAL R",
       "display_name": "Tal R",
       "dates": "",
@@ -61903,6 +62659,33 @@
         "top_ratio_lot": {
           "title": "The Blessing of Jacob",
           "ratio": 1.02
+        }
+      }
+    },
+    {
+      "norm_name": "FRANÇOIS-NICOLAS MARTINET",
+      "display_name": "François-Nicolas Martinet",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 15260,
+        "avg_usd": 15260,
+        "total_label": "$15k",
+        "avg_label": "$15k",
+        "top_lot": {
+          "title": "Planches enluminées d'histoire naturelle (16 Prints)",
+          "hammer_usd": 15260,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Planches enluminées d'histoire naturelle (16 Prints)",
+          "ratio": 3.39
         }
       }
     },
@@ -62958,6 +63741,60 @@
         "top_ratio_lot": {
           "title": "清道光 青花雲龍趕珠紋盌 《大清道光年製》款",
           "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "THREE PARCEL-GILT BRONZE VESSELS, QING DYNASTY, KANGXI - YONGZHENG PERIOD",
+      "display_name": "Three Parcel-Gilt Bronze Vessels, Qing Dynasty, Kangxi - Yongzheng Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 14080,
+        "avg_usd": 14080,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "清康熙至雍正 局部銅鎏金瓶爐三事",
+          "hammer_usd": 14080,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙至雍正 局部銅鎏金瓶爐三事",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF GILT-BRONZE 'MASK' DOOR KNOCKERS, WESTERN HAN DYNASTY",
+      "display_name": "A Pair Of Gilt-Bronze 'Mask' Door Knockers, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 14080,
+        "avg_usd": 14080,
+        "total_label": "$14k",
+        "avg_label": "$14k",
+        "top_lot": {
+          "title": "西漢 銅鎏金鋪首一對",
+          "hammer_usd": 14080,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 銅鎏金鋪首一對",
+          "ratio": 0.08
         }
       }
     },
@@ -64724,6 +65561,87 @@
       }
     },
     {
+      "norm_name": "A HUANGHUALI SEAL CHEST, GUANPIXIANG, QING DYNATSY, 18TH - 19TH CENTURY",
+      "display_name": "A Huanghuali Seal Chest, Guanpixiang, Qing Dynatsy, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清十八至十九世紀 黃花梨官皮箱",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 黃花梨官皮箱",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A HUANGHUALI HORSESHOE-BACK ARMCHAIR, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Huanghuali Horseshoe-Back Armchair, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "清十八世紀 黃花梨圈椅",
+          "hammer_usd": 12800,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 黃花梨圈椅",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE INCENSE BURNER, TANG DYNASTY",
+      "display_name": "A Gilt-Bronze Incense Burner, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 12800,
+        "avg_usd": 12800,
+        "total_label": "$13k",
+        "avg_label": "$13k",
+        "top_lot": {
+          "title": "唐 銅鎏金活環五足爐",
+          "hammer_usd": 12800,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅鎏金活環五足爐",
+          "ratio": 0.21
+        }
+      }
+    },
+    {
       "norm_name": "FRANÇOIS HENRI MORISSET",
       "display_name": "François Henri Morisset",
       "dates": "",
@@ -65490,6 +66408,33 @@
       }
     },
     {
+      "norm_name": "GENG BAOCHANG (1922-2025), CALLIGRAPHY IN RUNNING SCRIPT",
+      "display_name": "Geng Baochang (1922-2025), Calligraphy In Running Script",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 2,
+        "total_usd": 11776,
+        "avg_usd": 5888,
+        "total_label": "$12k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "耿寶昌（1922-2025年） 《寧靜致遠》 水墨紙本",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "耿寶昌（1922-2025年） 《寧靜致遠》 水墨紙本",
+          "ratio": 0.13
+        }
+      }
+    },
+    {
       "norm_name": "JOHN HEARTFIELD",
       "display_name": "John Heartfield",
       "dates": "",
@@ -65613,6 +66558,33 @@
         "top_ratio_lot": {
           "title": "新石器時代 良渚文化 玉管三件",
           "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL CELADON AND RUSSET JADE DISC, HUAN, HAN DYNASTY",
+      "display_name": "A Small Celadon And Russet Jade Disc, Huan, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 11520,
+        "avg_usd": 11520,
+        "total_label": "$12k",
+        "avg_label": "$12k",
+        "top_lot": {
+          "title": "漢 青玉穀紋環",
+          "hammer_usd": 11520,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青玉穀紋環",
+          "ratio": 0.19
         }
       }
     },
@@ -66287,6 +67259,33 @@
       }
     },
     {
+      "norm_name": "A BRONZE 'SUANNI' INCENSE BURNER, LIAO DYNASTY",
+      "display_name": "A Bronze 'Suanni' Incense Burner, Liao Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10880,
+        "avg_usd": 10880,
+        "total_label": "$11k",
+        "avg_label": "$11k",
+        "top_lot": {
+          "title": "遼 銅狻猊熏爐",
+          "hammer_usd": 10880,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "遼 銅狻猊熏爐",
+          "ratio": 0.17
+        }
+      }
+    },
+    {
       "norm_name": "ÉMILE LOUIS PICAULT",
       "display_name": "Émile Louis Picault",
       "dates": "",
@@ -66775,6 +67774,33 @@
       }
     },
     {
+      "norm_name": "JEAN PETITOT, THE ELDER",
+      "display_name": "Jean Petitot, The Elder",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10355,
+        "avg_usd": 10355,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Portrait of Louis XIV, King of France (1638-1715)",
+          "hammer_usd": 10355,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of Louis XIV, King of France (1638-1715)",
+          "ratio": 4.14
+        }
+      }
+    },
+    {
       "norm_name": "A LONGQUAN CELADON-GLAZED EWER, YUAN DYNASTY",
       "display_name": "A Longquan Celadon-Glazed Ewer, Yuan Dynasty",
       "dates": "",
@@ -66933,6 +67959,87 @@
         "top_ratio_lot": {
           "title": "清十八世紀 藍釉盤及爵盃",
           "ratio": 0.17
+        }
+      }
+    },
+    {
+      "norm_name": "A JADEITE FIGURE OF CAI WENJI, EARLY 20TH CENTURY",
+      "display_name": "A Jadeite Figure Of Cai Wenji, Early 20Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "二十世紀早期 翠玉文姬像",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "二十世紀早期 翠玉文姬像",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A CHINESE EXPORT LANDSCAPE PAINTING BY LAM QUA, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Chinese Export Landscape Painting By Lam Qua, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清十九世紀 琳呱作中國外銷風景畫",
+          "hammer_usd": 10240,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 琳呱作中國外銷風景畫",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A KNIFE WITH GILT-BRONZE HILT AND 'DRAGON' SCABBARD, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Knife With Gilt-Bronze Hilt And 'Dragon' Scabbard, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10240,
+        "avg_usd": 10240,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "清十八世紀 銅鎏金柄龍紋鞘匕首",
+          "hammer_usd": 10240,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 銅鎏金柄龍紋鞘匕首",
+          "ratio": 0.05
         }
       }
     },
@@ -67156,6 +68263,33 @@
         "top_ratio_lot": {
           "title": "The Skaters, gouache",
           "ratio": 2.79
+        }
+      }
+    },
+    {
+      "norm_name": "PENDE MATERNITY FIGURE ROOF FINIAL",
+      "display_name": "Pende Maternity Figure Roof Finial",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 10000,
+        "avg_usd": 10000,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "Attributed to the artist Kaseya Ntambwe (fl. 1940s)",
+          "hammer_usd": 10000,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Attributed to the artist Kaseya Ntambwe (fl. 1940s)",
+          "ratio": 0.4
         }
       }
     },
@@ -67564,6 +68698,60 @@
       }
     },
     {
+      "norm_name": "A GOLD 'LOTUS' HAIR ORNAMENT AND PIN, SOUTHERN SONG DYNASTY",
+      "display_name": "A Gold 'Lotus' Hair Ornament And Pin, Southern Song Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9600,
+        "avg_usd": 9600,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "南宋 金蓮紋五梁束發冠及簪",
+          "hammer_usd": 9600,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "南宋 金蓮紋五梁束發冠及簪",
+          "ratio": 0.11
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER-AND-GOLD-INLAID BRONZE ‘MYTHICAL BIRD’ FINIAL, WESTERN HAN DYNASTY",
+      "display_name": "A Silver-And-Gold-Inlaid Bronze ‘Mythical Bird’ Finial, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9600,
+        "avg_usd": 9600,
+        "total_label": "$10k",
+        "avg_label": "$10k",
+        "top_lot": {
+          "title": "西漢 青銅錯金銀朱雀鈕",
+          "hammer_usd": 9600,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 青銅錯金銀朱雀鈕",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
       "norm_name": "PAUL AÏZPIRI",
       "display_name": "Paul Aïzpiri",
       "dates": "",
@@ -67799,6 +68987,33 @@
       }
     },
     {
+      "norm_name": "MAISON BAGUÈS",
+      "display_name": "Maison Baguès",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 9265,
+        "avg_usd": 9265,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "Pair of side tables",
+          "hammer_usd": 9265,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Pair of side tables",
+          "ratio": 3.71
+        }
+      }
+    },
+    {
       "norm_name": "A SMALL DINGYAO WHITE-GLAZED 'MELON' EWER, SONG DYNASTY",
       "display_name": "A Small Dingyao White-Glazed 'Melon' Ewer, Song Dynasty",
       "dates": "",
@@ -67902,6 +69117,33 @@
         },
         "top_ratio_lot": {
           "title": "清道光 闘彩靈芝紋小盃一對 《大清道光年製》款",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC GOLD-AND-SILVER-INLAID BRONZE 'KUILONG' HORSE FRONTLET, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD - WESTERN HAN DYNASTY",
+      "display_name": "An Archaic Gold-And-Silver-Inlaid Bronze 'Kuilong' Horse Frontlet, Eastern Zhou Dynasty, Warring States Period - Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8960,
+        "avg_usd": 8960,
+        "total_label": "$9k",
+        "avg_label": "$9k",
+        "top_lot": {
+          "title": "東周戰國至西漢 銅錯金銀夔龍紋當盧",
+          "hammer_usd": 8960,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國至西漢 銅錯金銀夔龍紋當盧",
           "ratio": 0.1
         }
       }
@@ -68815,6 +70057,60 @@
         "top_ratio_lot": {
           "title": "商 青玉鴞",
           "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE ARCHAISTIC 'LION' VASE, GONG, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A White Jade Archaistic 'Lion' Vase, Gong, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清十八至十九世紀 白玉仿古觥形獅尊",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 白玉仿古觥形獅尊",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A HUANGHUALI TABLE, QING DYNASTY",
+      "display_name": "A Huanghuali Table, Qing Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 8320,
+        "avg_usd": 8320,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "清 黃花梨方桌",
+          "hammer_usd": 8320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清 黃花梨方桌",
+          "ratio": 0.03
         }
       }
     },
@@ -69865,6 +71161,141 @@
       }
     },
     {
+      "norm_name": "A CARVED CINNABAR LACQUER 'CRANE' BOX AND COVER, SOUTHERN SONG DYNASTY",
+      "display_name": "A Carved Cinnabar Lacquer 'Crane' Box And Cover, Southern Song Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "南宋 剔紅雲鶴紋蓋盒",
+          "hammer_usd": 7680,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "南宋 剔紅雲鶴紋蓋盒",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE BRONZE 'TURTLE AND CRANE' INCENSE BURNER, BOSHAN LU, HAN DYNASTY",
+      "display_name": "A Large Bronze 'Turtle And Crane' Incense Burner, Boshan Lu, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "漢 青銅朱雀玄武博山爐",
+          "hammer_usd": 7680,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅朱雀玄武博山爐",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SILVER-INLAID BRONZE CHARIOT CANOPY SHAFT FITTINGS, WESTERN HAN DYNASTY",
+      "display_name": "Two Silver-Inlaid Bronze Chariot Canopy Shaft Fittings, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "西漢 青銅錯銀傘鋌 一組兩件",
+          "hammer_usd": 7680,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 青銅錯銀傘鋌 一組兩件",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE BRONZE 'BEAST' SEALS, MING DYNASTY",
+      "display_name": "Five Bronze 'Beast' Seals, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "明 銅獸鈕印五件",
+          "hammer_usd": 7680,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "明 銅獸鈕印五件",
+          "ratio": 0.12
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE ARROW VASE, TOUHU, SOUTHERN AND NORTHERN DYNASTIES",
+      "display_name": "A Bronze Arrow Vase, Touhu, Southern And Northern Dynasties",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7680,
+        "avg_usd": 7680,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "南北朝 響銅貫耳投壺",
+          "hammer_usd": 7680,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "南北朝 響銅貫耳投壺",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
       "norm_name": "TOSA MITSUOKI",
       "display_name": "Tosa Mitsuoki",
       "dates": "",
@@ -70092,6 +71523,33 @@
         "top_ratio_lot": {
           "title": "清十九世紀 粉彩孔雀擺件一對",
           "ratio": 0.75
+        }
+      }
+    },
+    {
+      "norm_name": "JALISCO FIGURE, CHAPALA STYLE",
+      "display_name": "Jalisco Figure, Chapala Style",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7500,
+        "avg_usd": 7500,
+        "total_label": "$8k",
+        "avg_label": "$8k",
+        "top_lot": {
+          "title": "Late Preclassic, circa 300-100 BC",
+          "hammer_usd": 7500,
+          "sale_name": "Africa | Oceania | Americas"
+        },
+        "top_ratio_lot": {
+          "title": "Late Preclassic, circa 300-100 BC",
+          "ratio": 3.75
         }
       }
     },
@@ -70465,6 +71923,60 @@
         "top_ratio_lot": {
           "title": "西周 青玉龍紋管形墜",
           "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE RABBIT, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A White Jade Rabbit, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7040,
+        "avg_usd": 7040,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "清十九世紀 白玉兔",
+          "hammer_usd": 7040,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 白玉兔",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "TWO GILT-BRONZE BUDDHIST FIGURES, NORTHERN ZHOU TO TANG DYNASTY",
+      "display_name": "Two Gilt-Bronze Buddhist Figures, Northern Zhou To Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 7040,
+        "avg_usd": 7040,
+        "total_label": "$7k",
+        "avg_label": "$7k",
+        "top_lot": {
+          "title": "北周至唐 銅鎏金佛教造像兩件",
+          "hammer_usd": 7040,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "北周至唐 銅鎏金佛教造像兩件",
+          "ratio": 0.08
         }
       }
     },
@@ -71612,6 +73124,249 @@
       }
     },
     {
+      "norm_name": "A PALE CELADON JADE DISC, HUAN, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "A Pale Celadon Jade Disc, Huan, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "東周戰國 青白玉穀紋環",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青白玉穀紋環",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE CICADA, HAN DYNASTY",
+      "display_name": "A White Jade Cicada, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "漢 白玉蟬",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉蟬",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON AND RUSSET JADE MYTHICAL BEAST, SIX DYNASTIES",
+      "display_name": "A Celadon And Russet Jade Mythical Beast, Six Dynasties",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "六朝 青玉瑞獸",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "六朝 青玉瑞獸",
+          "ratio": 0.07
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE POLYCHROME WOOD FIGURE OF CHITIPATI, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Rare Polychrome Wood Figure Of Chitipati, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清十八世紀 木雕彩繪屍陀林像",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 木雕彩繪屍陀林像",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A HARDWOOD PAINTING TABLE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Hardwood Painting Table, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "清十八世紀 硬木畫桌",
+          "hammer_usd": 6400,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 硬木畫桌",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE RITUAL FOOD VESSEL, DING, LATE SHANG DYNASTY",
+      "display_name": "An Archaic Bronze Ritual Food Vessel, Ding, Late Shang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "商晚期 青銅獸面紋鼎",
+          "hammer_usd": 6400,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "商晚期 青銅獸面紋鼎",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE SWORD, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "An Archaic Bronze Sword, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "東周春秋 青銅劍",
+          "hammer_usd": 6400,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅劍",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A LARGE ARCHAIC BRONZE 'CHILONG' RITUAL FOOD VESSEL AND COVER, DING, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "A Large Archaic Bronze 'Chilong' Ritual Food Vessel And Cover, Ding, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "東周春秋 青銅蟠螭紋蓋鼎",
+          "hammer_usd": 6400,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅蟠螭紋蓋鼎",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL SILVER-AND-GOLD-INLAID BRONZE TRIPOD VESSEL, ZUN, HAN DYNASTY",
+      "display_name": "A Small Silver-And-Gold-Inlaid Bronze Tripod Vessel, Zun, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6400,
+        "avg_usd": 6400,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "漢 青銅錯金銀樽",
+          "hammer_usd": 6400,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅錯金銀樽",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
       "norm_name": "ROMAN SCHOOL, CIRCA 1590",
       "display_name": "Roman School, Circa 1590",
       "dates": "",
@@ -71731,6 +73486,33 @@
           "title": "SIGNED TOU",
           "hammer_usd": 6350,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "GIUSEPPE BOTTANI",
+      "display_name": "Giuseppe Bottani",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 4,
+        "total_usd": 6322,
+        "avg_usd": 1580,
+        "total_label": "$6k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Study of a half-length male figure and a separate study of a",
+          "hammer_usd": 2834,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Study of a half-length male figure and a separate study of a",
+          "ratio": 1.62
         }
       }
     },
@@ -71888,6 +73670,114 @@
         },
         "top_ratio_lot": {
           "title": "清道光 礬紅綠彩團龍鳳紋渣斗一對 《大清道光年製》款",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "SIX GOLD HAIRPINS, MING DYNASTY",
+      "display_name": "Six Gold Hairpins, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "明 金髮簪六件",
+          "hammer_usd": 6144,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 金髮簪六件",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "TWO SILVER-AND-GILT BRONZE EAR CUPS, HAN DYNASTY",
+      "display_name": "Two Silver-And-Gilt Bronze Ear Cups, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "漢 鎏金及鎏銀耳盃 一組兩件",
+          "hammer_usd": 6144,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 鎏金及鎏銀耳盃 一組兩件",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF FOUR BRONZE 'TIGER' MAT WEIGHTS, HAN DYNASTY",
+      "display_name": "A Set Of Four Bronze 'Tiger' Mat Weights, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "漢 青銅虎形席鎮一套四件",
+          "hammer_usd": 6144,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅虎形席鎮一套四件",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "TWO BRONZE ANIMALS, SONG / JIN DYNASTY",
+      "display_name": "Two Bronze Animals, Song / Jin Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 6144,
+        "avg_usd": 6144,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "宋 銅鹿 及 金 銅獬豸",
+          "hammer_usd": 6144,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "宋 銅鹿 及 金 銅獬豸",
           "ratio": 0.08
         }
       }
@@ -72204,6 +74094,33 @@
         "top_ratio_lot": {
           "title": "The Tribe of Zebulon, from Twelve Maquettes of Stained Glass",
           "ratio": 0.12
+        }
+      }
+    },
+    {
+      "norm_name": "FOUR GOLD REPOUSSÉ 'LION' PLAQUES, LATE TANG DYNASTY",
+      "display_name": "Four Gold Repoussé 'Lion' Plaques, Late Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5760,
+        "avg_usd": 5760,
+        "total_label": "$6k",
+        "avg_label": "$6k",
+        "top_lot": {
+          "title": "晚唐 金捶揲獅紋飾片四件",
+          "hammer_usd": 5760,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "晚唐 金捶揲獅紋飾片四件",
+          "ratio": 0.09
         }
       }
     },
@@ -72531,6 +74448,33 @@
       }
     },
     {
+      "norm_name": "JEAN-BAPTISTE MONNOYER",
+      "display_name": "Jean-Baptiste Monnoyer",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5450,
+        "avg_usd": 5450,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Le Livre de toutes sortes de fleurs d'après nature (Three Pr",
+          "hammer_usd": 5450,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Le Livre de toutes sortes de fleurs d'après nature (Three Pr",
+          "ratio": 13.62
+        }
+      }
+    },
+    {
       "norm_name": "A BLUE AND WHITE 'DEER' VASE, QING DYNASTY, 18TH CENTURY",
       "display_name": "A Blue And White 'Deer' Vase, Qing Dynasty, 18Th Century",
       "dates": "",
@@ -72608,6 +74552,195 @@
         "top_ratio_lot": {
           "title": "東周戰國 玉龍紋珮一對",
           "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "TWO CELADON JADE PIGS, HAN DYNASTY",
+      "display_name": "Two Celadon Jade Pigs, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "漢 青玉豬兩件",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青玉豬兩件",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "TWO CELADON JADE SWORD ORNAMENTS, HAN DYNASTY",
+      "display_name": "Two Celadon Jade Sword Ornaments, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "漢 青玉劍璏及劍珌",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青玉劍璏及劍珌",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CELADON JADE 'CHILONG AND VASE' GROUP, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A Pale Celadon Jade 'Chilong And Vase' Group, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八至十九世紀 青白玉仿古螭龍花觚形擺件",
+          "hammer_usd": 5376,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 青白玉仿古螭龍花觚形擺件",
+          "ratio": 0.09
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL INSCRIBED ARCHAIC BRONZE BELL, DUO, EASTERN ZHOU DYNASTY, WARRING SATES PERIOD",
+      "display_name": "A Small Inscribed Archaic Bronze Bell, Duo, Eastern Zhou Dynasty, Warring Sates Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "東周戰國 青銅季氏鐸",
+          "hammer_usd": 5376,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅季氏鐸",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE 'BEAR' FINIAL AND A PAIR OF GILT-BRONZE 'MYTHICAL BEAST' PLAQUES, HAN DYNASTY",
+      "display_name": "A Gilt-Bronze 'Bear' Finial And A Pair Of Gilt-Bronze 'Mythical Beast' Plaques, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "漢 銅鎏金熊紋端飾一件 及 銅鎏金異獸紋牌兩件",
+          "hammer_usd": 5376,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 銅鎏金熊紋端飾一件 及 銅鎏金異獸紋牌兩件",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE SHORT SWORD, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "An Archaic Bronze Short Sword, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "東周戰國 青銅短劍",
+          "hammer_usd": 5376,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅短劍",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED GILT-SILVER-WRAPPED BRONZE 'PHOENIX' MIRROR, JIN DYNASTY",
+      "display_name": "An Inscribed Gilt-Silver-Wrapped Bronze 'Phoenix' Mirror, Jin Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5376,
+        "avg_usd": 5376,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "金 銀鎏金鸞鳳紋包鑲銅鏡 《易司官匠》款",
+          "hammer_usd": 5376,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "金 銀鎏金鸞鳳紋包鑲銅鏡 《易司官匠》款",
+          "ratio": 0.04
         }
       }
     },
@@ -72978,6 +75111,33 @@
         "top_ratio_lot": {
           "title": "Portrait d'homme barbu",
           "ratio": 0.75
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH SCHOOL, 18TH CENTURY",
+      "display_name": "French School, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5232,
+        "avg_usd": 5232,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Head of a man, in profile, after Raphael's The Expulsion of ",
+          "hammer_usd": 5232,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Head of a man, in profile, after Raphael's The Expulsion of ",
+          "ratio": 2.09
         }
       }
     },
@@ -73428,6 +75588,141 @@
         "top_ratio_lot": {
           "title": "新石器時代良渚文化 琮形玉勒",
           "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW JADE 'DEER AND LINGZHI' GROUP, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A Yellow Jade 'Deer And Lingzhi' Group, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八至十九世紀 黃玉鹿銜靈芝",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 黃玉鹿銜靈芝",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE 'BOYS' GROUP, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A Celadon Jade 'Boys' Group, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "清十八世紀 青玉童子擺件",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青玉童子擺件",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A GOLD OPENWORK 'FLORAL' PURSE, LIAO DYNASTY",
+      "display_name": "A Gold Openwork 'Floral' Purse, Liao Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "遼 金鏤雕花草紋荷包",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "遼 金鏤雕花草紋荷包",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE GOLD FILIGREE ELEPHANTS, MING DYNASTY",
+      "display_name": "Five Gold Filigree Elephants, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "明 金纍絲象五件",
+          "hammer_usd": 5120,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 金纍絲象五件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "THREE BRONZE WEAPONS, SHANG DYNASTY - EASTERN ZHOU DYNASTY",
+      "display_name": "Three Bronze Weapons, Shang Dynasty - Eastern Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 5120,
+        "avg_usd": 5120,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "商至東周 青銅兵器 一組三件",
+          "hammer_usd": 5120,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "商至東周 青銅兵器 一組三件",
+          "ratio": 0.02
         }
       }
     },
@@ -74009,6 +76304,141 @@
       }
     },
     {
+      "norm_name": "A CARVED BLACK AND RED LACQUER 'CLOUD' RECTANGULAR TRAY, YUAN - MING DYNASTY",
+      "display_name": "A Carved Black And Red Lacquer 'Cloud' Rectangular Tray, Yuan - Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "元至明 黑髹剔犀如意雲紋長方盤",
+          "hammer_usd": 4864,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元至明 黑髹剔犀如意雲紋長方盤",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "AN INCISED PARCEL-GILT AND SILVERED BRONZE BASIN, WESTERN HAN DYNASTY",
+      "display_name": "An Incised Parcel-Gilt And Silvered Bronze Basin, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "西漢 銅鎏金塗銀洗",
+          "hammer_usd": 4864,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 銅鎏金塗銀洗",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE INCENSE BURNER AND COVER, SOUTHERN AND NORTHERN DYNASTIES",
+      "display_name": "A Bronze Incense Burner And Cover, Southern And Northern Dynasties",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "南北朝 響銅弦紋香爐",
+          "hammer_usd": 4864,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "南北朝 響銅弦紋香爐",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE WEIGHT, A GILT BRONZE BELT HOOK, AND A BRONZE VESSEL AND COVER, EASTERN ZHOU - TANG DYNASTY",
+      "display_name": "A Bronze Weight, A Gilt Bronze Belt Hook, And A Bronze Vessel And Cover, Eastern Zhou - Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "東周至唐 青銅蓋罐、夔龍紋鎮及銅鎏金八卦紋龜形帶釦",
+          "hammer_usd": 4864,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周至唐 青銅蓋罐、夔龍紋鎮及銅鎏金八卦紋龜形帶釦",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE 'BIRD AND FLOWER' RULER, TANG DYNASTY",
+      "display_name": "A Gilt-Bronze 'Bird And Flower' Ruler, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4864,
+        "avg_usd": 4864,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "唐 銅鎏金鏨花鳥紋尺",
+          "hammer_usd": 4864,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅鎏金鏨花鳥紋尺",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
       "norm_name": "HENDRIK GOUDT (1585-1630) AFTER ADAM ELSHEIMER",
       "display_name": "Hendrik Goudt (1585-1630) After Adam Elsheimer",
       "dates": "",
@@ -74482,6 +76912,33 @@
       }
     },
     {
+      "norm_name": "SOUTHERN ITALIAN, MID-19TH CENTURY",
+      "display_name": "Southern Italian, Mid-19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4578,
+        "avg_usd": 4578,
+        "total_label": "$5k",
+        "avg_label": "$5k",
+        "top_lot": {
+          "title": "Set of three circular inkwells",
+          "hammer_usd": 4578,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Set of three circular inkwells",
+          "ratio": 1.02
+        }
+      }
+    },
+    {
       "norm_name": "THREE HUANGHUALI AND HONGMU SCHOLAR'S OBJECTS",
       "display_name": "Three Huanghuali And Hongmu Scholar'S Objects",
       "dates": "",
@@ -74778,6 +77235,33 @@
         "top_ratio_lot": {
           "title": "新石器時代 青玉鉞",
           "ratio": 0.08
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED ARCHAIC BRONZE 'PHOENIX' RITUAL FOOD VESSEL AND COVER, DING, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "An Inscribed Archaic Bronze 'Phoenix' Ritual Food Vessel And Cover, Ding, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4480,
+        "avg_usd": 4480,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周春秋 青銅鳳鳥紋良氏蓋鼎",
+          "hammer_usd": 4480,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅鳳鳥紋良氏蓋鼎",
+          "ratio": 0.07
         }
       }
     },
@@ -75213,6 +77697,33 @@
       }
     },
     {
+      "norm_name": "JEAN DE LA FONTAINE",
+      "display_name": "Jean De La Fontaine",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4142,
+        "avg_usd": 4142,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Les Amours de Psyché et de Cupidon...Paris, Didot le Jeune, ",
+          "hammer_usd": 4142,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Les Amours de Psyché et de Cupidon...Paris, Didot le Jeune, ",
+          "ratio": 0.69
+        }
+      }
+    },
+    {
       "norm_name": "DENISE GATARD",
       "display_name": "Denise Gatard",
       "dates": "",
@@ -75344,6 +77855,141 @@
         "top_ratio_lot": {
           "title": "清十九世紀 礬紅地描金山水圖詩文插屏 《乾》、《隆》、《大清乾隆年製》仿款",
           "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "FOUR WHITE JADE PENDANTS, HAN DYNASTY",
+      "display_name": "Four White Jade Pendants, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "漢 白玉珮四件",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉珮四件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE GOLD 'MASK' ORNAMENTS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Five Gold 'Mask' Ornaments, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周戰國 金獸面飾五件",
+          "hammer_usd": 4096,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 金獸面飾五件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE RITUAL FOOD VESSEL, GUI, LATE SHANG - EARLY WESTERN ZHOU DYNASTY",
+      "display_name": "An Archaic Bronze Ritual Food Vessel, Gui, Late Shang - Early Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "商晚期至西周早期 青銅簋",
+          "hammer_usd": 4096,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "商晚期至西周早期 青銅簋",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "TWO ARCHAIC BRONZE 'PANHUI' DAGGERS, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "Two Archaic Bronze 'Panhui' Daggers, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周春秋 青銅鏤空蟠虺紋柄短劍 一組兩件",
+          "hammer_usd": 4096,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅鏤空蟠虺紋柄短劍 一組兩件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE CROSSBOW FITTING, WESTERN HAN DYNASTY",
+      "display_name": "An Archaic Bronze Crossbow Fitting, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 4096,
+        "avg_usd": 4096,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "西漢 銅承弓器",
+          "hammer_usd": 4096,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 銅承弓器",
+          "ratio": 0.07
         }
       }
     },
@@ -75968,6 +78614,276 @@
         "top_ratio_lot": {
           "title": "東周春秋 青白玉龍紋珠五件",
           "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE 'DRAGON' DISC, BI, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "A White Jade 'Dragon' Disc, Bi, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周戰國 白玉雙龍穀紋璧",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 白玉雙龍穀紋璧",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "TWO JADE DISCS, HAN DYNASTY",
+      "display_name": "Two Jade Discs, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "漢 榖紋玉環及玉瑗 一組兩件",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 榖紋玉環及玉瑗 一組兩件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE AND GREY JADE RETICULATED 'MAKARA' BELT PLAQUE, JIN - YUAN DYNASTY",
+      "display_name": "A White And Grey Jade Reticulated 'Makara' Belt Plaque, Jin - Yuan Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "金至元 灰白玉鏤雕龍魚紋帶板",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "金至元 灰白玉鏤雕龍魚紋帶板",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A SCYTHIAN GOLD 'GRIFFIN AND IBEX' PLAQUE",
+      "display_name": "A Scythian Gold 'Griffin And Ibex' Plaque",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "斯基泰動物風格金獅鷲捕羊紋牌飾",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "斯基泰動物風格金獅鷲捕羊紋牌飾",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE LUOHAN‘S HEAD",
+      "display_name": "A Bronze Luohan‘S Head",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "青銅羅漢首",
+          "hammer_usd": 3840,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "青銅羅漢首",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC GOLD-INLAID BRONZE TIGER, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "An Archaic Gold-Inlaid Bronze Tiger, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "東周戰國 銅錯金虎",
+          "hammer_usd": 3840,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 銅錯金虎",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A GOLD SHEET-EMBELLISHED AND GOLD-INLAID IRON BELT HOOK, WESTERN HAN DYNASTY",
+      "display_name": "A Gold Sheet-Embellished And Gold-Inlaid Iron Belt Hook, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "西漢 鐵包金錯金琵琶形帶鉤",
+          "hammer_usd": 3840,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 鐵包金錯金琵琶形帶鉤",
+          "ratio": 0.06
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF BRONZE WEAPON FITTINGS, HAN DYNASTY",
+      "display_name": "A Group Of Bronze Weapon Fittings, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3840,
+        "avg_usd": 3840,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "漢 青銅兵器構件 一組七件",
+          "hammer_usd": 3840,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅兵器構件 一組七件",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH, LIMOGES, MID-17TH CENTURY, CIRCLE OF JACQUES LAUDIN",
+      "display_name": "French, Limoges, Mid-17Th Century, Circle Of Jacques Laudin",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3815,
+        "avg_usd": 3815,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "The Twelve Caesars",
+          "hammer_usd": 3815,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "The Twelve Caesars",
+          "ratio": 0.76
+        }
+      }
+    },
+    {
+      "norm_name": "20TH CENTURY WORK",
+      "display_name": "20Th Century Work",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3815,
+        "avg_usd": 3815,
+        "total_label": "$4k",
+        "avg_label": "$4k",
+        "top_lot": {
+          "title": "Pair of sconces",
+          "hammer_usd": 3815,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Pair of sconces",
+          "ratio": 1.53
         }
       }
     },
@@ -76742,6 +79658,33 @@
       }
     },
     {
+      "norm_name": "JEAN PERZEL",
+      "display_name": "Jean Perzel",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3488,
+        "avg_usd": 3488,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Pair of sconces, model n° 314",
+          "hammer_usd": 3488,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Pair of sconces, model n° 314",
+          "ratio": 0.87
+        }
+      }
+    },
+    {
       "norm_name": "AARON JOHNSON",
       "display_name": "Aaron Johnson",
       "dates": "",
@@ -76931,6 +79874,141 @@
       }
     },
     {
+      "norm_name": "A WHITE JADE 'LINGZHI' SEAL, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A White Jade 'Lingzhi' Seal, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十八世紀 白玉靈芝鈕「讀書晰理」印",
+          "hammer_usd": 3328,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 白玉靈芝鈕「讀書晰理」印",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE 'MASK' RITUAL BLADE, GE, SHANG DYNASTY",
+      "display_name": "An Archaic Bronze 'Mask' Ritual Blade, Ge, Shang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "商 青銅獸面紋三角援戈",
+          "hammer_usd": 3328,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "商 青銅獸面紋三角援戈",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED ARCHAIC BRONZE DAGGER, GE, EASTERN ZHOU DYNASTY",
+      "display_name": "An Inscribed Archaic Bronze Dagger, Ge, Eastern Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "東周 青銅有銘戈",
+          "hammer_usd": 3328,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周 青銅有銘戈",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT BRONZE BUDDHIST LION, TANG DYNASTY",
+      "display_name": "A Gilt Bronze Buddhist Lion, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 銅鎏金獅",
+          "hammer_usd": 3328,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅鎏金獅",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF INSCRIBED SILVER 'DRAGON' DOOR KNOCKERS, QING DYNASTY, KANGXI PERIOD",
+      "display_name": "A Pair Of Inscribed Silver 'Dragon' Door Knockers, Qing Dynasty, Kangxi Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3328,
+        "avg_usd": 3328,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清康熙 銀鏤空龍首鋪首一對",
+          "hammer_usd": 3328,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "清康熙 銀鏤空龍首鋪首一對",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
       "norm_name": "UTAGAWA YOSHIFUSA (ACT. 1837-1860)",
       "display_name": "Utagawa Yoshifusa (Act. 1837-1860)",
       "dates": "",
@@ -77027,6 +80105,33 @@
         "top_ratio_lot": {
           "title": "Landscapes",
           "ratio": 0.44
+        }
+      }
+    },
+    {
+      "norm_name": "GERMAN OR NORTHERN ITALIAN, 19TH CENTURY",
+      "display_name": "German Or Northern Italian, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3270,
+        "avg_usd": 3270,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Seven Military musicians",
+          "hammer_usd": 3270,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Seven Military musicians",
+          "ratio": 0.82
         }
       }
     },
@@ -77504,6 +80609,141 @@
       }
     },
     {
+      "norm_name": "A PALE CELADON JADE BIXIE, HAN DYNASTY OR LATER",
+      "display_name": "A Pale Celadon Jade Bixie, Han Dynasty Or Later",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢或更晚 青白玉辟邪",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢或更晚 青白玉辟邪",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "AN INSCRIBED WHITE JADE PLATE, QING DYNASTY, 19TH CENTURY",
+      "display_name": "An Inscribed White Jade Plate, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 白玉「長命富貴」牌",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 白玉「長命富貴」牌",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF ZITAN STATIONARIES, QING DYNASTY, 18TH - 19TH CENTURY",
+      "display_name": "A Group Of Zitan Stationaries, Qing Dynasty, 18Th - 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十八至十九世紀 紫檀文房器一組",
+          "hammer_usd": 3072,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八至十九世紀 紫檀文房器一組",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF SEVEN BRONZE 'DRAGON AND PHOENIX' FRAGMENTS OF MONEY TREE, HAN DYNASTY",
+      "display_name": "A Group Of Seven Bronze 'Dragon And Phoenix' Fragments Of Money Tree, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 青銅龍鳳紋搖錢樹枝 一組七件",
+          "hammer_usd": 3072,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅龍鳳紋搖錢樹枝 一組七件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE 'DRAGON' STAND, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Gilt-Bronze 'Dragon' Stand, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3072,
+        "avg_usd": 3072,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 銅鎏金應龍座",
+          "hammer_usd": 3072,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 銅鎏金應龍座",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
       "norm_name": "WILLIAM FAITHORNE (CIRCA 1616-1691)",
       "display_name": "William Faithorne (Circa 1616-1691)",
       "dates": "",
@@ -77523,6 +80763,33 @@
           "title": "The Art of Graveing and Etching",
           "hammer_usd": 3065,
           "sale_name": "Old Master Prints"
+        }
+      }
+    },
+    {
+      "norm_name": "[MISCELLANEOUS BOOKS]",
+      "display_name": "[Miscellaneous Books]",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 3052,
+        "avg_usd": 3052,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "Il Pastor fido. London, 1718. 4to. Contemporary binding. Tog",
+          "hammer_usd": 3052,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Il Pastor fido. London, 1718. 4to. Contemporary binding. Tog",
+          "ratio": 1.22
         }
       }
     },
@@ -77900,6 +81167,33 @@
       }
     },
     {
+      "norm_name": "GAETANO PIATTOLI",
+      "display_name": "Gaetano Piattoli",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2834,
+        "avg_usd": 2834,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "The Furies threatening Cadmus and Hermione",
+          "hammer_usd": 2834,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "The Furies threatening Cadmus and Hermione",
+          "ratio": 1.13
+        }
+      }
+    },
+    {
       "norm_name": "A QINGBAI-GLAZED 'PHOENIX' WATER DROPPER, YUAN DYNASTY",
       "display_name": "A Qingbai-Glazed 'Phoenix' Water Dropper, Yuan Dynasty",
       "dates": "",
@@ -78085,6 +81379,222 @@
         "top_ratio_lot": {
           "title": "東周戰國 白玉瑗兩件",
           "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE FIGURE OF NVWA, HAN DYNASTY",
+      "display_name": "A White Jade Figure Of Nvwa, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 白玉女媧",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉女媧",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A CELADON JADE PIG, HAN DYNASTY",
+      "display_name": "A Celadon Jade Pig, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 青玉豬握",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青玉豬握",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A BLACK AND WHITE JADE SEATED CAT, SONG DYNASTY OR EARLIER",
+      "display_name": "A Black And White Jade Seated Cat, Song Dynasty Or Earlier",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "宋或更早 黑白玉坐貓",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "宋或更早 黑白玉坐貓",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "A SMALL INSCRIBED WHITE JADE CIRCULAR DISC, BI, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Small Inscribed White Jade Circular Disc, Bi, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 白玉乾隆詩文璧",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 白玉乾隆詩文璧",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A PARCEL-GILT AND SILVERED BRONZE 'LION' INCENSE BURNER AND COVER, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Parcel-Gilt And Silvered Bronze 'Lion' Incense Burner And Cover, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十九世紀 銅鎏銀局部鎏金獅耳龍鳳紋蓋爐 《乾隆年製》仿款",
+          "hammer_usd": 2816,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 銅鎏銀局部鎏金獅耳龍鳳紋蓋爐 《乾隆年製》仿款",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE 'TIGER' FINIAL, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "An Archaic Bronze 'Tiger' Finial, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "東周戰國 青銅虎鈕",
+          "hammer_usd": 2816,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅虎鈕",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "TWO ARCHAIC BRONZE HINGES AND TWO ARCHAIC GILT-BRONZE 'BEAST' ORNAMENTS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Two Archaic Bronze Hinges And Two Archaic Gilt-Bronze 'Beast' Ornaments, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "東周戰國 銅合葉兩件及銅鎏金獸紋飾兩件",
+          "hammer_usd": 2816,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 銅合葉兩件及銅鎏金獸紋飾兩件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "THREE BRONZE 'BEAST AND GRAPE' MIRRORS, TANG DYNASTY",
+      "display_name": "Three Bronze 'Beast And Grape' Mirrors, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2816,
+        "avg_usd": 2816,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 銅海獸葡萄紋鏡三件",
+          "hammer_usd": 2816,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅海獸葡萄紋鏡三件",
+          "ratio": 0.02
         }
       }
     },
@@ -78385,6 +81895,33 @@
           "title": "A rocky river landscape with a distant town",
           "hammer_usd": 2720,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "NORTHERN ITALIAN, 19TH CENTURY",
+      "display_name": "Northern Italian, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2616,
+        "avg_usd": 2616,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "A set of twenty profile relief medallions of early medieval ",
+          "hammer_usd": 2616,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "A set of twenty profile relief medallions of early medieval ",
+          "ratio": 0.37
         }
       }
     },
@@ -78801,6 +82338,303 @@
       }
     },
     {
+      "norm_name": "A WHITE JADE 'DRAGON' BELT HOOK, HAN DYNASTY",
+      "display_name": "A White Jade 'Dragon' Belt Hook, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 白玉龍首帶鉤",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉龍首帶鉤",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE RETICULATED 'CHILONG' BELT PLAQUE, LATE YUAN - EARLY MING DYNASTY",
+      "display_name": "A White Jade Reticulated 'Chilong' Belt Plaque, Late Yuan - Early Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "元末明初 白玉鏤雕螭龍紋帶板",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "元末明初 白玉鏤雕螭龍紋帶板",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A  CELADON JADE BELT BUCKLE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A  Celadon Jade Belt Buckle, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "清十八世紀 青玉帶扣",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 青玉帶扣",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "A PARCEL-GILT BRONZE 'BIRD AND FLOWER' BOX AND COVER, TANG DYNASTY",
+      "display_name": "A Parcel-Gilt Bronze 'Bird And Flower' Box And Cover, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 響銅局部鎏金鏨花鳥紋蓋盒",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "唐 響銅局部鎏金鏨花鳥紋蓋盒",
+          "ratio": 0.1
+        }
+      }
+    },
+    {
+      "norm_name": "STAUNTON, SIR GEORGE, AN AUTHENTIC ACCOUNT OF AN EMBASSY FROM THE KING OF GREAT BRITAIN TO THE EMPEROR OF CHINA, 3 VOLS, LONDON, 1797",
+      "display_name": "Staunton, Sir George, An Authentic Account Of An Embassy From The King Of Great Britain To The Emperor Of China, 3 Vols, London, 1797",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "佐治·士丹頓，《英使谒见乾隆纪实》，三冊，倫敦，1797年",
+          "hammer_usd": 2560,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "佐治·士丹頓，《英使谒见乾隆纪实》，三冊，倫敦，1797年",
+          "ratio": 0.04
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE 'DRAGON' CHARIOT FITTING, WESTERN ZHOU DYNASTY",
+      "display_name": "An Archaic Bronze 'Dragon' Chariot Fitting, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "西周 青銅龍紋輈頭飾",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅龍紋輈頭飾",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVER-GILT BRONZE 'DRAGON' FITTING AND A SILVER-INLAID BELT HOOK, HAN DYNASTY",
+      "display_name": "A Silver-Gilt Bronze 'Dragon' Fitting And A Silver-Inlaid Belt Hook, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 銅鎏銀龍形飾件及銅錯銀龍形帶鉤",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 銅鎏銀龍形飾件及銅錯銀龍形帶鉤",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF ARCHAIC BRONZE CHARIOT FITTINGS, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "A Pair Of Archaic Bronze Chariot Fittings, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "東周春秋 青銅蟠虺紋轄軎一對",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅蟠虺紋轄軎一對",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "FOU INSCRIBED BRONZE MIRRORS, HAN DYNASTY",
+      "display_name": "Fou Inscribed Bronze Mirrors, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "漢 銅有銘鏡四件",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 銅有銘鏡四件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "TWO BRONZE MINORS, TANG DYNASTY",
+      "display_name": "Two Bronze Minors, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "唐 銅海獸葡萄紋鏡及禽鳥紋方鏡",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅海獸葡萄紋鏡及禽鳥紋方鏡",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A RARE SILVER REPOUSSÉ FIGURE OF A BUDDHIST GUARD, LATE TANG DYNASTY - NORTHERN SONG DYNASTY",
+      "display_name": "A Rare Silver Repoussé Figure Of A Buddhist Guard, Late Tang Dynasty - Northern Song Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2560,
+        "avg_usd": 2560,
+        "total_label": "$3k",
+        "avg_label": "$3k",
+        "top_lot": {
+          "title": "晚唐至北宋 銀錘揲天王像",
+          "hammer_usd": 2560,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "晚唐至北宋 銀錘揲天王像",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "FELICE GIANI",
       "display_name": "Felice Giani",
       "dates": "",
@@ -79055,6 +82889,33 @@
       }
     },
     {
+      "norm_name": "AN ARCHAIC BRONZE 'DRAGON' FOOD VESSEL, DING, WESTERN ZHOU DYNASTY",
+      "display_name": "An Archaic Bronze 'Dragon' Food Vessel, Ding, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2432,
+        "avg_usd": 2432,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "西周 青銅龍紋鼎",
+          "hammer_usd": 2432,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 青銅龍紋鼎",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "LEONAERT BRAMER",
       "display_name": "Leonaert Bramer",
       "dates": "",
@@ -79270,6 +83131,33 @@
           "title": "Three children in a kitchen interior",
           "hammer_usd": 2400,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "FRANÇOIS-PIERRE CHAUMETON",
+      "display_name": "François-Pierre Chaumeton",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2398,
+        "avg_usd": 2398,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Flore médicale. Panckoucke, 1842-1845. [Avec :] Achille RICH",
+          "hammer_usd": 2398,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Flore médicale. Panckoucke, 1842-1845. [Avec :] Achille RICH",
+          "ratio": 1.92
         }
       }
     },
@@ -79509,6 +83397,33 @@
       }
     },
     {
+      "norm_name": "DAISY MAKEIG-JONES",
+      "display_name": "Daisy Makeig-Jones",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2180,
+        "avg_usd": 2180,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Pair of vases",
+          "hammer_usd": 2180,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Pair of vases",
+          "ratio": 0.87
+        }
+      }
+    },
+    {
       "norm_name": "THREE JADE CONGS, NEOLITHIC PERIOD",
       "display_name": "Three Jade Congs, Neolithic Period",
       "dates": "",
@@ -79532,6 +83447,168 @@
         "top_ratio_lot": {
           "title": "新石器時代 玉琮三件",
           "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A PALE CELADON JADE 'WINGED FIGURE' FINIAL, LIAO - JIN DYNASTY",
+      "display_name": "A Pale Celadon Jade 'Winged Figure' Finial, Liao - Jin Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "遼至金 青白玉羽人頂飾",
+          "hammer_usd": 2176,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "遼至金 青白玉羽人頂飾",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE AND RUSSET JADE 'MYTHICAL BEAST' WEIGHT, MING DYNASTY",
+      "display_name": "A White And Russet Jade 'Mythical Beast' Weight, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "明 白玉瑞獸形鎮",
+          "hammer_usd": 2176,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 白玉瑞獸形鎮",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "SIX RETICULATED GOLD BEADS, LIAO DYNASTY",
+      "display_name": "Six Reticulated Gold Beads, Liao Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "遼 金結子六件",
+          "hammer_usd": 2176,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "遼 金結子六件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE 'CHILONG' RITUAL FOOD VESSEL AND COVER, DING, EASTERN ZHOU DYNASTY, SPRING AND AUTUMN PERIOD",
+      "display_name": "An Archaic Bronze 'Chilong' Ritual Food Vessel And Cover, Ding, Eastern Zhou Dynasty, Spring And Autumn Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周春秋 青銅蟠螭紋蓋鼎",
+          "hammer_usd": 2176,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周春秋 青銅蟠螭紋蓋鼎",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "TWO GILT-BRONZE BUDDHIST STELES,  SUI - TANG DYNASTY",
+      "display_name": "Two Gilt-Bronze Buddhist Steles,  Sui - Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "隋至唐 銅鎏金佛教造像兩件",
+          "hammer_usd": 2176,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "隋至唐 銅鎏金佛教造像兩件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE BOY, MING DYNASTY",
+      "display_name": "A Bronze Boy, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2176,
+        "avg_usd": 2176,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "明 銅童子像",
+          "hammer_usd": 2176,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "明 銅童子像",
+          "ratio": 0.01
         }
       }
     },
@@ -79836,6 +83913,33 @@
       }
     },
     {
+      "norm_name": "ENGLISH SCHOOL, CIRCA 1610",
+      "display_name": "English School, Circa 1610",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2071,
+        "avg_usd": 2071,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Portrait of a lady",
+          "hammer_usd": 2071,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Portrait of a lady",
+          "ratio": 0.83
+        }
+      }
+    },
+    {
       "norm_name": "A SMALL LONGQUAN CELADON-GLAZED 'FISH' WASHER, SOUTHERN SONG DYNASTY",
       "display_name": "A Small Longquan Celadon-Glazed 'Fish' Washer, Southern Song Dynasty",
       "dates": "",
@@ -79859,6 +83963,60 @@
         "top_ratio_lot": {
           "title": "南宋 龍泉窰青釉雙魚洗",
           "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A PAIR OF GILT-BRONZE 'BEAR' WEIGHTS, HAN DYNASTY",
+      "display_name": "A Pair Of Gilt-Bronze 'Bear' Weights, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2048,
+        "avg_usd": 2048,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "漢 銅鎏金臥熊鎮 一對",
+          "hammer_usd": 2048,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 銅鎏金臥熊鎮 一對",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF GOLD-INLAID IRON 'DRAGON' HORSE HARNESS SET, EARLY MING DYNASTY",
+      "display_name": "A Set Of Gold-Inlaid Iron 'Dragon' Horse Harness Set, Early Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 2048,
+        "avg_usd": 2048,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "明早期 鐵鋄金龍紋馬飾一套",
+          "hammer_usd": 2048,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "明早期 鐵鋄金龍紋馬飾一套",
+          "ratio": 0.02
         }
       }
     },
@@ -80136,6 +84294,168 @@
       }
     },
     {
+      "norm_name": "A SPINACH JADE 'PEACH' WASHER,  QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Spinach Jade 'Peach' Washer,  Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "清十九世紀 碧玉雙桃洗",
+          "hammer_usd": 1920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 碧玉雙桃洗",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A GILT-BRONZE 'RAM' ZITHER TUNING KEY, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "A Gilt-Bronze 'Ram' Zither Tuning Key, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國 銅鎏金臥羊琴軫鑰",
+          "hammer_usd": 1920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 銅鎏金臥羊琴軫鑰",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A MOTHER-OF-PEARL-INLAID BLACK LACQUER SCROLL DISH, PROBABLY JAPAN, EDO PERIOD",
+      "display_name": "A Mother-Of-Pearl-Inlaid Black Lacquer Scroll Dish, Probably Japan, Edo Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "或日本江戶時代 黑漆嵌螺鈿花鳥紋長方盤",
+          "hammer_usd": 1920,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "或日本江戶時代 黑漆嵌螺鈿花鳥紋長方盤",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "THREE PAIRS OF ARCHAIC BRONZE 'ANIMAL' CHARIOT FITTINGS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Three Pairs Of Archaic Bronze 'Animal' Chariot Fittings, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國 青銅獸紋車馬器三對",
+          "hammer_usd": 1920,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅獸紋車馬器三對",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "FIVE ARCHAIC BRONZE HARNESS FITTINGS, EASTERN ZHOU DYNASTY",
+      "display_name": "Five Archaic Bronze Harness Fittings, Eastern Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周 銅錯金獸面紋節約兩件 及 銅夔龍紋馬飾三件",
+          "hammer_usd": 1920,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周 銅錯金獸面紋節約兩件 及 銅夔龍紋馬飾三件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "TWO INSCRIBED BRONZE MIRRORS, HAN DYNASTY",
+      "display_name": "Two Inscribed Bronze Mirrors, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1920,
+        "avg_usd": 1920,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "漢 異獸紋銘文銅鏡 一組兩件",
+          "hammer_usd": 1920,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 異獸紋銘文銅鏡 一組兩件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "SOUTHERN GERMAN OR AUSTRIAN, 17TH CENTURY",
       "display_name": "Southern German Or Austrian, 17Th Century",
       "dates": "",
@@ -80182,6 +84502,60 @@
           "title": "SIGNED KAGETOSHI",
           "hammer_usd": 1905,
           "sale_name": "Japanese and Korean Art"
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH, LAST QUARTER OF THE 18TH CENTURY",
+      "display_name": "French, Last Quarter Of The 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1853,
+        "avg_usd": 1853,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Four Profile Reliefs of Revolutionaries",
+          "hammer_usd": 1853,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Four Profile Reliefs of Revolutionaries",
+          "ratio": 0.37
+        }
+      }
+    },
+    {
+      "norm_name": "FÉNELON, FRANÇOIS DE SALIGNAC DE LA MOTHE",
+      "display_name": "Fénelon, François De Salignac De La Mothe",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1853,
+        "avg_usd": 1853,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Les Aventures de Télémaque. Paris, 1808. 4 vol. 12mo [With:]",
+          "hammer_usd": 1853,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Les Aventures de Télémaque. Paris, 1808. 4 vol. 12mo [With:]",
+          "ratio": 1.06
         }
       }
     },
@@ -80236,6 +84610,168 @@
         "top_ratio_lot": {
           "title": "南宋至元 青白釉梅花紋瓶一對及龍泉窰青釉龜紋盞",
           "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "A YELLOW JADE ARCHAISTIC 'CHILONG' SCABBARD SLIDE, MING DYNASTY",
+      "display_name": "A Yellow Jade Archaistic 'Chilong' Scabbard Slide, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "明 黃玉仿古螭龍紋劍璏",
+          "hammer_usd": 1792,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 黃玉仿古螭龍紋劍璏",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE FIGURE-TRIPOD WATER VESSEL, JIAN, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "An Archaic Bronze Figure-Tripod Water Vessel, Jian, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國 青銅鋪首武士三足鑒",
+          "hammer_usd": 1792,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅鋪首武士三足鑒",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC GOLD-AND-SILVER-INLAID BRONZE 'SISHEN' BELT HOOK, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD - WESTERN HAN DYNASTY",
+      "display_name": "An Archaic Gold-And-Silver-Inlaid Bronze 'Sishen' Belt Hook, Eastern Zhou Dynasty, Warring States Period - Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國至漢 銅錯金銀四神紋帶鉤",
+          "hammer_usd": 1792,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國至漢 銅錯金銀四神紋帶鉤",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF SILVER-INLAID BRONZE CHARIOT CANOPY SHAFT FITTINGS, WESTERN HAN DYNASTY",
+      "display_name": "A Set Of Silver-Inlaid Bronze Chariot Canopy Shaft Fittings, Western Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "西漢 銅錯銀幾何卷雲紋傘鋌",
+          "hammer_usd": 1792,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西漢 銅錯銀幾何卷雲紋傘鋌",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "THREE ARCHAIC BRONZE 'ANIMAL' FINIALS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD - HAN DYNASTY",
+      "display_name": "Three Archaic Bronze 'Animal' Finials, Eastern Zhou Dynasty, Warring States Period - Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國至漢 青銅鳥形杖首兩件及水牛形鈕一件",
+          "hammer_usd": 1792,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國至漢 青銅鳥形杖首兩件及水牛形鈕一件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "THREE ARCHAIC BRONZE SEALS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD - HAN DYNASTY",
+      "display_name": "Three Archaic Bronze Seals, Eastern Zhou Dynasty, Warring States Period - Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1792,
+        "avg_usd": 1792,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "東周戰國 銅印三件",
+          "hammer_usd": 1792,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 銅印三件",
+          "ratio": 0.02
         }
       }
     },
@@ -80394,6 +84930,33 @@
       }
     },
     {
+      "norm_name": "BOCCACE",
+      "display_name": "Boccace",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1744,
+        "avg_usd": 1744,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Le Decameron. [Paris], 1757-1761. 5 vol. 8vo. Binding signed",
+          "hammer_usd": 1744,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Le Decameron. [Paris], 1757-1761. 5 vol. 8vo. Binding signed",
+          "ratio": 1.0
+        }
+      }
+    },
+    {
       "norm_name": "A LARGE FAMILLE-ROSE AND IRON-RED TRIPOD INCENSE BURNER AND COVER, QING DYNASTY, 19TH CENTURY",
       "display_name": "A Large Famille-Rose And Iron-Red Tripod Incense Burner And Cover, Qing Dynasty, 19Th Century",
       "dates": "",
@@ -80498,6 +85061,33 @@
         "top_ratio_lot": {
           "title": "新石器時代 紅山文化 青玉半成品豬龍",
           "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A BRONZE BOX AND COVER, TANG DYNASTY",
+      "display_name": "A Bronze Box And Cover, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1664,
+        "avg_usd": 1664,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "唐 素身弦紋銀蓋盒",
+          "hammer_usd": 1664,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 素身弦紋銀蓋盒",
+          "ratio": 0.03
         }
       }
     },
@@ -80848,6 +85438,60 @@
       }
     },
     {
+      "norm_name": "FOURTEEN ARCHAIC BRONZE WARES, WESTERN ZHOU - HAN DYNASTY",
+      "display_name": "Fourteen Archaic Bronze Wares, Western Zhou - Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1536,
+        "avg_usd": 1536,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "西周至漢 青銅器十四件",
+          "hammer_usd": 1536,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周至漢 青銅器十四件",
+          "ratio": 0.03
+        }
+      }
+    },
+    {
+      "norm_name": "FRENCH, 19TH CENTURY, AFTER BARTHÉLEMY PRIEUR",
+      "display_name": "French, 19Th Century, After Barthélemy Prieur",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1526,
+        "avg_usd": 1526,
+        "total_label": "$2k",
+        "avg_label": "$2k",
+        "top_lot": {
+          "title": "Busts of Henry IV and Marie de’Medici",
+          "hammer_usd": 1526,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Busts of Henry IV and Marie de’Medici",
+          "ratio": 0.61
+        }
+      }
+    },
+    {
       "norm_name": "ANTIQUARIAN BOOKS",
       "display_name": "Antiquarian Books",
       "dates": "",
@@ -81102,6 +85746,33 @@
       }
     },
     {
+      "norm_name": "A MARBLE FIGURE OF A BOY, NORTHERN QI DYNASTY",
+      "display_name": "A Marble Figure Of A Boy, Northern Qi Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1408,
+        "avg_usd": 1408,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "北齊 大理石雕童子像",
+          "hammer_usd": 1408,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "北齊 大理石雕童子像",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "LESTER F. JOHNSON",
       "display_name": "Lester F. Johnson",
       "dates": "",
@@ -81125,6 +85796,33 @@
         "top_ratio_lot": {
           "title": "Man's Head",
           "ratio": 1.12
+        }
+      }
+    },
+    {
+      "norm_name": "GRACE ET PHILIP WHARTON | RICHARD COSWAY R.A.",
+      "display_name": "Grace Et Philip Wharton | Richard Cosway R.A.",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1308,
+        "avg_usd": 1308,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "The Wits & Beaux of Society. 1890.  “Cosway-style binding” b",
+          "hammer_usd": 1308,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "The Wits & Beaux of Society. 1890.  “Cosway-style binding” b",
+          "ratio": 0.33
         }
       }
     },
@@ -81174,6 +85872,60 @@
         },
         "top_ratio_lot": {
           "title": "清康熙 青花花鳥圖瓶",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "SIX GILT-SILVER FILIGREE 'EIGHT IMMORTALS' PINS, MING DYNASTY",
+      "display_name": "Six Gilt-Silver Filigree 'Eight Immortals' Pins, Ming Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1280,
+        "avg_usd": 1280,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "明 銀鎏金纍絲八仙飾",
+          "hammer_usd": 1280,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "明 銀鎏金纍絲八仙飾",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "AN ARCHAIC BRONZE FOOD STEAMER, YAN, HAN DYNASTY",
+      "display_name": "An Archaic Bronze Food Steamer, Yan, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1280,
+        "avg_usd": 1280,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "漢 青銅鋪首耳甗",
+          "hammer_usd": 1280,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "漢 青銅鋪首耳甗",
           "ratio": 0.01
         }
       }
@@ -81256,6 +86008,87 @@
       }
     },
     {
+      "norm_name": "TWO ARCHAIC BRONZE 'ANIMAL' ORNAMENTS, WESTERN ZHOU DYNASTY",
+      "display_name": "Two Archaic Bronze 'Animal' Ornaments, Western Zhou Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1216,
+        "avg_usd": 1216,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "西周 銅局部鎏金鳥型飾及銅牛首飾",
+          "hammer_usd": 1216,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "西周 銅局部鎏金鳥型飾及銅牛首飾",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SET OF TWELVE BRONZE 'DEER' BELT PLAQUES, TANG DYNASTY",
+      "display_name": "A Set Of Twelve Bronze 'Deer' Belt Plaques, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1216,
+        "avg_usd": 1216,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "唐 銅鹿紋帶板一套十二件",
+          "hammer_usd": 1216,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅鹿紋帶板一套十二件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A SILVERED BRONZE 'LION' INCENSE BURNER AND COVER, QING DYNASTY, 19TH CENTURY",
+      "display_name": "A Silvered Bronze 'Lion' Incense Burner And Cover, Qing Dynasty, 19Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1216,
+        "avg_usd": 1216,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "清十九世紀 銅鎏銀獅耳龍鳳紋蓋爐 《乾隆年製》仿款",
+          "hammer_usd": 1216,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀 銅鎏銀獅耳龍鳳紋蓋爐 《乾隆年製》仿款",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
       "norm_name": "ALYSON SHOTZ",
       "display_name": "Alyson Shotz",
       "dates": "",
@@ -81279,6 +86112,87 @@
         "top_ratio_lot": {
           "title": "Viewing Scopes [three works]",
           "ratio": 0.14
+        }
+      }
+    },
+    {
+      "norm_name": "TWO GLASS SLIT RINGS, JUE, HAN DYNASTY",
+      "display_name": "Two Glass Slit Rings, Jue, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1152,
+        "avg_usd": 1152,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "漢 琉璃玦兩件",
+          "hammer_usd": 1152,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 琉璃玦兩件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF SOTHEBY’S CATALOGUES",
+      "display_name": "A Group Of Sotheby’S Catalogues",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1152,
+        "avg_usd": 1152,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "蘇富比圖錄一組",
+          "hammer_usd": 1152,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "蘇富比圖錄一組",
+          "ratio": 0.05
+        }
+      }
+    },
+    {
+      "norm_name": "TWO ARCHAIC BRONZE 'BIRD' HOOKS, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Two Archaic Bronze 'Bird' Hooks, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1152,
+        "avg_usd": 1152,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "東周戰國 青銅鳥首鉤兩件",
+          "hammer_usd": 1152,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 青銅鳥首鉤兩件",
+          "ratio": 0.02
         }
       }
     },
@@ -81514,6 +86428,60 @@
       }
     },
     {
+      "norm_name": "A CALCIFIED WHITE JADE CICADA, HAN DYNASTY",
+      "display_name": "A Calcified White Jade Cicada, Han Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1088,
+        "avg_usd": 1088,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "漢 白玉蟬",
+          "hammer_usd": 1088,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "漢 白玉蟬",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "THREE ARCHAIC BRONZE BELT HOOKS AND AN ARCHAIC BRONZE 'BEAR' FITTING, EASTERN ZHOU DYNASTY, WARRING STATES PERIOD",
+      "display_name": "Three Archaic Bronze Belt Hooks And An Archaic Bronze 'Bear' Fitting, Eastern Zhou Dynasty, Warring States Period",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 1024,
+        "avg_usd": 1024,
+        "total_label": "$1k",
+        "avg_label": "$1k",
+        "top_lot": {
+          "title": "東周戰國 銅帶鉤三件及熊形飾一件",
+          "hammer_usd": 1024,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "東周戰國 銅帶鉤三件及熊形飾一件",
+          "ratio": 0.02
+        }
+      }
+    },
+    {
       "norm_name": "BRITISH TOPOGRAPHY",
       "display_name": "British Topography",
       "dates": "",
@@ -81664,6 +86632,87 @@
         "top_ratio_lot": {
           "title": "元至明 龍泉窰青釉花卉紋雙繫小罐",
           "ratio": 0.02
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE 'CHILONG' BELT HOOK AND BUCKLE, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A White Jade 'Chilong' Belt Hook And Buckle, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 960,
+        "avg_usd": 960,
+        "total_label": "$960",
+        "avg_label": "$960",
+        "top_lot": {
+          "title": "清十八世紀 白玉螭龍紋帶扣及帶鉤",
+          "hammer_usd": 960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 白玉螭龍紋帶扣及帶鉤",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A WHITE JADE BANGLE AND A WHITE JADE BELT HOOK, QING DYNASTY, 18TH CENTURY",
+      "display_name": "A White Jade Bangle And A White Jade Belt Hook, Qing Dynasty, 18Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 960,
+        "avg_usd": 960,
+        "total_label": "$960",
+        "avg_label": "$960",
+        "top_lot": {
+          "title": "清十八世紀 白玉鐲及龍首帶鉤",
+          "hammer_usd": 960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十八世紀 白玉鐲及龍首帶鉤",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF SOTHEBY'S AND CHRISTIE'S AUCTION CATALOGUES",
+      "display_name": "A Group Of Sotheby'S And Christie'S Auction Catalogues",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 960,
+        "avg_usd": 960,
+        "total_label": "$960",
+        "avg_label": "$960",
+        "top_lot": {
+          "title": "蘇富比及佳士得拍賣圖錄一組",
+          "hammer_usd": 960,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "蘇富比及佳士得拍賣圖錄一組",
+          "ratio": 0.1
         }
       }
     },
@@ -81830,6 +86879,33 @@
       }
     },
     {
+      "norm_name": "HUGH MOSS, VICTOR GRAHAM & KA BO TSANG, A TREASURY OF CHINESE SNUFF BOTTLES: THE MARY & GEORGE BLOCH COLLECTION, HONG KONG, 1996-2009, VOLS. 1-7",
+      "display_name": "Hugh Moss, Victor Graham & Ka Bo Tsang, A Treasury Of Chinese Snuff Bottles: The Mary & George Bloch Collection, Hong Kong, 1996-2009, Vols. 1-7",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 832,
+        "avg_usd": 832,
+        "total_label": "$832",
+        "avg_label": "$832",
+        "top_lot": {
+          "title": "Hugh Moss、Victor Graham 及曾嘉寶，《A Treasury of Chinese Snuff Bo",
+          "hammer_usd": 832,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "Hugh Moss、Victor Graham 及曾嘉寶，《A Treasury of Chinese Snuff Bo",
+          "ratio": 0.08
+        }
+      }
+    },
+    {
       "norm_name": "JOHN CLERK OF ELDIN",
       "display_name": "John Clerk Of Eldin",
       "dates": "",
@@ -81872,6 +86948,60 @@
           "title": "'Dead Together! All are Dead!': An illustration to 'Tristan ",
           "hammer_usd": 800,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "A MOTHER-OF-PEARL-INLAID BROWN LACQUER 'FIGURE' BOX AND COVER, POSSIBLY RYUKYU, 16TH - 17TH CENTURY",
+      "display_name": "A Mother-Of-Pearl-Inlaid Brown Lacquer 'Figure' Box And Cover, Possibly Ryukyu, 16Th - 17Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 768,
+        "avg_usd": 768,
+        "total_label": "$768",
+        "avg_label": "$768",
+        "top_lot": {
+          "title": "或琉球 十六至十七世紀 棕漆嵌螺鈿亭台人物圖方盒",
+          "hammer_usd": 768,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "或琉球 十六至十七世紀 棕漆嵌螺鈿亭台人物圖方盒",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
+      "norm_name": "AMERICAN, 20TH CENTURY, PETITES CHOSES U.S.A",
+      "display_name": "American, 20Th Century, Petites Choses U.S.A",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 763,
+        "avg_usd": 763,
+        "total_label": "$763",
+        "avg_label": "$763",
+        "top_lot": {
+          "title": "Candleholder with a young girl holding a basket",
+          "hammer_usd": 763,
+          "sale_name": "Part V: Une demeure princière, La résidence de son Altesse Cheikh Hamad Bin Abdullah Al Thani, Vente en ligne"
+        },
+        "top_ratio_lot": {
+          "title": "Candleholder with a young girl holding a basket",
+          "ratio": 3.05
         }
       }
     },
@@ -81953,6 +87083,33 @@
         "top_ratio_lot": {
           "title": "View over the bay of Naples from the Torre di S. Vincenzo, V",
           "ratio": 0.13
+        }
+      }
+    },
+    {
+      "norm_name": "FOUR BRONZE VESSELS, TANG DYNASTY",
+      "display_name": "Four Bronze Vessels, Tang Dynasty",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 704,
+        "avg_usd": 704,
+        "total_label": "$704",
+        "avg_label": "$704",
+        "top_lot": {
+          "title": "唐 銅器四件",
+          "hammer_usd": 704,
+          "sale_name": "Ritual and Reality III | 天人之際 III"
+        },
+        "top_ratio_lot": {
+          "title": "唐 銅器四件",
+          "ratio": 0.01
         }
       }
     },
@@ -82049,6 +87206,33 @@
       }
     },
     {
+      "norm_name": "A BOX OF THIRTY-ONE GLASS LANTERN SLIDES OF VIEWS IN CHINA, QING DYNASTY, 19TH CENTURY - EARLY 20TH CENTURY",
+      "display_name": "A Box Of Thirty-One Glass Lantern Slides Of Views In China, Qing Dynasty, 19Th Century - Early 20Th Century",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 640,
+        "avg_usd": 640,
+        "total_label": "$640",
+        "avg_label": "$640",
+        "top_lot": {
+          "title": "清十九世紀至二十世紀早期 玻璃底片一盒三十一件",
+          "hammer_usd": 640,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "清十九世紀至二十世紀早期 玻璃底片一盒三十一件",
+          "ratio": 0.01
+        }
+      }
+    },
+    {
       "norm_name": "WILLIAM HAVELL; WITH JOSEPH STANNARD AND HERMANUS VAN BRUSSEL",
       "display_name": "William Havell; With Joseph Stannard And Hermanus Van Brussel",
       "dates": "",
@@ -82072,6 +87256,33 @@
         "top_ratio_lot": {
           "title": "Study of Trees and Shrubs with Seated Figure; with Derelict ",
           "ratio": 0.51
+        }
+      }
+    },
+    {
+      "norm_name": "THREE HUNDRED MASTERPIECES OF CHINESE PAINTING IN THE PALACE MUSEUM, 6 VOLS, TAIPEI, 1980",
+      "display_name": "Three Hundred Masterpieces Of Chinese Painting In The Palace Museum, 6 Vols, Taipei, 1980",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 512,
+        "avg_usd": 512,
+        "total_label": "$512",
+        "avg_label": "$512",
+        "top_lot": {
+          "title": "《故宮名畫三百種》線裝版 ，兩函六冊，台北，1980年",
+          "hammer_usd": 512,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "《故宮名畫三百種》線裝版 ，兩函六冊，台北，1980年",
+          "ratio": 0.03
         }
       }
     },
@@ -82253,6 +87464,60 @@
           "title": "The Fallen Hunter",
           "hammer_usd": 325,
           "sale_name": "Old Masters to Modern Day Sale: Paintings, Drawings, Sculpture"
+        }
+      }
+    },
+    {
+      "norm_name": "IP YEE AND LAURENCE C.S. TAM, CHINESE BAMBOO CARVINGS, HONG KONG MUSEUM OF ART, HONG KONG, PART I & II, 1978",
+      "display_name": "Ip Yee And Laurence C.S. Tam, Chinese Bamboo Carvings, Hong Kong Museum Of Art, Hong Kong, Part I & Ii, 1978",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 320,
+        "avg_usd": 320,
+        "total_label": "$320",
+        "avg_label": "$320",
+        "top_lot": {
+          "title": "葉義及譚志成，《中國竹刻藝術》，香港藝術館，香港，上下冊全，1978年",
+          "hammer_usd": 320,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "葉義及譚志成，《中國竹刻藝術》，香港藝術館，香港，上下冊全，1978年",
+          "ratio": 0.16
+        }
+      }
+    },
+    {
+      "norm_name": "A GROUP OF REFERENCE BOOKS ON CHINESE ARTS",
+      "display_name": "A Group Of Reference Books On Chinese Arts",
+      "dates": "",
+      "nationality": "",
+      "movement": "",
+      "movement_id": "contemporary",
+      "bio": "",
+      "famous_works": [],
+      "lesser_known_works": [],
+      "dataset": {
+        "lot_count": 1,
+        "total_usd": 256,
+        "avg_usd": 256,
+        "total_label": "$256",
+        "avg_label": "$256",
+        "top_lot": {
+          "title": "中國藝術參考書一組",
+          "hammer_usd": 256,
+          "sale_name": "Polychrome | 形色"
+        },
+        "top_ratio_lot": {
+          "title": "中國藝術參考書一組",
+          "ratio": 0.03
         }
       }
     },
