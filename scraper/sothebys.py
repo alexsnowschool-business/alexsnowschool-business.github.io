@@ -3,15 +3,16 @@ Sotheby's sold-lot scraper — results-page discovery + GraphQL lot fetch.
 
 Discovery:
   Paginate https://www.sothebys.com/en/results?locale=en to find auctions.
-  Each card links to /bsp-api/quickcard?uuid=<UUID>. That UUID is the auctionId
-  accepted by Sotheby's GraphQL lot API — no slug-resolution step required.
+  Each card links to /en/buy/auction/<year>/<slug>.
 
 Strategy:
-  1. Paginate /en/results?locale=en (p=1, 2, …) to collect auction UUIDs + URLs.
+  1. Paginate /en/results?locale=en (p=1, 2, …) to collect auction year/slug pairs.
   2. Filter out non-art sales via URL slug keywords.
-  3. For each UUID, paginate lots via GraphQL auction(auctionId=UUID, take=100, skip=…).
-  4. Skip lots where sold=False.  For sold lots not in DB, fetch the lot HTML page
-     and extract the hammer price from the __NEXT_DATA__ Apollo cache.
+  3. Resolve slug -> auctionId (auctionBySlug), then page through lots with the
+     `lotCardsConnection(filter: ALL, limit, offset)` query on clientapi.prod.sothelabs.com.
+     Each lot card carries estimates, currency, sold flag, hammer (currentBid) and images.
+  4. Skip unsold lots.  For sold lots not in DB, fetch the lot HTML page and read the
+     LotV2 record from __NEXT_DATA__ (description -> medium/dimensions/year, provenance).
   5. Save to art_db.
 """
 
@@ -28,9 +29,9 @@ from scraper.art_db import connect, lot_exists, upsert_lot
 
 AUCTION_HOUSE = "Sotheby's"
 BASE_URL      = "https://www.sothebys.com"
-GQL_URL       = "https://customerapi.prod.sothelabs.com/graphql"
+GQL_URL       = "https://clientapi.prod.sothelabs.com/graphql"
 RESULTS_URL   = "https://www.sothebys.com/en/results"
-PAGE_SIZE     = 100
+PAGE_SIZE     = 48
 
 _HEADERS = {
     "User-Agent": (
@@ -61,7 +62,8 @@ _NON_ART_SALE_RE = re.compile(
     r"science|space|entertainment|pop.culture|streetwear|fashion|luxury.accessories|"
     r"clock|barometer|instrument|silver|real.estate|gold.box|"
     r"history.of.science|popular.culture|sports.memorabilia|sneakers|"
-    r"books?|manuscripts?|autographs?|archives?|literature)\b",
+    r"books?|manuscripts?|autographs?|archives?|literature|"
+    r"bijoux|joaillerie|montres?|vins?)\b",
     re.IGNORECASE,
 )
 
@@ -89,6 +91,23 @@ _ART_SALE_ALLOWLIST = re.compile(
     re.IGNORECASE,
 )
 
+# Department-level allowlist — used for sales whose URL slug matches no art keyword
+# (e.g. "china-5000-years-3", "les-lalanne-beyond-imagination"). Sotheby's returns the
+# sale's department names; a sale is scraped when any department is a fine-art one.
+# Wine, Spirits, Jewelry, Watches, Books & Manuscripts, Popular Culture, Luxury
+# Collectibles, Streetwear and Furniture departments deliberately don't match.
+_ART_DEPARTMENT_RE = re.compile(
+    r"(paint|drawing|print|contemporary|impressionist|modern(?! collectibles)|old master|sculpt|photograph|"
+    r"\bart\b|works of art|design|ceramic)",
+    re.IGNORECASE,
+)
+
+_AUCTION_DEPARTMENTS_QUERY = """
+query AuctionDepartments($id: String!, $language: TranslationLanguage!) {
+  auction(id: $id, language: $language) { departmentNames }
+}
+"""
+
 # Regexes for results-page HTML parsing
 _UUID_RE    = re.compile(
     r'quickcard\?uuid=([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})'
@@ -105,8 +124,8 @@ def _sale_name_from_slug(slug: str) -> str:
     return _ORDINAL_RE.sub(lambda m: m.group(1) + m.group(2).lower(), slug.replace("-", " ").title())
 
 _AUCTION_BY_SLUG_QUERY = """
-query AuctionBySlug($name: String!, $year: String!) {
-  auctionBySlug(slug: { name: $name, year: $year }, take: 0) {
+query AuctionIdBySlug($name: String!, $year: String!) {
+  auction: auctionBySlug(slug: { name: $name, year: $year }) {
     auctionId
     title
   }
@@ -114,18 +133,48 @@ query AuctionBySlug($name: String!, $year: String!) {
 """
 
 _LOT_LIST_QUERY = """
-query AuctionLots($auctionId: String!, $take: Int!, $skip: Int!) {
-  auction(auctionId: $auctionId, take: $take, skip: $skip) {
-    lots {
-      lotId
-      lotNr
-      sold
-      creatorsDisplayTitle
-      title
-      url
-      closedAt
-      endDate
-      estimates { low high }
+query LotCards($id: String!, $filter: LotCardsConnectionFilter!, $language: TranslationLanguage!, $limit: Int, $offset: Int) {
+  auction(id: $id, language: $language) {
+    auctionId
+    title
+    currency: currencyV2
+    dates {
+      __typename
+      ... on TimedAuctionDates { startsToClose closed }
+      ... on LiveAuctionDates { goesLive closed }
+    }
+    lotCards: lotCardsConnection(offset: $offset, limit: $limit, filter: $filter) {
+      totalCount
+      hasNextPage
+      lots {
+        lotId
+        title
+        subtitle
+        creatorsDisplayTitle
+        slug { lotSlug }
+        lotNumber { ... on VisibleLotNumber { lotDisplayNumber } }
+        withdrawnState { state }
+        estimateV2 {
+          __typename
+          ... on LowHighEstimateV2 {
+            highEstimate { amount }
+            lowEstimate { amount }
+          }
+        }
+        bidState {
+          isClosed
+          reserveMet
+          closingTime
+          currentBidV2 { currency amount }
+          sold {
+            __typename
+            ... on ResultVisible { isSold }
+          }
+        }
+        media(imageSizes: [Large]) {
+          images { renditions { url imageSize } }
+        }
+      }
     }
   }
 }
@@ -173,23 +222,6 @@ def _infer_currency(auction_url: str) -> str:
     return "USD"
 
 
-def _best_image_from_cache(cache: dict) -> str | None:
-    lot_key = next((k for k in cache if k.startswith("LotV2:")), None)
-    if not lot_key:
-        return None
-    lot = cache[lot_key]
-    for key, val in lot.items():
-        if "media" in key.lower() and isinstance(val, dict):
-            images = val.get("images") or []
-            for img in images:
-                renditions = img.get("renditions") or []
-                for size in ("Large", "Medium", "ExtraLarge", "Small"):
-                    for r in renditions:
-                        if r.get("imageSize") == size and r.get("url"):
-                            return r["url"]
-    return None
-
-
 _ISO_DATE_RE = re.compile(r"(\d{4}-\d{2}-\d{2})")
 
 
@@ -201,46 +233,48 @@ def _parse_iso_date(value: str | None) -> str | None:
     return m.group(1) if m else None
 
 
+_MED_KEYWORDS = re.compile(
+    r"\b(oil|acrylic|watercolou?r|gouache|tempera|pastel|charcoal|pencil|crayon|ink|"
+    r"bronze|marble|ceramic|terracotta|plaster|etching|lithograph|screenprint|woodcut|"
+    r"engraving|photograph|gelatin|chromogenic|silkscreen|canvas|paper|board|panel|"
+    r"linen|steel|metal|wire|wood|aluminou?m|glass|porcelain|jade|silk|welded|cast|"
+    r"painted|gilt|lacquer)\b",
+    re.IGNORECASE,
+)
+_DIM_LINE_RE = re.compile(r"\d[\d.,/\s⅛¼⅜½⅝¾⅞⁄]*\s*(?:cm|mm|in\b|in\.)", re.IGNORECASE)
+_SIG_LINE_RE = re.compile(r"^(signed|inscribed|incised|stamped|dated|numbered|titled)", re.IGNORECASE)
+
+
+def _html_lines(html: str | None) -> list[str]:
+    if not html:
+        return []
+    text = re.sub(r"</?(?:p|li|div)[^>]*>|<br\s*/?>", "\n", html, flags=re.IGNORECASE)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = (text.replace("&amp;", "&").replace("&nbsp;", " ").replace("&quot;", '"')
+                .replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">"))
+    return [re.sub(r"\s+", " ", l).strip() for l in text.split("\n") if l.strip()]
+
+
 def _extract_lot_data_from_cache(cache: dict) -> dict:
-    result = {"hammer": None, "image": None, "medium": None, "provenance": None,
-              "year": None, "closed_at": None}
-
-    bid_key = next((k for k in cache if k.startswith("BidState:")), None)
-    if bid_key:
-        bid = cache[bid_key]
-        if bid.get("isClosed") and bid.get("reserveMet"):
-            bid_ask = bid.get("bidAsk")
-            if bid_ask:
-                try:
-                    result["hammer"] = float(bid_ask)
-                except (TypeError, ValueError):
-                    pass
-        # closedAt / endDate live on BidState in the Apollo cache
-        result["closed_at"] = _parse_iso_date(
-            bid.get("closedAt") or bid.get("endDate") or bid.get("closeDate")
-        )
-
-    result["image"] = _best_image_from_cache(cache)
+    """Medium, dimensions, year and provenance from the page's LotV2 Apollo record."""
+    result = {"medium": None, "dimensions": None, "provenance": None, "year": None}
 
     lot_key = next((k for k in cache if k.startswith("LotV2:")), None)
-    if lot_key:
-        lot = cache[lot_key]
-        desc       = lot.get("description") or ""
-        lot_concise = lot.get("lotConcise") or ""
-        provenance = lot.get("provenance") or ""
+    if not lot_key:
+        return result
+    lot = cache[lot_key]
 
-        desc_text = re.sub(r"<[^>]+>", " ", desc)
-        result["provenance"] = re.sub(r"<[^>]+>", " ", provenance).strip()[:400] or None
+    lines = _html_lines(lot.get("description"))
+    for line in lines:
+        if not result["dimensions"] and _DIM_LINE_RE.search(line) and len(line) < 160:
+            result["dimensions"] = line
+        elif not result["medium"] and _MED_KEYWORDS.search(line) and not _SIG_LINE_RE.match(line) and len(line) < 160:
+            result["medium"] = line
+    y = _YEAR_RE.search(" ".join(lines))
+    if y:
+        result["year"] = y.group(1)
 
-        y = _YEAR_RE.search(desc_text)
-        if y:
-            result["year"] = y.group(1)
-
-        if lot_concise:
-            parts = lot_concise.split(",")
-            if len(parts) >= 3:
-                result["medium"] = ", ".join(p.strip() for p in parts[2:4]).strip() or None
-
+    result["provenance"] = " ".join(_html_lines(lot.get("provenance")))[:400] or None
     return result
 
 
@@ -253,10 +287,34 @@ async def _resolve_auction_id(client: httpx.AsyncClient, year: str, slug: str) -
             headers=_GQL_HEADERS,
             timeout=15,
         )
-        return (r.json().get("data", {}).get("auctionBySlug") or {}).get("auctionId")
+        return ((r.json().get("data") or {}).get("auction") or {}).get("auctionId")
     except Exception as e:
         tqdm.write(f"  auctionBySlug error for {year}/{slug}: {e}")
         return None
+
+
+async def _is_art_by_department(client: httpx.AsyncClient, year: str, slug: str) -> bool:
+    """Classify a sale by its department names when the slug is uninformative."""
+    auction_id = await _resolve_auction_id(client, year, slug)
+    if not auction_id:
+        return False
+    try:
+        r = await client.post(
+            GQL_URL,
+            json={
+                "query": _AUCTION_DEPARTMENTS_QUERY,
+                "variables": {"id": auction_id, "language": "ENGLISH"},
+            },
+            headers=_GQL_HEADERS,
+            timeout=20,
+        )
+        depts = ((r.json().get("data") or {}).get("auction") or {}).get("departmentNames") or []
+    except Exception as e:
+        tqdm.write(f"  department lookup error for {slug}: {e}")
+        return False
+    art = [d for d in depts if _ART_DEPARTMENT_RE.search(d)]
+    tqdm.write(f"  departments for {slug}: {', '.join(depts) or '—'} -> {'art' if art else 'not art'}")
+    return bool(art)
 
 
 async def _discover_auctions(
@@ -270,6 +328,7 @@ async def _discover_auctions(
     """
     seen: set[str] = set()
     result: list[tuple[str, str, str]] = []
+    uncertain: list[tuple[str, str]] = []  # slug matched no art keyword — check departments
 
     for page in range(1, max_pages + 1):
         tqdm.write(f"\nDiscovering: results page {page}/{max_pages}")
@@ -304,38 +363,54 @@ async def _discover_auctions(
                 tqdm.write(f"  skip non-art: {slug}")
                 continue
 
+            seen.add(key)
+
             if not _ART_SALE_ALLOWLIST.search(slug):
-                tqdm.write(f"  skip unknown category: {slug}")
+                uncertain.append((year, slug))
                 continue
 
-            seen.add(key)
             auction_url = f"/en/buy/auction/{year}/{slug}"
             result.append((year, slug, auction_url))
             tqdm.write(f"  + {key}")
 
         await asyncio.sleep(0.4)
 
+    if uncertain:
+        tqdm.write(f"\nChecking departments for {len(uncertain)} sale(s) with no art keyword in the slug")
+        for year, slug in uncertain:
+            if await _is_art_by_department(client, year, slug):
+                result.append((year, slug, f"/en/buy/auction/{year}/{slug}"))
+                tqdm.write(f"  + {year}/{slug} (by department)")
+            await asyncio.sleep(0.3)
+
     tqdm.write(f"\nDiscovered {len(result)} art auction(s) across {max_pages} results page(s)")
     return result
 
 
 async def _fetch_lots_page(
-    client: httpx.AsyncClient, auction_id: str, skip: int
-) -> list[dict]:
+    client: httpx.AsyncClient, auction_id: str, offset: int
+) -> dict | None:
+    """Return the `auction` object (with lotCards) for one page, or None on error."""
     try:
         r = await client.post(
             GQL_URL,
             json={
                 "query": _LOT_LIST_QUERY,
-                "variables": {"auctionId": auction_id, "take": PAGE_SIZE, "skip": skip},
+                "variables": {
+                    "id": auction_id, "filter": "ALL", "language": "ENGLISH",
+                    "limit": PAGE_SIZE, "offset": offset,
+                },
             },
             headers=_GQL_HEADERS,
-            timeout=20,
+            timeout=30,
         )
-        return r.json().get("data", {}).get("auction", {}).get("lots") or []
+        body = r.json()
+        if body.get("errors"):
+            tqdm.write(f"  GraphQL error (offset={offset}): {body['errors'][0].get('message')}")
+        return (body.get("data") or {}).get("auction")
     except Exception as e:
-        tqdm.write(f"  GraphQL error (skip={skip}): {e}")
-        return []
+        tqdm.write(f"  GraphQL error (offset={offset}): {e}")
+        return None
 
 
 async def _fetch_lot_details(client: httpx.AsyncClient, lot_url: str) -> dict:
@@ -360,9 +435,46 @@ async def _fetch_lot_details(client: httpx.AsyncClient, lot_url: str) -> dict:
         return {}
 
 
-def _parse_lot(raw: dict, details: dict, sale_name: str, currency: str, year: str | None = None) -> dict | None:
-    artist = (raw.get("creatorsDisplayTitle") or "").strip() or None
-    title  = (raw.get("title") or "").strip()
+def _amount(node: dict | None) -> float | None:
+    try:
+        return float((node or {}).get("amount"))
+    except (TypeError, ValueError):
+        return None
+
+
+def _card_hammer(raw: dict) -> float | None:
+    """Hammer price (current bid on a closed, sold lot — excludes buyer's premium)."""
+    bid  = raw.get("bidState") or {}
+    sold = bid.get("sold") or {}
+    if not (bid.get("isClosed") and sold.get("isSold")):
+        return None
+    return _amount(bid.get("currentBidV2")) or None
+
+
+def _card_image(raw: dict) -> str | None:
+    for img in (raw.get("media") or {}).get("images") or []:
+        renditions = img.get("renditions") or []
+        for size in ("Large", "Medium", "ExtraLarge", "Small"):
+            for r in renditions:
+                if r.get("imageSize") == size and r.get("url"):
+                    return r["url"]
+        if renditions and renditions[0].get("url"):
+            return renditions[0]["url"]
+    return None
+
+
+def _parse_lot(
+    raw: dict, details: dict, sale_name: str, currency: str,
+    year: str, slug: str, auction_date: str | None,
+) -> dict | None:
+    artist   = (raw.get("creatorsDisplayTitle") or "").strip() or None
+    title    = (raw.get("title") or "").strip()
+    subtitle = (raw.get("subtitle") or "").strip()
+
+    # Old Master / print lots carry no creator field: `title` is the artist and
+    # `subtitle` is the work itself.
+    if not artist and subtitle:
+        artist, title = title, subtitle
 
     if not artist and " | " in title:
         artist, title = title.split(" | ", 1)
@@ -374,22 +486,21 @@ def _parse_lot(raw: dict, details: dict, sale_name: str, currency: str, year: st
     if _NON_ART_BLOCKLIST.search(artist or "") or _NON_ART_BLOCKLIST.search(title or ""):
         return None
 
-    est    = raw.get("estimates") or {}
-    est_lo = est.get("low")
-    est_hi = est.get("high")
-    hammer = details.get("hammer")
+    est    = raw.get("estimateV2") or {}
+    est_lo = _amount(est.get("lowEstimate"))
+    est_hi = _amount(est.get("highEstimate"))
+    hammer = _card_hammer(raw)
 
-    # Prefer exact lot-close date; fall back to auction year from URL slug.
-    # Sources in priority order: GQL closedAt/endDate fields, Apollo BidState.
+    # Lot close date, then the auction's close/start date, then the URL year.
     sale_date = (
-        _parse_iso_date(raw.get("closedAt") or raw.get("endDate"))
-        or details.get("closed_at")
+        _parse_iso_date((raw.get("bidState") or {}).get("closingTime"))
+        or auction_date
         or year
     )
 
-    lot_url = raw.get("url") or ""
-    if lot_url and not lot_url.startswith("http"):
-        lot_url = BASE_URL + lot_url
+    lot_slug = (raw.get("slug") or {}).get("lotSlug") or ""
+    lot_url  = f"{BASE_URL}/en/buy/auction/{year}/{slug}/{lot_slug}" if lot_slug else ""
+    image    = _card_image(raw)
 
     return {
         "id":              raw["lotId"],
@@ -398,19 +509,19 @@ def _parse_lot(raw: dict, details: dict, sale_name: str, currency: str, year: st
         "title":           title or artist,
         "medium":          details.get("medium"),
         "medium_category": _medium_category(details.get("medium")),
-        "dimensions":      None,
+        "dimensions":      details.get("dimensions"),
         "year_created":    details.get("year"),
-        "lot_number":      str(raw.get("lotNr") or ""),
+        "lot_number":      str(((raw.get("lotNumber") or {}).get("lotDisplayNumber")) or ""),
         "sale_name":       sale_name,
         "sale_date":       sale_date,
-        "estimate_low":    float(est_lo) if est_lo else None,
-        "estimate_high":   float(est_hi) if est_hi else None,
+        "estimate_low":    est_lo,
+        "estimate_high":   est_hi,
         "hammer_price":    hammer,
         "currency":        currency,
         "hammer_usd":      _to_usd(hammer, currency) if hammer else None,
         "provenance":      details.get("provenance"),
-        "description":     f"{artist} — {title}" if title else artist,
-        "image_urls":      [details["image"]] if details.get("image") else [],
+        "description":     f"{artist} — {title}" if artist and title else (artist or title),
+        "image_urls":      [image] if image else [],
         "source_url":      lot_url,
     }
 
@@ -434,32 +545,35 @@ async def _scrape_sale(
         return
 
     tqdm.write(f"  auctionId: {auction_id}")
-    currency = _infer_currency(auction_url)
-    skip = 0
-    first_page_ids: set[str] = set()
 
-    MAX_CONSECUTIVE_NO_PRICE = 15
     MAX_CONSECUTIVE_EXISTING = 50
-    consecutive_no_price = 0
     consecutive_existing = 0
+    offset = 0
 
     while saved_ref[0] < max_lots:
-        lots_raw = await _fetch_lots_page(client, auction_id, skip)
+        auction = await _fetch_lots_page(client, auction_id, offset)
+        if not auction:
+            break
+
+        cards = auction.get("lotCards") or {}
+        lots_raw = cards.get("lots") or []
         if not lots_raw:
             break
 
-        page_ids = {r.get("lotId") for r in lots_raw if r.get("lotId")}
-        if skip == 0:
-            first_page_ids = page_ids
-        elif page_ids == first_page_ids:
-            tqdm.write("  API repeated first page — stopping")
-            break
+        currency = auction.get("currency") or _infer_currency(auction_url)
+        dates    = auction.get("dates") or {}
+        auction_date = _parse_iso_date(dates.get("closed") or dates.get("startsToClose") or dates.get("goesLive"))
+        title    = (auction.get("title") or "").strip()
+        name     = title or sale_name
 
         for raw in lots_raw:
             if saved_ref[0] >= max_lots:
                 return
 
-            if not raw.get("sold"):
+            # Unsold, withdrawn or still-open lots have no hammer on the card
+            if not _card_hammer(raw):
+                continue
+            if (raw.get("withdrawnState") or {}).get("state") not in (None, "NotAffected"):
                 continue
 
             lot_id = raw.get("lotId") or ""
@@ -471,29 +585,18 @@ async def _scrape_sale(
                     tqdm.write(f"  {MAX_CONSECUTIVE_EXISTING} consecutive existing lots — sale done")
                     return
                 continue
-
-            lot_url = raw.get("url") or ""
-            if not lot_url:
-                tqdm.write(f"  skipped: lot {raw.get('lotNr')} — no URL")
-                continue
-
-            details = await _fetch_lot_details(client, lot_url)
-            if not details.get("hammer"):
-                consecutive_no_price += 1
-                pbar.set_postfix(saved=saved_ref[0], existing=skipped_ref[0], no_price=consecutive_no_price)
-                tqdm.write(f"  no price: lot {raw.get('lotNr')} ({consecutive_no_price}/{MAX_CONSECUTIVE_NO_PRICE})")
-                if consecutive_no_price >= MAX_CONSECUTIVE_NO_PRICE:
-                    tqdm.write(f"  {MAX_CONSECUTIVE_NO_PRICE} consecutive no-price lots — next sale")
-                    return
-                await asyncio.sleep(0.3)
-                continue
-
-            consecutive_no_price = 0
             consecutive_existing = 0
 
-            lot = _parse_lot(raw, details, sale_name, currency, year)
+            lot_slug = (raw.get("slug") or {}).get("lotSlug")
+            details = {}
+            if lot_slug:
+                details = await _fetch_lot_details(
+                    client, f"/en/buy/auction/{year}/{slug}/{lot_slug}"
+                )
+
+            lot = _parse_lot(raw, details, name, currency, year, slug, auction_date)
             if not lot:
-                tqdm.write(f"  skipped: lot {raw.get('lotNr')} — filtered")
+                tqdm.write(f"  skipped: lot {(raw.get('lotNumber') or {}).get('lotDisplayNumber')} — filtered")
                 continue
 
             upsert_lot(conn, lot)
@@ -504,9 +607,9 @@ async def _scrape_sale(
             tqdm.write(f"  saved: {lot['artist']} — {(lot['title'] or '')[:40]} ({price})")
             await asyncio.sleep(0.5)
 
-        if len(lots_raw) < PAGE_SIZE:
+        if not cards.get("hasNextPage"):
             break
-        skip += PAGE_SIZE
+        offset += PAGE_SIZE
         await asyncio.sleep(0.3)
 
 
