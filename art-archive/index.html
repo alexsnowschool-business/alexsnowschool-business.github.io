@@ -64,6 +64,18 @@ nav {
 }
 .stat-lbl { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: #6b5640; }
 .stat-sep { width: 1px; height: 28px; background: #2e2218; }
+.stats-toggle {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%;
+    background: var(--nav-bg); border: 0; border-bottom: 1px solid #2e2218; cursor: pointer;
+    padding: .45rem 2rem; font-family: 'Alegreya', serif; font-size: 10px; font-weight: 500;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--gold);
+}
+.stats-toggle:hover, .stats-toggle:focus-visible { color: var(--nav-text); outline: none; }
+.stats-toggle__date { color: var(--nav-text); letter-spacing: .06em; visibility: hidden; }
+.stats-toggle__action::after { content: " \25B4"; }
+.stats-toggle[aria-expanded="false"] .stats-toggle__date { visibility: visible; }
+.stats-toggle[aria-expanded="false"] .stats-toggle__action::after { content: " \25BE"; }
+.stats-band[hidden] { display: none; }
 
 /* ── Toolbar ── */
 .toolbar {
@@ -150,8 +162,9 @@ input[type="search"] { width: 220px; }
 .card__estimate { font-size: 10px; color: var(--text-mute); letter-spacing: .04em; text-align: right; line-height: 1.4; }
 
 .card__meta { display: flex; align-items: center; justify-content: space-between; margin-top: 2px; }
-.card__house { font-size: 10px; color: var(--text-mute); letter-spacing: .06em; text-transform: uppercase; }
-.card__date  { font-size: 10px; color: var(--text-mute); }
+.card__lead {
+    font-size: 10px; color: var(--text-mute); letter-spacing: .06em; text-transform: uppercase;
+}
 
 .badge {
     display: inline-block; font-size: 9px; font-weight: 500;
@@ -202,6 +215,15 @@ input[type="search"] { width: 220px; }
     nav { padding: 0 1rem; }
     .nav-links a { padding: 6px 10px; }
     .stats-band, .toolbar, .grid-wrap, .result-count, .pagination { padding-left: 1rem; padding-right: 1rem; }
+    .stats-band {
+        flex-wrap: wrap; justify-content: center; gap: 12px 6px;
+        padding: .8rem 1rem; overflow: visible;
+    }
+    .stat-sep { display: none; }
+    .stats-toggle { padding: .6rem 1rem; }
+    .stat-item { flex: 1 1 28%; min-width: 0; text-align: center; }
+    .stat-val { font-size: 19px; }
+    .stat-lbl { font-size: 8px; letter-spacing: .1em; line-height: 1.3; }
     .toolbar-sep { display: none; }
     .pills { flex: 1 1 100%; }
     select { flex: 1 1 160px; }
@@ -215,15 +237,18 @@ input[type="search"] { width: 220px; }
     }
     .nav-brand span { display: none; }
     .nav-links {
-        width: calc(100% + 2rem); margin: 0 -1rem; padding: 0 1rem;
+        width: calc(100% + 2rem); margin: 0 -1rem; padding: 0 .5rem; gap: 0;
         overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+        scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
     }
     .nav-links::-webkit-scrollbar { display: none; }
-    .nav-links a { flex: 0 0 auto; padding: 10px 10px; }
+    .nav-links a {
+        flex: 1 0 auto; text-align: center; scroll-snap-align: center;
+        display: flex; align-items: center; justify-content: center;
+        min-height: 44px; padding: 0 8px; font-size: 11px; letter-spacing: .05em;
+    }
+    .nav-links a.active { border-bottom-width: 2px; }
 
-    .stats-band { gap: 1.2rem; overflow-x: auto; scrollbar-width: none; }
-    .stats-band::-webkit-scrollbar { display: none; }
-    .stat-item { flex: 0 0 auto; }
 
     .toolbar { gap: 10px; align-items: stretch; }
     .toolbar-sep { display: none; }
@@ -278,6 +303,11 @@ input[type="search"] { width: 220px; }
     <div class="stat-sep"></div>
     <div class="stat-item"><span class="stat-val" id="statImages">—</span><span class="stat-lbl">With Image</span></div>
 </div>
+
+<button type="button" class="stats-toggle" id="statsToggle" aria-expanded="true" aria-controls="statsBand">
+    <span class="stats-toggle__date" id="statsToggleDate"></span>
+    <span class="stats-toggle__action" id="statsToggleAction">Hide summary</span>
+</button>
 
 <div class="toolbar">
     <!-- Performance filter -->
@@ -346,6 +376,17 @@ function fmtFull(n) {
     return "$" + Math.round(n).toLocaleString();
 }
 
+// Full date when known ("15 Dec 2026"); otherwise just the year the data holds
+function fmtSaleDate(value) {
+    if (!value) return "";
+    if (value.length >= 10) {
+        return new Date(value.slice(0, 10) + "T00:00:00Z").toLocaleDateString("en-GB", {
+            day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
+        });
+    }
+    return value;
+}
+
 function renderCard(lot) {
     const hammer = lot.hammer_usd || lot.hammer_price;
     const hasImg = lot.image_urls && lot.image_urls.length > 0;
@@ -361,11 +402,14 @@ function renderCard(lot) {
         ? `<img class="card__img" src="${lot.image_urls[0]}" alt="" loading="lazy" onerror="this.parentNode.innerHTML='<div class=\\'card__img-placeholder\\'><span>✦</span></div>'">`
         : `<div class="card__img-placeholder"><span>✦</span></div>`;
 
+    const leadLine = [fmtSaleDate(lot.sale_date), lot.auction_house].filter(Boolean).join(" · ");
+
     const card = document.createElement("article");
     card.className = "card";
     card.innerHTML = `
         ${imgHtml}
         <div class="card__body">
+            ${leadLine ? `<div class="card__lead">${leadLine}</div>` : ""}
             <div class="card__artist">${lot.artist || "Unknown Artist"}</div>
             <div class="card__title">${lot.title || "Untitled"}</div>
             ${lot.medium ? `<div class="card__medium">${lot.medium}</div>` : ""}
@@ -375,10 +419,6 @@ function renderCard(lot) {
                 <div class="card__estimate">${estText}</div>
             </div>
             <div class="card__meta">
-                <div>
-                    <span class="card__house">${lot.auction_house || ""}</span>
-                    ${lot.sale_date ? `<span class="card__date"> · ${lot.sale_date.slice(0,7)}</span>` : ""}
-                </div>
                 <span class="badge ${perfClass}">${perfText}</span>
             </div>
         </div>
@@ -620,6 +660,43 @@ fetch("catalogue.json")
         document.getElementById("grid").innerHTML =
             `<div class="empty">catalogue.json not found — run <code>uv run python scripts/build_art_json.py</code> to generate it.</div>`;
     });
+
+// Keep the active tab visible when the tab row has to scroll on narrow screens
+(() => {
+    const active = document.querySelector('.nav-links a.active');
+    if (active && active.scrollIntoView) {
+        active.scrollIntoView({ block: 'nearest', inline: 'center' });
+    }
+})();
+
+// Collapsible summary strip — remembers the choice; collapsed state still shows the update date
+(() => {
+    const band = document.getElementById('statsBand');
+    const btn = document.getElementById('statsToggle');
+    const dateEl = document.getElementById('statsToggleDate');
+    const action = document.getElementById('statsToggleAction');
+    const updated = document.getElementById('statUpdated');
+    const KEY = 'artArchiveStatsCollapsed';
+    if (!band || !btn) return;
+
+    const syncDate = () => { dateEl.textContent = updated && updated.textContent !== '\u2014' ? 'Data updated ' + updated.textContent : ''; };
+    const apply = collapsed => {
+        band.hidden = collapsed;
+        btn.setAttribute('aria-expanded', String(!collapsed));
+        action.textContent = collapsed ? 'Show summary' : 'Hide summary';
+        syncDate();
+    };
+
+    let collapsed = false;
+    try { collapsed = localStorage.getItem(KEY) === '1'; } catch (e) { /* storage unavailable */ }
+    apply(collapsed);
+    btn.addEventListener('click', () => {
+        collapsed = !collapsed;
+        apply(collapsed);
+        try { localStorage.setItem(KEY, collapsed ? '1' : '0'); } catch (e) { /* ignore */ }
+    });
+    if (updated) new MutationObserver(syncDate).observe(updated, { childList: true, characterData: true, subtree: true });
+})();
 </script>
 </body>
 </html>

@@ -133,7 +133,10 @@ def build_analysis(lots: list[dict]) -> dict:
         for cat, prices in by_medium.items() if prices
     }
 
+    scraped = sorted((lot.get("scraped_at") or "")[:10] for lot in lots if lot.get("scraped_at"))
+
     return {
+        "data_updated":    scraped[-1] if scraped else None,
         "total_lots":      len(lots),
         "total_with_price": len(hammer_prices),
         "total_images":    sum(len(lot.get("image_urls") or []) for lot in lots),
